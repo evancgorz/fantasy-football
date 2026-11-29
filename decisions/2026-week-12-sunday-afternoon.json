@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-12-sunday-afternoon",
+  "season": 2026,
+  "week": 12,
+  "observed_at": "2026-11-29T14:57:53-05:00",
+  "status": "retained",
+  "category": "lineup",
+  "summary": "Kept afternoon starters and retained Irving over Jeanty in the flexible slot.",
+  "responsible_automation": "sunday-late-game-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "label": "ESPN roster and Irving player card",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-11-29T14:57:53-05:00"
+    },
+    {
+      "label": "ESPN Seattle–San Francisco game report",
+      "url": "https://www.espn.com/nfl/game?gameId=401873091",
+      "observed_at": "2026-11-29T14:57:53-05:00"
+    },
+    {
+      "label": "ESPN Washington–Arizona game report",
+      "url": "https://www.espn.com/nfl/game?gameId=401873092",
+      "observed_at": "2026-11-29T14:57:53-05:00"
+    }
+  ],
+  "alternatives": [
+    "Smith-Njigba is still starting with no injury tag. He does not appear in the ESPN Seattle game injury table. Olave, London and Nabers already kicked off. The bench has no other unlocked receiver.",
+    "Daniels and McBride have no roster injury tag and start at 4:25 p.m. Eastern. Love is already locked; there is no eligible bench tight end.",
+    "Irving (21.0 projected, 17.8 season average) is Healthy on his ESPN card, which reports 21 touches, 100 scrimmage yards and a touchdown last game. Carolina is ESPN’s softest running-back matchup. Jeanty (15.7 projected, 16.1 average, 27.9 last game) remains the 8:20 p.m. Eastern alternative. Cleveland has the tougher matchup."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Retain the higher expected workload and favorable matchup. Reevaluate if Irving loses availability before Jeanty locks.",
+    "confidence": "moderate"
+  },
+  "rationale": "Live score 92.00–122.24. Robinson, Jefferson and Reichard were playing. The verified morning receiver swap persisted. No pending move or trade offer appeared on the team page. No changes.",
+  "missing_evidence": [
+    "ESPN afternoon game pages had injury tables but did not display a finalized inactive list during this check.",
+    "No separate pending offer list was verified."
+  ],
+  "execution_conditions": [],
+  "fallback": "If new information warrants a change, use an eligible player who has not kicked off. After Jeanty locks, an Irving absence would require checking Monday-only alternatives.",
+  "recheck_at": "2026-11-29T19:00:00-05:00",
+  "deadline_at": "2026-11-29T16:25:00-05:00",
+  "verification": "Week 12 roster and scores read after reload. No ESPN write. Briefing ../analysis/infographics/2026-week-12-sunday-afternoon.png.",
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

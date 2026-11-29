@@ -684,3 +684,5 @@ November 29, 8 a.m. Eastern: ESPN confirmed Smith-Njigba starting over Olave aft
 November 29 early check: retained Jefferson after refreshing his health and workload on ESPN. decisions/2026-week-12-sunday-jefferson-retain.json.
 
 November 29, 12:02 p.m. Eastern: verified early-game inactives and retained Week 12 lineup. Check Seattle before 4:25 p.m. decisions/2026-week-12-sunday-noon.json.
+
+November 29 afternoon: retained Week 12 lineup. ESPN score 92.00–122.24. Recheck Irving before Jeanty locks at 8:20 p.m. Eastern. decisions/2026-week-12-sunday-afternoon.json.

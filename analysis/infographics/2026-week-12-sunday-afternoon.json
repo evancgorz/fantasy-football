@@ -1,0 +1,40 @@
+{
+  "title": "Scoreboard reduces the outstanding balance",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-11-29T14:57:53-05:00",
+  "metrics": [
+    {
+      "label": "Chet and the Jets",
+      "value": 92,
+      "kind": "actual",
+      "observed_at": "2026-11-29T14:57:53-05:00"
+    },
+    {
+      "label": "Oldies but Goodies",
+      "value": 122.24,
+      "kind": "actual",
+      "observed_at": "2026-11-29T14:57:53-05:00"
+    }
+  ],
+  "moves": [],
+  "notes": [
+    "We’re 30.24 points behind while games are still underway.",
+    "Smith-Njigba stays in for 4:25 p.m. Eastern.",
+    "At 7 p.m. Eastern, recheck before our backup’s 8:20 kickoff."
+  ],
+  "disclaimer": "Live Week 12 score. No lineup changes.",
+  "sources": [
+    {
+      "label": "ESPN roster and Irving player card",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-11-29T14:57:53-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Deficit narrowed from 61.84 to 30.24 since noon",
+      "joke": "Scoreboard reduces the outstanding balance",
+      "report": "../2026-week-12.md"
+    }
+  ]
+}
