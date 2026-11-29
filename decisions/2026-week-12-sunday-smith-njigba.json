@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-12-sunday-smith-njigba",
+  "season": 2026,
+  "week": 12,
+  "observed_at": "2026-11-29T08:00:18-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Started Jaxon Smith-Njigba over Chris Olave after ESPN removed his injury tag.",
+  "responsible_automation": "sunday-early-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "label": "ESPN Week 12 roster and Smith-Njigba player card",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-11-29T08:00:18-05:00"
+    }
+  ],
+  "alternatives": [
+    "Olave 13.9 projected, 16.7 average; Nabers 16.5/15.6; London 14.2/13.9. All three are early-game alternatives and lock at 1 p.m. Eastern.",
+    "Smith-Njigba 21.1 projected, 26.3 average. ESPN reports no game designation after two limited practices and 102 yards plus a touchdown in the prior matchup."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "ESPN lineup projection 140.33 to 147.55. Evidence favors his scoring and receiving role. A late ankle setback could narrow fallback options.",
+    "confidence": "moderate"
+  },
+  "rationale": "ESPN now lists Smith-Njigba as Healthy. No Sunday roster deadline before 1 p.m. was visible. Robinson’s prior swap remained in place. ESPN showed a live 55.20–117.04 deficit, with Pittsburgh 26.0 and Swift 29.2 already locked.",
+  "missing_evidence": [
+    "Official game-day inactives have yet to be verified."
+  ],
+  "execution_conditions": [
+    "Eligible receiver swap confirmed by ESPN and verified after reload."
+  ],
+  "fallback": "If ankle news worsens before 1 p.m. Eastern, compare Olave and Nabers. If it worsens after their locks, verify legal late receiver alternatives immediately.",
+  "recheck_at": "2026-11-29T12:00:00-05:00",
+  "deadline_at": "2026-11-29T13:00:00-05:00",
+  "verification": "After reload, ESPN lists Smith-Njigba scoring and Olave benched. Briefing ../analysis/infographics/2026-week-12-sunday-smith-njigba.png.",
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

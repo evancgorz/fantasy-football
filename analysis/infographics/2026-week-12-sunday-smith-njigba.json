@@ -1,0 +1,45 @@
+{
+  "title": "Seattle receiver cleared to return to the office",
+  "subtitle": "Satirical briefing | factual projections and status",
+  "observed_at": "2026-11-29T08:00:18-05:00",
+  "metrics": [
+    {
+      "label": "Lineup before",
+      "value": 140.33,
+      "kind": "projection",
+      "observed_at": "2026-11-29T08:00:18-05:00"
+    },
+    {
+      "label": "Lineup after",
+      "value": 147.55,
+      "kind": "projection",
+      "observed_at": "2026-11-29T08:00:18-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Jaxon Smith-Njigba starts for Chris Olave",
+      "status": "Executed",
+      "reason": "Seattle’s pass catcher has no injury designation. HR has reactivated his badge."
+    }
+  ],
+  "notes": [
+    "Actual score at the check: Chet 55.20, Oldies 117.04.",
+    "Noon Eastern: recheck injuries before the 1 p.m. games."
+  ],
+  "disclaimer": "ESPN lineup projections. Actual score remains in progress.",
+  "sources": [
+    {
+      "label": "ESPN Week 12 roster and Smith-Njigba player card",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-11-29T08:00:18-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "ESPN removed Smith-Njigba’s injury tag",
+      "joke": "HR reactivated his badge",
+      "report": "../2026-week-12.md"
+    }
+  ]
+}
