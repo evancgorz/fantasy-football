@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-12-sunday-noon",
+  "season": 2026,
+  "week": 12,
+  "observed_at": "2026-11-29T12:02:50-05:00",
+  "status": "retained",
+  "category": "lineup",
+  "summary": "Retain the scoring lineup after checking early game inactives.",
+  "responsible_automation": "sunday-early-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026"
+    },
+    {
+      "label": "ESPN Falcons–Vikings inactive list",
+      "url": "https://www.espn.com/nfl/game?gameId=401873084"
+    },
+    {
+      "label": "ESPN game-day roundup",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50595780/fantasy-football-injuries-nfl-week-12-inactive-active"
+    }
+  ],
+  "alternatives": [
+    "Jefferson at 20.1 projected with 16 catches in the prior two games stays ahead of Nabers 16.5, London 14.2 and Olave 13.9. Robinson 17.8 with 19.8 season average stays over Taylor 14.0 and Hall 13.8. Jeanty 15.3 remains a night fallback for Irving. Smith-Njigba 21.1 and 26.3 season average stays with ESPN expecting him to play."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Preserve stronger roles and later flexibility.",
+    "confidence": "moderate"
+  },
+  "rationale": "ESPN Week 12 lineup persisted. Atlanta–Minnesota inactives did not include Robinson, Jefferson or Reichard. No Sunday roster deadline before 1 p.m. was visible. No pending move or offer surfaced on the team page. Live score unchanged at 55.20–117.04.",
+  "missing_evidence": [
+    "Seattle final game-day inactives and a separate pending-offer list were not verified."
+  ],
+  "execution_conditions": [],
+  "fallback": "Before 4:25 p.m. Eastern verify Seattle final inactives. If late news changes eligibility, inspect the market for legal later receivers. The receiver bench closes at 1 p.m. Eastern.",
+  "recheck_at": "2026-11-29T15:00:00-05:00",
+  "deadline_at": "2026-11-29T16:25:00-05:00",
+  "verification": "ESPN shows Robinson, Jefferson, Reichard and Smith-Njigba in the scoring lineup. No ESPN write.",
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
