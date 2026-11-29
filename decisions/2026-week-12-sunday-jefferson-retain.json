@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-12-sunday-jefferson-retain",
+  "season": 2026,
+  "week": 12,
+  "observed_at": "2026-11-29T08:00:18-05:00",
+  "status": "retained",
+  "category": "lineup",
+  "summary": "Keep Justin Jefferson in the early receiver slot.",
+  "responsible_automation": "sunday-early-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "label": "ESPN roster and Jefferson player card",
+      "observed_at": "2026-11-29T08:00:18-05:00"
+    }
+  ],
+  "alternatives": [
+    "Malik Nabers 16.5 projected; Chris Olave 13.9; Drake London 14.2. All are 1 p.m. Eastern fallback options."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "ESPN projects Jefferson at 20.1 and his player card shows Healthy and 16 catches for 142 yards over the last two games.",
+    "confidence": "moderate"
+  },
+  "rationale": "Keep the stronger recent receiving workload and favorable Atlanta matchup on the roster. No pending claim or offer surfaced on the team page.",
+  "missing_evidence": [
+    "Official game-day inactive lists still require the noon check. A separate pending offer list was not verified."
+  ],
+  "execution_conditions": [],
+  "fallback": "If Jefferson is unavailable at noon, refresh the roles and health of Nabers, Olave and London before the 1 p.m. lock.",
+  "recheck_at": "2026-11-29T12:00:00-05:00",
+  "deadline_at": "2026-11-29T13:00:00-05:00",
+  "verification": "ESPN lists Jefferson in the scoring lineup, Healthy. No further lineup changes.",
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

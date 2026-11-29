@@ -680,3 +680,5 @@ November 26 evening, Week 12: started Robinson for Taylor in the open running-ba
 November 26 evening, Week 12: kept Pittsburgh for Friday 3 p.m. Eastern and Olave pending Smith-Njigba’s ankle update before Sunday 1 p.m. Eastern. decisions/2026-week-12-thursday-retain.json.
 
 November 29, 8 a.m. Eastern: ESPN confirmed Smith-Njigba starting over Olave after reload. decisions/2026-week-12-sunday-smith-njigba.json.
+
+November 29 early check: retained Jefferson after refreshing his health and workload on ESPN. decisions/2026-week-12-sunday-jefferson-retain.json.
