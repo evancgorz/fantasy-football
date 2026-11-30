@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-12-monday-preflight",
+  "season": 2026,
+  "week": 12,
+  "observed_at": "2026-11-30T16:58:00-05:00",
+  "status": "proposed",
+  "category": "lineup",
+  "summary": "Read-only preflight recommends Irving if active and in his usual role, with Gainwell and Coker as contingency options.",
+  "responsible_automation": "monday-night-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation for the 7 p.m. action run",
+  "sources": [
+    {
+      "label": "ESPN Week 12 box score and Irving player card",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=12&seasonId=2026&teamId=2",
+      "observed_at": "2026-11-30T16:58:00-05:00"
+    },
+    {
+      "label": "ESPN Week 12 clubhouse",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-11-30T16:58:00-05:00"
+    },
+    {
+      "label": "ESPN player market, Tampa Bay and Carolina free-agent filters",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-11-30T16:58:00-05:00"
+    },
+    {
+      "label": "ESPN Tampa Bay–Carolina game linked from the roster",
+      "url": "https://www.espn.com/nfl/game?gameId=401873094",
+      "observed_at": "2026-11-30T16:58:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Bucky Irving: ESPN lists Healthy, 21.0 projected, and 100 scrimmage yards and a touchdown on 21 touches last game. ESPN reports Carolina allows the most fantasy points to opposing running backs.",
+    "Every Chet bench player has a completed game. Jeanty’s game ended Sunday. Egbuka plays Monday but is on the opponent’s bench.",
+    "Kenny Gainwell: Tampa Bay running back and available free agent at 9.2 projected. Reassess opportunity if Irving is ruled out.",
+    "Jalen Coker: Carolina receiver, available at 9.0 projected and 10.6 per game. Compare his expected targets to Gainwell’s expected touches once active status is confirmed.",
+    "Cade Otton and Darren Waller: available tight ends with 7.3 and 7.2 projected. Secondary options if active and expected to have a meaningful receiving role."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Irving has the stronger role and matchup if active. An acquisition only warrants consideration if the expected scoring gain justifies its roster cost.",
+    "confidence": "moderate"
+  },
+  "rationale": "Chet trails 153.50–161.04. ESPN lists one scoring player to play for Chet and zero for Oldies. Irving needs more than 7.54 points to take the lead on the current score. ESPN’s projected final is 174.5–161.0 (rounded). No ESPN mutation in this read-only preflight.",
+  "missing_evidence": [
+    "Official Monday inactives and any late workload change still need confirmation.",
+    "No pending move surfaced in the clubhouse; separate claim and offer queues were not verified. Current transaction eligibility and drop permissions require verification before acquisition."
+  ],
+  "execution_conditions": [
+    "At 7 p.m. Eastern verify official inactives, workload and 8:15 p.m. deadline. If active with the expected role, keep Irving.",
+    "If unavailable or materially limited, refresh Gainwell and Coker and compare expected usage, player availability, full-roster replacement cost and legal drop/IR mechanics. Confirm ESPN enables the complete add-and-start path ahead of lock."
+  ],
+  "fallback": "No rostered Monday replacement. No drop authorized by this preflight. If no justified legal acquisition exists, report the gap.",
+  "recheck_at": "2026-11-30T19:00:00-05:00",
+  "deadline_at": "2026-11-30T20:15:00-05:00",
+  "verification": "Clubhouse refreshed and cross-checked against ESPN box score. See ../analysis/infographics/2026-week-12-monday-preflight.png and ../analysis/infographics/2026-week-12-monday-preflight.json.",
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
