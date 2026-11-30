@@ -1,0 +1,45 @@
+{
+  "title": "Monday shift remains on the schedule",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-11-29T19:00:28-05:00",
+  "metrics": [
+    {
+      "label": "Chet and the Jets",
+      "value": 140.2,
+      "kind": "actual",
+      "observed_at": "2026-11-29T19:00:28-05:00"
+    },
+    {
+      "label": "Oldies but Goodies",
+      "value": 157.64,
+      "kind": "actual",
+      "observed_at": "2026-11-29T19:00:28-05:00"
+    }
+  ],
+  "moves": [],
+  "notes": [
+    "We trail by 17.44 as Sunday games continue.",
+    "Bucky Irving stays in. He handled the ball 21 times last week.",
+    "Check Monday’s inactive list before 8:15 p.m. Eastern."
+  ],
+  "disclaimer": "Live Week 12 score. The lineup stayed in place.",
+  "sources": [
+    {
+      "label": "ESPN Week 12 box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=12&seasonId=2026&teamId=2",
+      "observed_at": "2026-11-29T19:00:28-05:00"
+    },
+    {
+      "label": "ESPN roster and player cards",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-11-29T19:00:28-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Irving stays in for Monday",
+      "joke": "Monday shift remains on the schedule",
+      "report": "../2026-week-12.md"
+    }
+  ]
+}

@@ -686,3 +686,5 @@ November 29 early check: retained Jefferson after refreshing his health and work
 November 29, 12:02 p.m. Eastern: verified early-game inactives and retained Week 12 lineup. Check Seattle before 4:25 p.m. decisions/2026-week-12-sunday-noon.json.
 
 November 29 afternoon: retained Week 12 lineup. ESPN score 92.00–122.24. Recheck Irving before Jeanty locks at 8:20 p.m. Eastern. decisions/2026-week-12-sunday-afternoon.json.
+
+November 29 evening: retained Irving over Jeanty. Live score 140.20–157.64. Verify Monday availability before 8:15 p.m. Eastern. decisions/2026-week-12-sunday-night.json.
