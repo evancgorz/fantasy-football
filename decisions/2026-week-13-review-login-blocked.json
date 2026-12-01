@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-review-login-blocked",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-01T08:59:00-05:00",
+  "status": "blocked",
+  "category": "weekly review",
+  "summary": "ESPN requires sign-in. Final fantasy result and Week 13 roster and market review remain pending.",
+  "responsible_automation": "fantasy-weekly-review",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation. The Tuesday weekly review is ESPN read-only. ESPN sign-in requires a manual handoff.",
+  "sources": [
+    {
+      "label": "ESPN clubhouse sign-in gate",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-01T08:59:00-05:00"
+    },
+    {
+      "label": "ESPN box score sign-in gate",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=12&seasonId=2026&teamId=2",
+      "observed_at": "2026-12-01T08:59:00-05:00"
+    },
+    {
+      "label": "NFL Week 13 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "observed_at": "2026-12-01T08:59:00-05:00"
+    },
+    {
+      "label": "NFL bye list",
+      "url": "https://www.nfl.com/news/2026-nfl-schedule-release-every-team-bye-week",
+      "observed_at": "2026-12-01T08:59:00-05:00"
+    },
+    {
+      "label": "Tampa Bay official Week 12 box score",
+      "url": "https://www.buccaneers.com/game-day/2026/reg-week12/panthers-at-buccaneers/box-score",
+      "observed_at": "2026-12-01T08:59:00-05:00"
+    },
+    {
+      "label": "Tampa Bay official game recap",
+      "url": "https://www.buccaneers.com/news/bucs-lose-carolina-panthers-week-12-2026-score-38-20",
+      "observed_at": "2026-12-01T08:59:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Refreshed the existing team and Week 12 box-score tabs. Both displayed Log in Required.",
+    "Tried supported Chrome fallback. No Chrome browser connection was available.",
+    "Used public NFL schedule and Tampa Bay game stats to identify bye risks and assess the known Irving workload. ESPN remains the authority for fantasy points and transactions."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Identify potential bye gaps and priority checks before the action window. No fantasy score estimate or acquisition judgment without ESPN.",
+    "confidence": "unknown"
+  },
+  "rationale": "NFL lists Indianapolis, Las Vegas, the Jets and Baltimore on bye. Taylor, Jeanty and Hall were last seen on our bench, so refresh these running-back slots and protect healthy depth. Public league-wide first kickoff is Chiefs at Rams Thursday 8:15 p.m. Eastern. Last observed ESPN trade cutoff was Wednesday Dec. 2 at noon Eastern and must be checked before Tuesday action. No action submitted.",
+  "missing_evidence": [
+    "Week 12 final fantasy score, stat corrections, updated standings and Week 13 opponent.",
+    "Live roster, injuries, waiver queue, processing and eligibility, trades, available players, defense and kicker alternatives, and playoff details.",
+    "Current fantasy player locks and first affected rostered starter."
+  ],
+  "execution_conditions": [
+    "Restore ESPN access. Refresh roster, scoring, claims/offers and listed waiver process and trade deadline before any action.",
+    "Re-screen the entire bench, at least three available alternatives and Pittsburgh defense and Reichard replacements. Check for bye or injured starters and hand off lineup choices.",
+    "Verify Week 12 final and corrections, write the completed scorecard, and replace the stale README snapshot after access returns."
+  ],
+  "fallback": "ESPN sign-in tab preserved. No old proposal should be replayed.",
+  "recheck_at": "2026-12-01T19:00:00-05:00",
+  "deadline_at": null,
+  "verification": "In-app browser is reachable; both ESPN pages explicitly require login. Supported Chrome unavailable. No ESPN mutation.",
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

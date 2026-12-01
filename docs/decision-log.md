@@ -692,3 +692,5 @@ November 29 evening: retained Irving over Jeanty. Live score 140.20–157.64. Ve
 November 30, 4:58 p.m. Eastern: read-only preflight verified 153.50–161.04 with Irving the only remaining starter. Check his availability at 7 p.m. before the 8:15 p.m. kickoff. Gainwell and Coker are contingency candidates. decisions/2026-week-12-monday-preflight.json.
 
 November 30, 7:04 p.m. Eastern, Week 12: official inactives confirm Irving is available. Kept our only remaining scorer in the lineup for 8:15 p.m. Eastern. Trail 153.50–161.04. No ESPN change. decisions/2026-week-12-monday-final.json. https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+
+December 1, 8:59 a.m. Eastern, Week 13: ESPN displayed Log in Required on the team and Week 12 box-score tabs. Supported Chrome was unavailable. Preserved the sign-in page. Final score, standings and current roster/market remain unverified. Next action check Tuesday 7 p.m. Eastern. The NFL lists the first Week 13 kickoff Thursday at 8:15 p.m. Eastern. No ESPN change. decisions/2026-week-13-review-login-blocked.json.
