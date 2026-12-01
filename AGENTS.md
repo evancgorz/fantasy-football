@@ -4,6 +4,8 @@ Read docs/coaching-policy.md, docs/automation-recovery.md, docs/browser-tooling.
 
 Scheduled runs must read the current season/week report in analysis/ and unresolved records in decisions/ before acting. Waiver recommendations must be written there, not left only in a task's private memory. Honor the run-specific permissions: weekly review and Thursday/Monday 5 PM preflights are ESPN read-only.
 
+Every Tuesday weekly review refreshes the scoreboard, decision scorecard, and latest report link in README.md. Include verified results, decision impact, and deadpan front-office satire under the [README update policy](docs/coaching-policy.md#readme-update). Include the README in the weekly review commit and push.
+
 Use sourced analysis, legal individual locks, replacement value, and explicit uncertainty. Do not invent usage statistics, historical scoring distributions, or win probabilities. Keep gpt-6.1-sol / medium for all six existing tasks unless the owner changes it.
 
 October 15: all six schedules are chat-attached heartbeat wakeups targeting the existing Head Coach chat. They reuse this chat/workspace; do not create or archive a chat for each run. Preserve run-specific permissions and reread repo records instead of replaying historical messages. Heartbeat schedules have no independent model/effort fields: gpt-6.1-sol / medium remains the requested Head Coach chat setting, not a per-schedule override.

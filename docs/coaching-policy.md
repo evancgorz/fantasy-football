@@ -40,6 +40,14 @@ Week 5 handoff: Hurts was observed scheduled Sunday October 11 at 9:30 AM Easter
 
 After games settle, weekly review fills actual outcome and process review for the previous week's relevant records. Compare selected and available alternatives, separate avoidable inactive zeros/access failures from healthy-player variance, and judge with information available at decision time. Actual hindsight scoring does not establish that a different choice was knowably better. Do not fabricate a counterfactual if original roster/lock availability is unknown. Note stat corrections and pending outcomes. Carry lessons into the next report without rewriting historical rationale.
 
+### README update
+
+At each Tuesday weekly review, refresh the README scoreboard with the latest verified record, league rank, settled result and current matchup when available. Timestamp live scores and label projections separately from actual points. If ESPN access is blocked, keep the last verified numbers with their observation date and flag the stale snapshot.
+
+Keep a short scorecard of recent calls and standout examples. Link each call to its decision record or weekly report and explain in plain language what changed, what actually scored and why it mattered. Compare only alternatives that were legal at decision time. Identify a win-changing call only when the observed point difference would flip the settled result with the rest of the lineup held fixed. Include consequential misses when the evidence warrants them. Keep the jokes grounded in the facts and aim them at the front office.
+
+Update the latest report link and include the README in the weekly review commit and push. This is repository work during the existing ESPN read-only review.
+
 ## Simulation gate
 
 No simulation engine or generated win probability is enabled. Before adding one, require scoring-compatible historical samples, documented sample sizes, calibrated uncertainty, missing-data handling, correlated outcomes, backtesting, reproducible inputs, and a comparison against a simple projection baseline. Until then use transparent sourced scenarios and explicit confidence labels, not precise-looking Monte Carlo output.
