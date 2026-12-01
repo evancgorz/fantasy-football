@@ -690,3 +690,5 @@ November 29 afternoon: retained Week 12 lineup. ESPN score 92.00–122.24. Reche
 November 29 evening: retained Irving over Jeanty. Live score 140.20–157.64. Verify Monday availability before 8:15 p.m. Eastern. decisions/2026-week-12-sunday-night.json.
 
 November 30, 4:58 p.m. Eastern: read-only preflight verified 153.50–161.04 with Irving the only remaining starter. Check his availability at 7 p.m. before the 8:15 p.m. kickoff. Gainwell and Coker are contingency candidates. decisions/2026-week-12-monday-preflight.json.
+
+November 30, 7:04 p.m. Eastern, Week 12: official inactives confirm Irving is available. Kept our only remaining scorer in the lineup for 8:15 p.m. Eastern. Trail 153.50–161.04. No ESPN change. decisions/2026-week-12-monday-final.json. https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026

@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 12,
   "observed_at": "2026-11-30T16:58:00-05:00",
-  "status": "proposed",
+  "status": "superseded",
   "category": "lineup",
   "summary": "Read-only preflight recommends Irving if active and in his usual role, with Gainwell and Coker as contingency options.",
   "responsible_automation": "monday-night-lineup-check",
@@ -56,7 +56,7 @@
   "fallback": "No rostered Monday replacement. No drop authorized by this preflight. If no justified legal acquisition exists, report the gap.",
   "recheck_at": "2026-11-30T19:00:00-05:00",
   "deadline_at": "2026-11-30T20:15:00-05:00",
-  "verification": "Clubhouse refreshed and cross-checked against ESPN box score. See ../analysis/infographics/2026-week-12-monday-preflight.png and ../analysis/infographics/2026-week-12-monday-preflight.json.",
+  "verification": "Clubhouse refreshed and cross-checked against ESPN box score. The preflight handoff was resolved in 2026-week-12-monday-final.json after Tampa Bay released the official inactive list. See ../analysis/infographics/2026-week-12-monday-preflight.png and ../analysis/infographics/2026-week-12-monday-preflight.json.",
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
