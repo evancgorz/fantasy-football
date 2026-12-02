@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-tuesday-waiver-login-blocked",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-01T19:01:00-05:00",
+  "status": "blocked",
+  "category": "waiver",
+  "summary": "ESPN still requires sign-in at the Tuesday acquisition window. No moves submitted.",
+  "responsible_automation": "fantasy-waiver-execution",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation. Manual ESPN sign-in is an access prerequisite.",
+  "sources": [
+    {
+      "label": "ESPN team page after refresh",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-01T19:01:00-05:00"
+    },
+    {
+      "label": "NFL public Week 13 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "observed_at": "2026-12-01T08:59:00-05:00"
+    },
+    {
+      "label": "ESPN league settings, last verified Monday evening",
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "observed_at": "2026-11-30T19:04:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Reused the in-app team tab and refreshed once. ESPN still displayed Log in Required.",
+    "No connected Chrome browser appeared in the current inventory. Chrome was unavailable on the morning check."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Current roster, market and transaction rules were inaccessible.",
+    "confidence": "unknown"
+  },
+  "rationale": "Authentication is required to verify current roster, individual locks, health, candidate availability, priority, processing and pending claims or offers. No claim, add/drop, injured reserve move, trade or lineup change was submitted. Historical handoffs were not replayed.",
+  "missing_evidence": [
+    "Actual waiver cutoff, roster capacity and replacement options across the bench, defense and kicker.",
+    "Live offerings, awards, trade terms or pending state, and first affected roster lock."
+  ],
+  "execution_conditions": [
+    "After sign-in, verify the current ESPN week and actual processing deadline. Recheck bench and at least three available alternatives if possible, including defense and kicker costs.",
+    "If processing has already run, verify outcomes and assess available free agents. Refresh the last-observed December 2 noon Eastern trade cutoff before evaluating any live offer."
+  ],
+  "fallback": "Use the preserved ESPN team tab for manual sign-in. The public slate opens Thursday at 8:15 p.m. Eastern. Team-specific locks remain unverified.",
+  "recheck_at": "2026-12-02T19:00:00-05:00",
+  "deadline_at": null,
+  "verification": "ESPN sign-in gate persisted after one refresh. No connected Chrome surfaced and no ESPN changes were made.",
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
