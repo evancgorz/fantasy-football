@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-cam-little-add",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-02T18:57:00-05:00",
+  "status": "completed",
+  "category": "add_drop",
+  "summary": "Added kicker Cam Little from free agency and dropped Will Reichard to waivers. ESPN placed Little in the scoring kicker slot.",
+  "responsible_automation": "fantasy-waiver-execution",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "ESPN scoring roster before and after reload",
+      "observed_at": "2026-12-02T18:57:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924&fromTeamId=3&seasonId=2026",
+      "fact": "Little available as a free agent, 11.4 projected, 11.5 average, 15.0 last game",
+      "observed_at": "2026-12-02T18:57:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "ESPN transaction log records the combined add/drop at 6:57 p.m. Eastern",
+      "observed_at": "2026-12-02T18:57:00-05:00"
+    },
+    {
+      "url": "https://qa.img.cbssports.com/nfl/players/26702477/cam-little/fantasy/",
+      "fact": "November 30 performance and role: 25 of 27 field goals on the season, including 5 of 7 from 50+ yards",
+      "observed_at": "2026-12-02T18:57:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Reichard (9.7 projected vs Carolina, 9.8 season average) and preserve the later kickoff.",
+    "Carry both kickers by dropping a skill-position reserve. Retaining seven bench players provides more coverage."
+  ],
+  "expected_benefit": {
+    "points": 1.7,
+    "basis": "Rounded player projections (11.4 vs 9.7), corroborated by the same 1.7-point season average gap. ESPN lineup total changed from 154.5 to 156.1, using underlying precision.",
+    "confidence": "moderate"
+  },
+  "rationale": "Little had the better season scoring and Week 13 matchup indications, plus five 50-yard makes in a league awarding five points at that distance. Direct free-agent add/drop uses no waiver priority, fantasy budget or bench slot. Reichard may be claimed and Little locks three hours and 25 minutes sooner. Open-air Chicago weather and field-goal volume can erase the projected edge. No separate lineup edit was performed.",
+  "missing_evidence": [
+    "Game-day weather, final pregame availability and actual kicking opportunities."
+  ],
+  "execution_conditions": [
+    "ESPN identified Little as a free agent and its final screen confirmed the exact one-for-one swap."
+  ],
+  "fallback": "Lineup run to verify Little's status and Chicago conditions before 1 p.m. Eastern Sunday. Screen still-available kickers if actionable conditions change.",
+  "recheck_at": "2026-12-06T12:00:00-05:00",
+  "deadline_at": "2026-12-06T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-02T18:57:00-05:00",
+    "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+    "result": "Recent Activity shows Little added as a free agent and Reichard dropped to waivers. Reloaded Week 13 clubhouse shows Little in scoring kicker slot, Reichard absent, seven bench slots still occupied, and 156.1 projected vs zero actual."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
