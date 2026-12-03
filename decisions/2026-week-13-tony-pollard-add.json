@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-tony-pollard-add",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-02T18:59:00-05:00",
+  "status": "completed",
+  "category": "add_drop",
+  "summary": "Added Tennessee running back Tony Pollard from free agency and dropped Breece Hall to waivers. ESPN placed Pollard on the bench.",
+  "responsible_automation": "fantasy-waiver-execution",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Week 13 roster and bench after reload",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924&fromTeamId=3&seasonId=2026",
+      "fact": "Pollard, Stevenson, Corum, Jacobs and Hampton available as free agents",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Combined add/drop logged at 6:59 p.m. Eastern",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/team/depth-chart",
+      "fact": "Pollard first on Tennessee's depth chart",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/news/titans-fall-behind-can-t-catch-up-in-37-20-loss-to-the-jaguars",
+      "fact": "Pollard had 20 carries for 75 yards in Week 12 despite trailing",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "url": "https://www.newyorkjets.com/team/players-roster/breece-hall/logs/",
+      "fact": "Hall had 11 carries and no catches last week, but 23 touches the prior week",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "url": "https://www.patriots.com/team/players-roster/rhamondre-stevenson/logs/",
+      "fact": "Stevenson scored four touchdowns on 22 touches in Week 12",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-team/tennessee-titans",
+      "fact": "Tennessee plays Indianapolis, Las Vegas and Pittsburgh in fantasy playoff Weeks 15–17",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "url": "https://www.newyorkjets.com/schedule/2026/",
+      "fact": "Jets play Arizona, New England and Minnesota in Weeks 15–17",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Hall: Week 13 bye, 12.9 season average, uncertain recent workload (11 carries and no catches last week; 23 touches the week before), real receiving upside and Arizona in the semifinal.",
+    "Stevenson: 14.4 projected vs Buffalo, 14.3 average. Week 12 four-touchdown game shows upside and distorts a one-game comparison.",
+    "Corum: 15.3 projected vs Kansas City, 13.1 average and 28.5 last week. Thursday lock removes Sunday contingency; ESPN places Kansas City third in defending fantasy running backs.",
+    "Jacobs: 13.6 projected at New Orleans, 14.6 average in three appearances from ESPN totals; no last-game scoring. Return workload uncertain.",
+    "Hampton: 13.4 projected at Tampa Bay, 10.5 average; 19.9 last game. Tough ESPN opponent rank (4th), less scoring evidence than Pollard.",
+    "Drop Love or a receiver instead: keeping a healthy quarterback alternative and three receiver options protects injury flexibility. Taylor and Jeanty are stronger holds at 17.1 and 16.0 average; both are rested this week."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Pollard projects 17.1 in Week 13, when Hall is idle, and has averaged 15.1 vs Hall's 12.9. That is bench insurance and a candidate for Swift's slot, with zero automatic scoring gain today.",
+    "confidence": "moderate"
+  },
+  "rationale": "Replace the lowest-average reserve back with an active, first-listed back with verified recent volume. This preserves both higher-scoring backs for the playoffs and gives the roster four playable backs this week. Pollard has two viable mid-playoff opponents on the schedule. Week 17 Pittsburgh could be difficult, Hall can regain receiving upside and cannot be assumed recoverable from waivers. There is no waiver-priority or budget cost. No separate lineup edit was performed.",
+  "missing_evidence": [
+    "Final Week 13 practice reports and inactives; playoff matchup defensive rankings can change."
+  ],
+  "execution_conditions": [
+    "ESPN showed free-agent availability, the exact one-for-one confirmation and the earlier kicker transaction already archived on main."
+  ],
+  "fallback": "In lineup run, compare Pollard and Swift at Sunday noon. Pollard is a credible alternative before both lock at 1 p.m. Eastern. Consider alternatives if injury or usage news changes.",
+  "recheck_at": "2026-12-06T12:00:00-05:00",
+  "deadline_at": "2026-12-06T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-02T18:59:00-05:00",
+    "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+    "result": "ESPN Recent Activity lists Pollard added from free agency and Hall dropped to waivers. Reloaded Week 13 clubhouse showed Pollard on bench, Hall absent, Little at kicker and 156.1 projected with no scoring lineup change from this transaction."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
