@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-thursday-preflight",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-03T17:06:00-05:00",
+  "status": "monitoring",
+  "category": "lineup",
+  "summary": "No Chet player locks Thursday. Monitor Nabers after a second missed practice. Sunday recheck Pollard versus Swift and late receiver contingency.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Reopened signed-in Week 13 2026 roster. Team 3, league 582597924. Little and Pollard persisted. Chet 0.0 actual, 156.1 projected, all nine scoring slots filled.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "fact": "Anna projects 143.4 after starting DeVonta Smith and Isaiah Likely, with Rams running back Blake Corum on the bench.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per reception, individual kickoff locks, nine starters, seven bench slots, one IR and one-day priority waivers. Noon Wednesday trade deadline passed.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "No new Chet transaction after Pollard. Anna added Corum, Smith and Likely Wednesday night.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "fact": "Most recent listed Chet award still November 18, Pittsburgh defense.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "fact": "Kansas City at Los Angeles Thursday at 8:15 p.m. Eastern; no earlier, holiday or international Week 13 kickoff.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+      "fact": "Official injury designations for Thursday; kickoff inactives still pending at preflight.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl",
+      "fact": "Nabers missed both Wednesday and Thursday with heel injury, final status pending.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://www.commanders.com/news/commanders-vs-titans-week-13-injury-report-2026",
+      "fact": "Daniels full Wednesday and Thursday, left elbow.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/team/injury-report/week/reg-13",
+      "fact": "Pollard missed Thursday for non-injury rest.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/team/players-roster/tony-pollard/logs/",
+      "fact": "Pollard 20 runs and 5 catches last week; 21 runs the week before.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://www.chicagobears.com/team/players-roster/d-andre-swift/logs/",
+      "fact": "Swift 9 runs and 7 catches last week.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://www.nflweather.com/games/2026/week-13/jaguars-at-bears",
+      "fact": "Early Soldier Field forecast shows likely rain and moderate wind, refresh Sunday.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/game-day/2026/reg-week12/panthers-at-buccaneers/box-score",
+      "fact": "Irving 15 rushes for 144 yards, two rushing touchdowns and two catches in Week 12.",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Pollard 17.1 projected, 15.1 average, verified 20 and 21 recent carries. Lead carries give him the current edge over Swift, subject to availability and role.",
+    "Swift 14.4 projected, 17.7 average, 29.2 last game aided by 7 catches on 16 touches. Retain if Sunday evidence indicates a stronger workload or Pollard is limited.",
+    "If a scoring receiver has an adverse update before 1 p.m. Sunday, compare London (15.1) and Olave (14.0); assess Nabers (16.1) only if active with a credible workload. Recheck verified late free agents if necessary.",
+    "Keep Daniels over Love with full practices and a more favorable ESPN matchup; Love is an immediate same-window fallback if Daniels is limited."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Protect against inactive zeros and preserve Sunday flexibility. The 2.7-point projection gap between the backs supports, but does not dictate, the Sunday decision.",
+    "confidence": "moderate"
+  },
+  "rationale": "ESPN preflight was read-only. No Chet player starts Thursday. Corum is an opposing bench player and the opposing lineup can still change until kickoff. No pending indicator was visible in the clubhouse; a separate private offers queue did not surface. Sunday is the first Chet lock.",
+  "missing_evidence": [
+    "Official Thursday game inactives have not yet posted at preflight. Final Sunday inactives, late-week roles, wind and Monday receiver insurance remain to be refreshed.",
+    "No separate private offers queue was verified."
+  ],
+  "execution_conditions": [
+    "At Thursday final check, refresh authenticated roster and individual locks; check official inactives if relevant and leave the Thursday window alone if Chet still has no exposure.",
+    "Before Sunday 1 p.m., lean Pollard over Swift if healthy with normal workload; otherwise reassess with verified inactives and usage. Leave Irving in the scoring lineup if available.",
+    "Refresh Smith-Njigba and Jefferson before 1 p.m. when reserve receivers become unavailable. Consider legal flex reordering with an early runner if it materially improves late contingency, using and archiving each ESPN action separately."
+  ],
+  "fallback": "Love for Daniels if needed; London or Olave for a receiver where legally available. Screen the late market if Monday fallback becomes necessary.",
+  "recheck_at": "2026-12-03T19:00:00-05:00",
+  "deadline_at": "2026-12-06T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-03T17:06:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Authenticated Week 13 read after reload. No ESPN mutation. Settings, recent activity, waiver history, box score and individual roster lock times inspected.",
+    "infographic": "../analysis/infographics/2026-week-13-thursday-preflight.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

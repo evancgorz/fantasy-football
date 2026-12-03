@@ -1,0 +1,60 @@
+{
+  "title": "Opponent files paperwork, gains 14 projected points",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-03T17:06:00-05:00",
+  "metrics": [
+    {
+      "label": "Chet and the Jets",
+      "value": 156.1,
+      "kind": "projection",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "label": "Anna’s Bananas",
+      "value": 143.4,
+      "kind": "projection",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "No Chet player plays Thursday",
+      "status": "retained",
+      "reason": "The front office has responded by remaining at its desk."
+    }
+  ],
+  "notes": [
+    "First lineup deadline is Sunday, Dec. 6 at 1 p.m. Eastern.",
+    "Nabers missed Thursday practice. Pollard and Swift are a Sunday decision."
+  ],
+  "disclaimer": "ESPN projections, Dec. 3 at 5:06 p.m. Eastern.",
+  "sources": [
+    {
+      "label": "ESPN Week 13 box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "label": "ESPN clubhouse",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    },
+    {
+      "label": "Giants injury report",
+      "url": "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl",
+      "observed_at": "2026-12-03T17:06:00-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Anna’s displayed projection is up 14.0 points since Wednesday after new players entered her lineup.",
+      "joke": "Opponent files paperwork, gains 14 projected points",
+      "report": "../2026-week-13.md"
+    },
+    {
+      "fact": "No Chet player locks Thursday. ESPN preflight was read-only.",
+      "joke": "The front office has responded by remaining at its desk.",
+      "report": "../2026-week-13.md"
+    }
+  ]
+}
