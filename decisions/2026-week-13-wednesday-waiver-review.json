@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-wednesday-waiver-review",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-02T19:00:00-05:00",
+  "status": "monitoring",
+  "category": "retain",
+  "summary": "Authenticated Wednesday review verified the Week 12 win, full roster, two completed free-agent changes and Week 13 lineup deadlines. Retain all other slots and hand off Sunday lineup comparisons.",
+  "responsible_automation": "fantasy-waiver-execution",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated week, roster, record and lock windows",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=12&scoringPeriodId=12&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "183.20–161.04 final; Irving 29.7",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "fact": "Week 13 actual 0–0; Anna 129.4 projected",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Scoring, roster capacity, trade cutoff and waiver rules",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "fact": "No December 2 report entry; latest visible award November 18",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Processed free-agent moves at 6:57 and 6:59 p.m. Eastern",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924&fromTeamId=3&seasonId=2026",
+      "fact": "Reviewed RB, QB, receiver, defense and kicker market; Hall and Reichard shown Friday waivers",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "fact": "First kickoff Thursday; first roster lock Sunday",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "Christmas week coverage gap",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    },
+    {
+      "url": "https://www.bigblueview.com/new-york-giants-injuries/182334/injury-updates-tyrone-tracy-practices-cam-skattebo-abdul-carter-malik-nabers-dont",
+      "fact": "Nabers missed Wednesday practice with a heel issue",
+      "observed_at": "2026-12-02T19:00:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Pittsburgh vs Denver, Houston and Seattle defenses; retain Pittsburgh for season/roster value.",
+    "Keep Love as first internal quarterback fallback. Compare Purdy, Lawrence or Goff if health worsens.",
+    "Pollard is an available rostered alternative to Swift; delegate lineup choice to Sunday action check."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Preserve strong depth and keep a legal alternative for early locks while running-back usage and injuries resolve.",
+    "confidence": "moderate"
+  },
+  "rationale": "All spots filled; no additional add/drop, IR or trade justified. Both earlier free-agent moves were independently verified and archived. Published Wednesday morning standard waiver window has passed, with no claim outcome listed for this date. Noon trade cutoff passed.",
+  "missing_evidence": [
+    "No separate offers queue surfaced. No exact Wednesday processing event timestamp. Final practice, inactives and forecast pending."
+  ],
+  "execution_conditions": [],
+  "fallback": "Verify against current ESPN and official inactives. Use the preserved clubhouse. Compare Pollard and Swift before Sunday early kickoff and keep a late receiver fallback if Monday status worsens.",
+  "recheck_at": "2026-12-03T17:00:00-05:00",
+  "deadline_at": "2026-12-06T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-02T19:00:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Authenticated clubhouse and box scores read; free-agent moves verified in separate commits; Friday waiver dates confirmed. No further ESPN change.",
+    "infographic": "../analysis/infographics/2026-week-13-wednesday-waiver-review.png"
+  },
+  "outcome": {
+    "actual_points": 183.2,
+    "alternative_actual_points": null,
+    "process_review": "Week 12 win verified. Tuesday authentication gap prevented submissions and the trade deadline closed before Wednesday evening. No process entry establishes a lost award."
+  }
+}

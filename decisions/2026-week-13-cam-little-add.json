@@ -54,7 +54,8 @@
   "verification": {
     "observed_at": "2026-12-02T18:57:00-05:00",
     "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
-    "result": "Recent Activity shows Little added as a free agent and Reichard dropped to waivers. Reloaded Week 13 clubhouse shows Little in scoring kicker slot, Reichard absent, seven bench slots still occupied, and 156.1 projected vs zero actual."
+    "result": "Recent Activity shows Little added as a free agent and Reichard dropped to waivers. Reloaded Week 13 clubhouse shows Little in scoring kicker slot, Reichard absent, seven bench slots still occupied, and 156.1 projected vs zero actual.",
+    "infographic": "../analysis/infographics/2026-week-13-cam-little-add.png"
   },
   "outcome": {
     "actual_points": null,

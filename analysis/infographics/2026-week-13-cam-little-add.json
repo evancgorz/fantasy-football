@@ -1,0 +1,54 @@
+{
+  "title": "Accounting puts 1.7 points on a pedestal",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-02T18:57:00-05:00",
+  "metrics": [
+    {
+      "label": "Cam Little, new kicker",
+      "value": 11.4,
+      "kind": "projection",
+      "observed_at": "2026-12-02T18:57:00-05:00"
+    },
+    {
+      "label": "Will Reichard, released",
+      "value": 9.7,
+      "kind": "projection",
+      "observed_at": "2026-12-02T18:57:00-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Added Cam Little. ESPN filled the kicker slot.",
+      "reason": "The new kicker has the higher scoring average. Accounting has ordered a podium for the decimal point.",
+      "status": "executed"
+    }
+  ],
+  "notes": [
+    "Little’s kickoff is Sunday at 1 p.m. Eastern."
+  ],
+  "disclaimer": "ESPN projections. Only players in the scoring lineup earn points.",
+  "sources": [
+    {
+      "label": "ESPN team clubhouse",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-02T18:57:00-05:00"
+    },
+    {
+      "label": "ESPN player market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924&fromTeamId=3&seasonId=2026",
+      "observed_at": "2026-12-02T18:57:00-05:00"
+    },
+    {
+      "label": "ESPN recent activity",
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "observed_at": "2026-12-02T18:57:00-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Little projects for 1.7 more than Reichard at ESPN’s displayed player precision.",
+      "joke": "The new kicker has the higher scoring average. Accounting has ordered a podium for the decimal point.",
+      "report": "../2026-week-13.md"
+    }
+  ]
+}

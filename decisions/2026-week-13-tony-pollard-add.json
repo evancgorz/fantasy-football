@@ -83,7 +83,8 @@
   "verification": {
     "observed_at": "2026-12-02T18:59:00-05:00",
     "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
-    "result": "ESPN Recent Activity lists Pollard added from free agency and Hall dropped to waivers. Reloaded Week 13 clubhouse showed Pollard on bench, Hall absent, Little at kicker and 156.1 projected with no scoring lineup change from this transaction."
+    "result": "ESPN Recent Activity lists Pollard added from free agency and Hall dropped to waivers. Reloaded Week 13 clubhouse showed Pollard on bench, Hall absent, Little at kicker and 156.1 projected with no scoring lineup change from this transaction.",
+    "infographic": "../analysis/infographics/2026-week-13-tony-pollard-add.png"
   },
   "outcome": {
     "actual_points": null,

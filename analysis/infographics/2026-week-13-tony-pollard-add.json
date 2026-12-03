@@ -1,0 +1,48 @@
+{
+  "title": "Department hires someone scheduled to work",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-02T18:59:00-05:00",
+  "metrics": [
+    {
+      "label": "Tony Pollard, new backup",
+      "value": 17.1,
+      "kind": "projection",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Added Tony Pollard to the bench.",
+      "reason": "Breece Hall has the week off. We hired a running back who appears on Sunday’s schedule.",
+      "status": "executed"
+    }
+  ],
+  "notes": [
+    "Compare Pollard and D’Andre Swift before 1 p.m. Eastern Sunday."
+  ],
+  "disclaimer": "ESPN projections. Only players in the scoring lineup earn points.",
+  "sources": [
+    {
+      "label": "ESPN team clubhouse",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "label": "ESPN player market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924&fromTeamId=3&seasonId=2026",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    },
+    {
+      "label": "ESPN recent activity",
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "observed_at": "2026-12-02T18:59:00-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Hall is on a bye. Pollard’s points count only if he is put in the scoring lineup.",
+      "joke": "Breece Hall has the week off. We hired a running back who appears on Sunday’s schedule.",
+      "report": "../2026-week-13.md"
+    }
+  ]
+}
