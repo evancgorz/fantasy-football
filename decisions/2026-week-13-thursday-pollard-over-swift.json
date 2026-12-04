@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-thursday-pollard-over-swift",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-03T19:01:00-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Started Tony Pollard over D’Andre Swift in the second running-back slot. Reopened ESPN and verified both placements.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated Week 13 roster and individual locks. ESPN saved and reloaded Pollard at RB, Swift on bench, 158.8 projected and 0.0 actual.",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "fact": "Before move: Chet 156.1 projected, Anna 143.4 projected. Blake Corum on Anna’s bench, nobody currently scoring in Thursday’s game.",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per reception and scheduled individual kickoff locks, nine scoring slots and seven bench slots plus IR.",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Wednesday free-agent moves remained the latest Chet acquisitions; no new trade displayed.",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/team/players-roster/tony-pollard/logs/",
+      "fact": "Pollard 21 and 20 carries in his last two games, including five catches last week.",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/team/injury-report/week/reg-13",
+      "fact": "Pollard did not practice Thursday for non-injury rest.",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "url": "https://www.chicagobears.com/team/players-roster/d-andre-swift/logs/",
+      "fact": "Swift had nine carries and seven catches last week.",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+      "fact": "Official Thursday game designations, no relevant Chet roster player in the game.",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "fact": "First Chet player lock is Sunday at 1 p.m. Eastern.",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Swift: 17.7 season average against Pollard’s 15.1, with seven catches and 97 receiving yards last week. His catches preserve upside even against the second-toughest opponent for fantasy running backs.",
+    "Delay until Sunday: both backs kick off at the same time. Waiting gains final injury and workload information. Setting the stronger current choice now protects against a repeat access failure and is reversible until the same deadline.",
+    "Keep Robinson and Irving scoring: ESPN projected 20.9 and 22.3, and Taylor and Jeanty have a bye."
+  ],
+  "expected_benefit": {
+    "points": 2.7,
+    "basis": "ESPN projection rose from 156.1 to 158.8. The scoring expectation favors Pollard’s more stable carries and relatively easier opponent, while Swift’s receiving role can erase the gap.",
+    "confidence": "moderate"
+  },
+  "rationale": "Pollard takes the better current expected-score slot. The move is reversible and adds no earlier lock or acquisition cost. No Thursday player on Chet. No separate private pending offers queue surfaced and no roster transaction was necessary.",
+  "missing_evidence": [
+    "Final Sunday inactives and any late change in usage. Game-day weather at Soldier Field.",
+    "Official Thursday game-day inactive lists were not verified at decision time; the published injury designations were checked and Chet had no eligible player in the game."
+  ],
+  "execution_conditions": [
+    "ESPN offered and accepted the legal RB-to-bench swap before both Sunday kickoff locks."
+  ],
+  "fallback": "Compare both players against Sunday practice and inactive reports. If Pollard is limited or Swift’s workload improves, reassess before their shared 1 p.m. deadline. Determine available late receiver alternatives if Seattle’s injury update makes that necessary.",
+  "recheck_at": "2026-12-06T08:00:00-05:00",
+  "deadline_at": "2026-12-06T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-03T19:01:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "ESPN displayed Moves Saved. After reload, Tony Pollard was in the starting running-back slot and Swift was on the bench. All nine scoring slots were filled. ESPN projected 158.8 and showed zero actual."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
