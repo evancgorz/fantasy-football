@@ -1,0 +1,50 @@
+{
+  "title": "Twenty carries earn Pollard a desk by the field",
+  "subtitle": "Satirical briefing | factual projections and status",
+  "observed_at": "2026-12-03T19:01:00-05:00",
+  "metrics": [
+    {
+      "label": "Pollard, now starting",
+      "value": 17.1,
+      "kind": "projection",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "label": "Swift, now on the bench",
+      "value": 14.4,
+      "kind": "projection",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Started running back Tony Pollard",
+      "status": "executed",
+      "reason": "He carried at least 20 times in each of his last two games. HR has classified this as evidence that he runs."
+    }
+  ],
+  "notes": [
+    "Both backs kick off Sunday, Dec. 6 at 1 p.m. Eastern.",
+    "Chet’s lineup projection went from 156.1 to 158.8."
+  ],
+  "disclaimer": "ESPN projections, Dec. 3 at 7:01 p.m. Eastern.",
+  "sources": [
+    {
+      "label": "ESPN team clubhouse",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    },
+    {
+      "label": "Titans game log",
+      "url": "https://www.tennesseetitans.com/team/players-roster/tony-pollard/logs/",
+      "observed_at": "2026-12-03T19:01:00-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Pollard totaled at least 20 carries in each of his last two games.",
+      "joke": "HR has classified this as evidence that he runs.",
+      "report": "../2026-week-13.md"
+    }
+  ]
+}

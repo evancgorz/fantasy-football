@@ -81,7 +81,8 @@
   "verification": {
     "observed_at": "2026-12-03T19:01:00-05:00",
     "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
-    "result": "ESPN displayed Moves Saved. After reload, Tony Pollard was in the starting running-back slot and Swift was on the bench. All nine scoring slots were filled. ESPN projected 158.8 and showed zero actual."
+    "result": "ESPN displayed Moves Saved. After reload, Tony Pollard was in the starting running-back slot and Swift was on the bench. All nine scoring slots were filled. ESPN projected 158.8 and showed zero actual.",
+    "infographic": "../analysis/infographics/2026-week-13-thursday-pollard-over-swift.png"
   },
   "outcome": {
     "actual_points": null,
