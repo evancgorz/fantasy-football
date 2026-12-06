@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-sunday-noon",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-06T12:02:00-05:00",
+  "status": "monitoring",
+  "category": "retain",
+  "summary": "Retained the scoring lineup before 1 p.m. Eastern. Pollard remains the preferred back and Little remains the kicker after checking windy conditions and indoor alternatives.",
+  "responsible_automation": "sunday-noon-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated Week 13, all slots filled and all starters currently unlocked. No claim or offer indicator.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "fact": "Chet 156.1 and Anna 139.3 projected; actual 0–0.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per catch, 16 active roster slots plus IR and individual kickoff locks. Trade deadline passed.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "No new Chet acquisition or trade.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924&fromTeamId=3&seasonId=2026",
+      "fact": "Reichard, Zvada and Boswell marked free agents; 9.7, 10.1, and 8.1 projected.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/news/game-inactives-week-13-titans-vs-commanders",
+      "fact": "Official Titans inactive list omits Pollard; two line absences listed.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.commanders.com/news/inactives-commanders-vs-titans-week-13-2026",
+      "fact": "Official Commanders inactive list omits Daniels.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.atlantafalcons.com/team/injury-report/",
+      "fact": "Robinson practiced fully Thursday and Friday and has no game designation.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.windycitygridiron.com/chicago-bears-game-information/128817/bears-jaguars-inactives-darnell-wright-is-in-kyler-gordon-is-out",
+      "fact": "Reported team inactive lists omit Little and Swift. Chicago tackle Darnell Wright is available.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.bucsnation.com/tampa-bay-buccaneers-injuries/70170/buccaneers-chargers-inactives-nfl-week-13",
+      "fact": "Reported Tampa Bay inactive list omits Irving.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-inactives-injury-tracker-latest-news-updates/live/",
+      "fact": "Nabers active after heel issue; Packers and early game inactive updates.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://forecast.weather.gov/product.php?issuedby=LOT&product=ZFP&site=lot",
+      "fact": "Central Cook County forecast calls for rain and afternoon gusts up to 30 mph.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.nflweather.com/games/2026/week-13/jaguars-at-bears",
+      "fact": "Stadium kickoff estimate 9 mph, gusts to 17 mph and rain; location-specific gust forecast varies.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/team/injury-report/",
+      "fact": "Smith-Njigba no game designation; returned to full practice after rest day.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "fact": "First Sunday locks at 1 p.m. Eastern, afternoon slots at 4:05 and 4:25.",
+      "observed_at": "2026-12-06T12:02:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Pollard 16.9 vs Swift 14.0. Pollard’s carry role and matchup retain the edge. Swift’s receiving work and active right tackle raise his upside. Daniels 21.7 vs Love 16.5; retain Daniels.",
+    "Little 9.9 projected, 11.5 season average, active. Indoor Reichard (9.7 projected, 9.8 season average) avoids weather but would require releasing Little. Zvada’s 10.1 is a small projection edge with a lower season average (9.2) and Boswell projects 8.1.",
+    "Retain Jefferson and Smith-Njigba over London, Olave and Nabers. Nabers cleared the inactive list but missed the full practice week. The later starters have no game designation. McBride stays in the tight end slot."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Retain the best established roles. Rain limits kicker confidence, but available forecasts and replacement values do not justify releasing the higher-season-average kicker.",
+    "confidence": "moderate"
+  },
+  "rationale": "No late inactive or credible workload report required changing an eligible 1 p.m. starter. A full official Falcons game-day inactive list and kicker warmup data were not independently verified. No Thursday exposure, holiday or international game affects this window. No ESPN mutation.",
+  "missing_evidence": [
+    "Full Falcons game-day inactive list and stadium warmup observations. Afternoon and Monday inactive lists pending as of the noon check.",
+    "A separate private offers queue was not visible."
+  ],
+  "execution_conditions": [
+    "At the afternoon check verify McBride and Jefferson plus Denver defense availability before the 4:05 p.m. deadline. Start a late receiver alternative only if an active starter’s evidence changes and a legal transaction is justified.",
+    "Recheck Pittsburgh before its 8:20 p.m. kickoff and Smith-Njigba before Monday 8:15 p.m. Eastern."
+  ],
+  "fallback": "If a late receiving starter is scratched, verify current 4:25 p.m., Sunday-night or Monday free agents, slot legality, and replacement cost.",
+  "recheck_at": "2026-12-06T15:00:00-05:00",
+  "deadline_at": "2026-12-06T16:05:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-06T12:02:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Signed-in clubhouse reloaded and preserved. Settings, matchup, activity, inactive reports and available kicker alternatives reviewed. No ESPN change."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
