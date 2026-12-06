@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-sunday-early",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-06T08:03:00-05:00",
+  "status": "monitoring",
+  "category": "lineup",
+  "summary": "No morning lock. Retain the scoring lineup for now, with a rain/wind kicker decision and final availability checks before 1 p.m. Eastern.",
+  "responsible_automation": "sunday-early-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Nine starters and seven bench; Hurts occupies IR. Pollard starting, Little kicking, Nabers questionable on the bench. Individual locks inspected.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "fact": "Both teams have zero actual. Chet 156.1 and Anna 139.0 projected. Corum’s 13.0 was on Anna’s bench.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Full points per reception, individual scheduled locks, roster size and expired December 2 trade deadline.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "No Chet roster transaction after Little and Pollard. Diggs added Friday by Oldies but Goodies.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "fact": "No new reported Chet award. Latest listed was the November 18 Steelers award.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924&fromTeamId=3&seasonId=2026",
+      "fact": "Reichard, Boswell, Zvada, Denver defense and several late receivers marked free agents at inspection.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "fact": "Sunday slate begins at 1 p.m. Eastern; no international, holiday or earlier Sunday game.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+      "fact": "Weekend game designations. No game designation for Irving, Robinson, Swift, Little, Jefferson or McBride found.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/team/injury-report/week/reg-13",
+      "fact": "Pollard fully practiced Friday following Thursday rest and carries no game designation. Several Tennessee linemen are out.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://www.commanders.com/news/commanders-vs-titans-week-13-injury-report-2026",
+      "fact": "Daniels practiced fully all week and has no game designation.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/team/injury-report/",
+      "fact": "Smith-Njigba practiced fully Friday and Saturday after Thursday rest; no designation.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl",
+      "fact": "Nabers missed all three practices with a heel injury and is questionable.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://www.nflweather.com/games/2026/week-13/jaguars-at-bears",
+      "fact": "Soldier Field kickoff estimate 9 mph wind gusting to 17 mph with rain; narrative broader gusts can reach 35 mph.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    },
+    {
+      "url": "https://www.weather.gov/lot/briefing_forecast",
+      "fact": "Regional rain expected through early afternoon, with stronger winds later.",
+      "observed_at": "2026-12-06T08:03:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Retain Pollard, 16.9 projected, over Swift 14.0. Titans’ line injuries narrow confidence, but Pollard’s late-week health, carry role and matchup still favor him. Retain Robinson and Irving; Taylor and Jeanty have byes.",
+    "Keep Little (9.9 projection, 11.5 season average) provisionally. Reichard is a free agent (9.7, 9.8) with an indoor 4:25 p.m. kickoff if stadium wind or warmups make Little a material downgrade. Boswell 8.1 and Zvada 10.1 offer different kickoff/matchup tradeoffs, while Little is the stronger season option.",
+    "Keep Smith-Njigba and Jefferson with no current designation. London 15.5 and Olave 14.0 are the first same-day reserves before 1 p.m. Nabers 15.5 is unsuitable as a contingency unless active and workload credible. DJ Moore 13.4 and Coker 11.6 are 4:25 p.m. market options; Flournoy 7.0 is a Monday emergency option. No speculative drop.",
+    "Keep Pittsburgh defense, 5.9 projected and 9.0 season average, pending afternoon review. Denver 7.6 projected and 6.9 average would require a drop or roster spot and locks at 4:05 p.m."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Preserve season-value starters and allow one more evidence update before the shared 1 p.m. lock.",
+    "confidence": "moderate"
+  },
+  "rationale": "Neither our starters nor our reserves have a Sunday kickoff before 1 p.m. No starter has a visible ESPN injury designation. Last verified changes persisted. No pending claims or offers indicator appeared on the clubhouse; a separate offers queue was not verified. No ESPN change.",
+  "missing_evidence": [
+    "Official 1 p.m. game-day inactives and stadium warmup conditions. Monday inactives are still pending."
+  ],
+  "execution_conditions": [
+    "At noon obtain official 1 p.m. inactives first. Reverify all early starters and Pollard’s role, then check stadium wind, warmups and Reichard’s availability before Little locks.",
+    "Reconfirm Jefferson and Smith-Njigba before the early bench receivers lock. Use a free-agent emergency receiver only if needed with legal eligibility and a justified drop."
+  ],
+  "fallback": "Love if Daniels is inactive; Swift if Pollard unavailable or workload materially limited; indoor Reichard if weather materially changes kicking value. Recheck each candidate before execution.",
+  "recheck_at": "2026-12-06T12:00:00-05:00",
+  "deadline_at": "2026-12-06T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-06T08:03:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Signed-in clubhouse reloaded and preserved. Clubhouse, matchup, settings, processed waiver history, Recent Activity and free agent market inspected. No ESPN changes."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
