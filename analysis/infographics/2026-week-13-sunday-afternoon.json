@@ -1,0 +1,50 @@
+{
+  "title": "Front office discovers games are still in progress",
+  "subtitle": "Satirical briefing | live fantasy points",
+  "observed_at": "2026-12-06T15:02:00-05:00",
+  "metrics": [
+    {
+      "label": "Chet and the Jets",
+      "value": 33,
+      "kind": "actual",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "label": "Anna’s Bananas",
+      "value": 41.48,
+      "kind": "actual",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "The afternoon lineup stays in place.",
+      "status": "retained",
+      "reason": "Four Chet starters had yet to kick off. The front office has deferred the postgame meeting."
+    }
+  ],
+  "notes": [
+    "Next lock: Trey McBride, 4:05 p.m. Eastern.",
+    "Jayden Daniels exited with an ankle injury. His slot was locked."
+  ],
+  "disclaimer": "Dec. 6, about 3:02 p.m. Eastern. Live score, subject to change.",
+  "sources": [
+    {
+      "label": "ESPN Week 13 matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "label": "Daniels game injury report",
+      "url": "https://www.washingtonpost.com/sports/2026/12/06/jayden-daniels-ruled-out-commanders-game-against-titans-with-ankle-injury/",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Four Chet starters were yet to begin their games.",
+      "joke": "The front office has deferred the postgame meeting.",
+      "report": "../2026-week-13.md"
+    }
+  ]
+}

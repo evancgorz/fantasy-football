@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-sunday-afternoon",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-06T15:02:00-05:00",
+  "status": "monitoring",
+  "category": "lineup",
+  "summary": "Kept the late lineup. Daniels left hurt with 0.40 in a locked slot. Pittsburgh stays ahead of a short-term Denver add after weighing roster and playoff value.",
+  "responsible_automation": "sunday-afternoon-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Signed-in Week 13 roster, locked early players, four later starters and no pending indicator.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "fact": "Chet 33.00 actual, Anna 41.48, with early games underway. ESPN prematch projection column 156.1–139.3.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per reception, nine starters/seven bench plus IR, individual kickoff locks and expired trade deadline.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "No new Chet roster transaction since Wednesday.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.washingtonpost.com/sports/2026/12/06/jayden-daniels-ruled-out-commanders-game-against-titans-with-ankle-injury/",
+      "fact": "Daniels hurt his left ankle on the opening drive and was ruled out during the game.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.philadelphiaeagles.com/news/eagles-at-cardinals-inactives-2026-nfl-week-13-devonta-smith",
+      "fact": "Game-day Arizona inactive list omits McBride; opponent's DeVonta Smith is active. Kedon Slovis starts for Arizona.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season",
+      "fact": "Jefferson has no designation; Thursday limitation was listed as rest.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924&fromTeamId=3&seasonId=2026",
+      "fact": "Denver 7.6, Houston 5.7, Seattle 4.7, all marked free agents at inspection. Pittsburgh 5.9 on roster.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.denverbroncos.com/news/denver-broncos-vs-miami-dolphins-how-to-watch-listen-and-live-stream-the-broncos-week-13-game",
+      "fact": "Miami averaged 15.4 real points per game entering Week 13.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-team/pittsburgh-steelers",
+      "fact": "Pittsburgh visits Tennessee in Week 17.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-team/denver-broncos",
+      "fact": "Denver visits Las Vegas Week 15, then plays Buffalo and New England in Weeks 16 and 17.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.houstontexans.com/news/week-13-injury-report-texans-at-steelers",
+      "fact": "Stroud, Highsmith and Watt carry no game designation. Sawyer and Echols are out.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.nflweather.com/games/2026/week-13/texans-at-steelers",
+      "fact": "Pittsburgh rain and gusts are in the forecast.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/team/injury-report/",
+      "fact": "Smith-Njigba has no game designation and practiced fully after a scheduled rest day.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "fact": "McBride 4:05, Jefferson 4:25, Pittsburgh 8:20 Sunday and Smith-Njigba 8:15 Monday, Eastern.",
+      "observed_at": "2026-12-06T15:02:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Hold McBride despite a difficult tight-end matchup and change in quarterback. No backup tight end is rostered. Hold Jefferson and Smith-Njigba over lower-value free-agent replacements; all rostered bench receivers are locked.",
+    "Denver has a favorable one-week matchup against Miami and projects 7.6 against Pittsburgh’s 5.9. Its 6.9 season average trails Pittsburgh’s 9.0. Denver Week 15 against Las Vegas is worth reevaluating. Dropping Pittsburgh now risks losing Week 17 Tennessee upside; holding both requires a cut with key bench players locked or on bye.",
+    "Houston 5.7 projected and Seattle 4.7 offer later insurance but no upgrade on current evidence. No speculative drop."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Keep four playable scoring slots and retain playoff value. Short-term Denver upside is offset by drop cost and the ability to reassess future matchups later.",
+    "confidence": "moderate"
+  },
+  "rationale": "No early locked slot can be changed. Daniels cleared the pregame list and then suffered a new in-game injury. No current starter needs a replacement. No pending claim or offer surfaced; a separate private queue was not independently verified. No ESPN mutation.",
+  "missing_evidence": [
+    "Separate official Vikings game-day inactives not independently surfaced. Team final designation and ESPN agree that Jefferson is available on present evidence.",
+    "Daniels’ postgame evaluation and future return timetable. Official night-game and Monday inactive lists are still pending."
+  ],
+  "execution_conditions": [
+    "At evening check verify Pittsburgh and Houston inactives and weather before 8:20 p.m. Eastern; do not use Denver after its scheduled lock.",
+    "At Monday preflight verify Smith-Njigba’s availability and realistic late market options. Preserve Love as Week 14 insurance until Daniels’ status clarifies."
+  ],
+  "fallback": "If official late news affects a starter before the lock, re-evaluate the live market and legal drop cost. Locked games cannot supply replacements.",
+  "recheck_at": "2026-12-06T19:00:00-05:00",
+  "deadline_at": "2026-12-06T20:20:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-06T15:02:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Signed-in team reloaded and preserved. Live matchup, remaining legal slots, applicable settings, current defense market and recent activity inspected. No ESPN changes.",
+    "infographic": "../analysis/infographics/2026-week-13-sunday-afternoon.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
