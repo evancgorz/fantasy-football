@@ -1,0 +1,81 @@
+{
+  "title": "Front office leads by a rounding error",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-06T19:04:00-05:00",
+  "metrics": [
+    {
+      "label": "Chet and the Jets",
+      "value": 102.1,
+      "kind": "actual",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "label": "Anna’s Bananas",
+      "value": 100.64,
+      "kind": "actual",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Pittsburgh defense",
+      "status": "retained",
+      "reason": "The best available defense stays in at 8:20 p.m. Eastern.",
+      "joke": "Our weather department has authorized one umbrella."
+    },
+    {
+      "label": "Jaxon Smith-Njigba",
+      "status": "retained",
+      "reason": "Seattle’s pass catcher stays in. His game starts Monday at 8:15 p.m. Eastern.",
+      "joke": "His spot has a velvet rope and a folding chair."
+    }
+  ],
+  "notes": [
+    "Monday 5 p.m. Eastern access check, then 7 p.m. inactive check."
+  ],
+  "disclaimer": "Live score snapshot. Afternoon games were still scoring. No lineup changes.",
+  "sources": [
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "label": "Steelers inactives",
+      "url": "https://www.steelers.com/news/steelers-inactives-for-week-13-vs-houston",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "label": "Texans inactives",
+      "url": "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "label": "Seahawks injury report",
+      "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "label": "CBS Pittsburgh forecast",
+      "url": "https://www.cbsnews.com/pittsburgh/news/rain-returns-to-the-pittsburgh-area-for-sunday-night-football-warmer-temperatures-remain/",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Lead was 1.46 actual fantasy points.",
+      "joke": "Front office leads by a rounding error",
+      "report": "../2026-week-13.md"
+    },
+    {
+      "fact": "Wet weather forecast and Pittsburgh retained.",
+      "joke": "Our weather department has authorized one umbrella.",
+      "report": "../2026-week-13.md"
+    },
+    {
+      "fact": "Smith-Njigba retained in his Monday slot.",
+      "joke": "His spot has a velvet rope and a folding chair.",
+      "report": "../2026-week-13.md"
+    }
+  ]
+}

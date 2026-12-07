@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-sunday-night",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-06T19:04:00-05:00",
+  "status": "monitoring",
+  "category": "lineup",
+  "summary": "Kept Pittsburgh's defense and Jaxon Smith-Njigba in the scoring lineup. Chet led 102.10–100.64 during the late afternoon games. No ESPN change.",
+  "responsible_automation": "sunday-late-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Signed-in Week 13 roster. Pittsburgh and Smith-Njigba are the only starters with games yet to kick off. Seven bench positions and sole IR position filled.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "fact": "Chet 102.10 to Anna 100.64 actual while afternoon games are in progress. Separate pregame projection column 156.1 to 139.3. Pittsburgh and Smith-Njigba yet to start for Chet. Fairbairn and Lamb yet to start for Anna.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Head-to-head points, one point per reception, nine starting positions, one IR, individual kickoff locks and lineup protection off.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Pollard and Little adds processed Dec. 2. No subsequent Chet transaction visible.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "fact": "Processed-waiver report and team page inspected. No pending indicator found on the team page.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Available Houston defense 5.7 projected, Seattle 4.7, Dallas 4.7. Denver already locked and on waivers. Metcalf 9.8 Sunday, Flournoy 7.0 Monday and free-agent tags.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://www.steelers.com/news/steelers-inactives-for-week-13-vs-houston",
+      "fact": "Sawyer and Echols inactive. Harmon and Elliott on injured reserve. Watt and Highsmith are absent from the inactive list.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers",
+      "fact": "Houston's game-day list includes linemen Blake Fisher, Braden Smith and Wyatt Teller, and edge rusher Danielle Hunter. Quarterback Stroud is absent from the list.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+      "fact": "Seattle's Saturday report shows no game designation for Smith-Njigba after a rest day and subsequent full practice. Seattle will be without two starting offensive linemen.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/team/injury-report/",
+      "fact": "Full Friday and Saturday for Smith-Njigba after Thursday rest.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://www.cbsnews.com/pittsburgh/news/rain-returns-to-the-pittsburgh-area-for-sunday-night-football-warmer-temperatures-remain/",
+      "fact": "Wet and windy conditions forecast for the game in Pittsburgh.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/commanders-qb-jayden-daniels-ankle-injury-titans",
+      "fact": "Daniels left with an ankle injury, initial X-rays showed no fracture and additional testing was expected Monday.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+      "fact": "Week 13 schedule and individual kickoff windows.",
+      "observed_at": "2026-12-06T19:04:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Houston was a viable 8:20 p.m. alternative (5.7 projection versus Pittsburgh 5.9), with Mason Rudolph at quarterback for Pittsburgh. Houston's Danielle Hunter is inactive. Seattle and Dallas (4.7 each) start Monday. No reserve defense or open bench spot. Denver already played.",
+    "All rostered reserve receivers locked. DK Metcalf (9.8 projected, Sunday 8:20) is not a justified advance purchase of insurance. Ryan Flournoy (7.0 projected, Monday 8:15) is the later contingency if still available, active and worth the roster cost."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Best supported late scoring lineup while preserving meaningful playoff roster value and avoiding a speculative drop.",
+    "confidence": "moderate"
+  },
+  "rationale": "Pittsburgh has the strongest remaining ESPN projection and a 9.0 season average against Houston's 5.6. Watt and Highsmith are active after full Friday work. Missing four Pittsburgh defenders lowers confidence, but Houston is missing three linemen and its alternative defense is without Hunter. Expected rain and wind add uncertainty. Smith-Njigba's pass-catching role, 26.4 season average and 24.9 Week 13 projection support holding him after two full practices. Daniels cannot be replaced after kickoff, and Love remains Week 14 insurance.",
+  "missing_evidence": [
+    "Monday game-day inactive lists have yet to be released.",
+    "Separate private waiver or offer queue not exposed in the inspected views.",
+    "Daniels' Week 14 diagnosis and workload remain unknown."
+  ],
+  "execution_conditions": [
+    "Hold Pittsburgh by Sunday 8:20 p.m. Eastern.",
+    "Monday 5 p.m. review is ESPN read-only. At Monday 7 p.m. refresh game-day status, legal roster capacity, market and drop cost before any contingency action."
+  ],
+  "fallback": "If Smith-Njigba unexpectedly cannot play, verify Flournoy is active and immediately addable, identify a legal and justified drop, then use his spot before the shared kickoff if the benefit warrants the cost. Retain Smith-Njigba. Hold Love and refresh Daniels' testing and practice status before Week 14.",
+  "recheck_at": "2026-12-07T17:00:00-05:00",
+  "deadline_at": "2026-12-06T20:20:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-06T19:04:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Verified authenticated Week 13 roster, matchup state, starters' kickoff controls, settings, waiver report and market. No ESPN mutations.",
+    "infographic": "../analysis/infographics/2026-week-13-sunday-night.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
