@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-monday-preflight",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-07T16:59:00-05:00",
+  "status": "monitoring",
+  "category": "lineup",
+  "summary": "Read-only preflight verified ESPN access and a 2.76-point lead. Keep Smith-Njigba if active. Recheck three same-game alternatives only if necessary. Daniels' MRI was clean and he is expected to practice.",
+  "responsible_automation": "monday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated Week 13 roster, team 3, league 582597924, season 2026. Full starting, bench and IR slots. Smith-Njigba is the only unplayed starter with a game and has a move control. All bench receivers already played. Steelers defense scored 8.0, Jefferson 40.9, Daniels 0.40 and bench quarterback Love 23.76.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "fact": "113.40–110.64 actual before Monday. Separate ESPN pregame projections 156.1–139.3. Smith-Njigba (24.9) and Lamb (20.4) are the sole remaining scoring players.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per catch, individual scheduled-kickoff locks, seven bench and one IR, trade deadline passed Dec. 2 at noon Eastern, one-day waivers and weekly inverse-standings priority reset.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "At the 8:15 p.m. kickoff, available SEA receivers Cooper Kupp 8.1 projected, Rashid Shaheed 7.1, Tory Horton 2.6. DAL receiver Ryan Flournoy 7.0 projected, Camden Brown 3.0. Free-agent designations observed.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Dec. 2 adds of Pollard and Little remain the latest visible Chet transactions.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "fact": "Waiver Report shows a processed Pittsburgh defense award and no new Chet transaction. No pending claim or offer control surfaced on the team roster.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+      "fact": "Smith-Njigba had full Friday and Saturday practices after Thursday rest and has no game designation. Kupp's hip limited him Saturday after a Friday absence, but he has no designation. Dallas's Turpin and Mingo are ruled out.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/injuries/league/2026/REG13",
+      "fact": "Dallas at Seattle kicks off at 8:15 p.m. Eastern. Smith-Njigba full in final practice with no game designation.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "url": "https://www.fox5dc.com/sports/coach-quinn-addresses-commanders-loss-titans-jayden-daniels-injury",
+      "fact": "Washington coach Dan Quinn said Daniels' MRI came back clean and plans to practice him this week. Soreness could limit participation.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "fact": "Week 14 Minnesota at New England Thursday at 8:15 p.m., Washington hosting Houston Sunday at 1 p.m. and Green Bay hosting Buffalo Sunday at 8:20 p.m. Eastern.",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Smith-Njigba at 24.9 projected, 26.4 season average and no designation leads available options. Every bench receiver is locked, and the movable bye-week running backs are not WR eligible.",
+    "If scratched or confirmed materially limited, compare Kupp (8.1 projected, hip), Shaheed (7.1, role may expand without Smith-Njigba), and Flournoy (7.0, Dallas receiver injuries, tough matchup). All currently free agents. Kupp is first to evaluate if healthy, with Flournoy and Shaheed as alternatives. Recheck status, actual role and roster cost at decision time."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Preserve the strongest remaining scorer and avoid an unnecessary roster cut. Maintain an actionable same-game contingency.",
+    "confidence": "high"
+  },
+  "rationale": "Smith-Njigba is ESPN's top-ranked season receiver and the roster's only unresolved scoring spot. Dallas shows 31st against receivers in ESPN's opponent ranking. Kupp practiced on a limited basis Saturday. Finished slots, including the defense and quarterback, cannot be changed. The quarterback update lowers Week 14 contingency urgency while leaving soreness and practice workload to verify.",
+  "missing_evidence": [
+    "Official Monday inactive lists expected around 6:45 p.m. Eastern.",
+    "Separate private claim/offer queue and a permissible drop at tonight's roster capacity were not confirmed.",
+    "Week 14 practice workload for Daniels is unknown."
+  ],
+  "execution_conditions": [
+    "At 7 p.m. Eastern rebind the signed-in tab and verify official SEA/DAL inactives, current scoring slot and kickoff before 8:15 p.m. Eastern.",
+    "Recommend no move if Smith-Njigba is active with normal role. If a replacement is necessary, identify an active add-now receiver, a legal cut or IR opening and justify it on whole-roster value. Preserve Smith-Njigba. Verify and push an archive for each ESPN mutation before the next action.",
+    "Recheck Jefferson before Thursday 8:15 p.m. and compare Daniels with Love before Washington's Sunday 1 p.m. kickoff."
+  ],
+  "fallback": "If no legal and worthwhile roster opening exists, hold the roster and report the uncovered scoring spot. Keep Love as Week 14 insurance.",
+  "recheck_at": "2026-12-07T19:00:00-05:00",
+  "deadline_at": "2026-12-07T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-07T16:59:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Verified signed-in ESPN access, active Week 13, scores, settings, slot controls, market and processed activity. No ESPN changes.",
+    "infographic": "../analysis/infographics/2026-week-13-monday-preflight.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

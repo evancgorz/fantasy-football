@@ -1,0 +1,62 @@
+{
+  "title": "The lead fits in a postage stamp",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-07T16:59:00-05:00",
+  "metrics": [
+    {
+      "label": "Chet and the Jets",
+      "value": 113.4,
+      "kind": "actual",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "label": "Anna’s Bananas",
+      "value": 110.64,
+      "kind": "actual",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Jaxon Smith-Njigba",
+      "status": "retained",
+      "reason": "Our last pass catcher plays at 8:15 p.m. Eastern.",
+      "joke": "The front office put one folding chair in the entire waiting room."
+    }
+  ],
+  "notes": [
+    "One pass catcher left on each team.",
+    "Next check 7 p.m. Eastern, before the 8:15 p.m. kickoff.",
+    "Daniels’ ankle MRI was clean. Washington plans to have him practice."
+  ],
+  "disclaimer": "Week 13 pregame snapshot. No ESPN changes.",
+  "sources": [
+    {
+      "label": "ESPN Week 13 box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "label": "Seattle injury report",
+      "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    },
+    {
+      "label": "Dan Quinn update",
+      "url": "https://www.fox5dc.com/sports/coach-quinn-addresses-commanders-loss-titans-jayden-daniels-injury",
+      "observed_at": "2026-12-07T16:59:00-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Chet led by 2.76 actual fantasy points.",
+      "joke": "The lead fits in a postage stamp",
+      "report": "../2026-week-13.md"
+    },
+    {
+      "fact": "One Chet player remained to play.",
+      "joke": "The front office put one folding chair in the entire waiting room.",
+      "report": "../2026-week-13.md"
+    }
+  ]
+}
