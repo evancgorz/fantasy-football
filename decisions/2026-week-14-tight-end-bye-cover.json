@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-tight-end-bye-cover",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-08T09:02:00-05:00",
+  "status": "proposed",
+  "category": "acquisition",
+  "summary": "Fill Trey McBride’s Week 14 bye with an active tight end before the respective individual lock. No claim was submitted in the read-only review.",
+  "responsible_automation": "tuesday-wednesday-acquisition",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "McBride bye, no eligible backup, full bench and IR occupied.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Fannin 10.8, Hockenson 11.6, Warren 8.9 and Barner 8.2. Each WA (Wed) with December 9 morning tooltip.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Standard waivers, fourth priority observed separately on team page, inverse standings, one-day period, trade deadline passed.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "url": "https://support.espn.com/hc/en-us/articles/360000041152-Waivers-Overview",
+      "fact": "Typical expiration 3–5 a.m. Eastern, exact league minute not exposed.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/harold-fannin-jr/stats/logs/2026/",
+      "fact": "Receiving logs and 11.7 ESPN average.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5",
+      "fact": "Fannin cleared concussion protocol before Week 13.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf#page=2",
+      "fact": "Swift and Monangai each had 12 carries Week 13.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "url": "https://www.rotowire.com/football/player/malik-nabers-17704",
+      "fact": "Nabers played through heel injury with six targets.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/jalen-hurts-making-progress-recovery-blood-clots-no-timeline-eagles-qb-return",
+      "fact": "No return timeline.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "fact": "Hockenson Thursday 8:15 p.m., Fannin and Warren Sunday 1 p.m., Barner Sunday 4:25 p.m. Eastern.",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Fannin first to check on role and matchup. Hockenson as next priority if Thursday timing and matchup work, Warren as third. Barner is a lower-cost post-waiver fallback if unclaimed.",
+    "Full roster. Price Swift first given four other backs, but verify relative health, replacement depth and playoff schedules. Compare Nabers. A justified IR opening can spare the cut if an eligible player becomes available."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Fill a zero-point bye slot. Candidate ESPN projections range 8.2–11.6 before net roster cost.",
+    "confidence": "moderate"
+  },
+  "rationale": "Week 14 seeding remains contestable. Protect McBride and scarce backup depth, and acquire one playable tight end at a justified cost.",
+  "missing_evidence": [
+    "Exact claim cutoff minute",
+    "Private pending claim/offer queue",
+    "Midweek practice and a verified legal release"
+  ],
+  "execution_conditions": [
+    "Refresh Tuesday 7 p.m. market, deadline, eligibility, injuries and depth before any submission.",
+    "Verify conditionally ordered offers/claims do not create duplicate roster spots. Complete separate Git archive after every ESPN mutation.",
+    "Verify Wednesday award before any retry. Hand off actual lineup placement to the appropriate lineup check."
+  ],
+  "fallback": "Use best eligible post-waiver free agent within roster-value guardrails if claims fail. Identify a Thursday 8:15 p.m. lock early if Hockenson becomes the choice.",
+  "recheck_at": "2026-12-08T19:00:00-05:00",
+  "deadline_at": null,
+  "verification": {
+    "observed_at": "2026-12-08T09:02:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Bye, roster and market verified. No claim submitted. ESPN lists Wednesday morning processing without an exact cutoff."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

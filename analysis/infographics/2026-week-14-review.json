@@ -1,0 +1,66 @@
+{
+  "title": "Front office discovers the bye week",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-08T09:02:00-05:00",
+  "metrics": [
+    {
+      "label": "Chet and the Jets",
+      "value": 118.6,
+      "kind": "actual",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "label": "Anna’s Bananas",
+      "value": 131.54,
+      "kind": "actual",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Find a Week 14 tight end",
+      "status": "proposed",
+      "reason": "Trey McBride is off this week. Harold Fannin Jr. is the first replacement to check.",
+      "joke": "We gave the calendar an employee review."
+    }
+  ],
+  "notes": [
+    "Tuesday 7 p.m. Eastern: acquisition check before Wednesday morning waivers.",
+    "Thursday 8:15 p.m. Eastern: Justin Jefferson’s game starts."
+  ],
+  "disclaimer": "Week 13 final as posted Tuesday. Week 14 starts at 0–0. No moves submitted.",
+  "sources": [
+    {
+      "label": "ESPN final box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "label": "ESPN team",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "label": "ESPN waiver listings",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    },
+    {
+      "label": "NFL Week 14 schedule",
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "observed_at": "2026-12-08T09:02:00-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "McBride has a scheduled week off, leaving a scoring vacancy.",
+      "joke": "Front office discovers the bye week",
+      "report": "../2026-week-14.md"
+    },
+    {
+      "fact": "McBride's bye requires advance review of waiver timing.",
+      "joke": "We gave the calendar an employee review.",
+      "report": "../2026-week-14.md"
+    }
+  ]
+}

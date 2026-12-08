@@ -94,8 +94,10 @@
     "result": "Verified authenticated matchup, legal slots, roster, current market, official Seattle inactives, public Dallas inactive list and visible activity. No ESPN mutation."
   },
   "outcome": {
-    "actual_points": null,
+    "actual_points": 5.2,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "Smith-Njigba was active and scored 5.20. No rostered substitute was legal, and adding a free agent would have required a cut. Week 13 ESPN final 118.60–131.54.",
+    "reviewed_at": "2026-12-08T09:02:00-05:00",
+    "review_report": "../analysis/2026-week-14.md"
   }
 }

@@ -106,8 +106,10 @@
     "infographic": "../analysis/infographics/2026-week-13-sunday-night.png"
   },
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": null
+    "actual_points": 8,
+    "alternative_actual_points": 13,
+    "process_review": "Pittsburgh scored 8 and available Seattle scored 13. The Seattle switch would have required a roster transaction and would not have flipped the result. Denver had already locked at the evening review.",
+    "reviewed_at": "2026-12-08T09:02:00-05:00",
+    "review_report": "../analysis/2026-week-14.md"
   }
 }

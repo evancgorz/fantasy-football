@@ -87,8 +87,10 @@
     "infographic": "../analysis/infographics/2026-week-13-tony-pollard-add.png"
   },
   "outcome": {
-    "actual_points": null,
+    "actual_points": 11.7,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "Hall was on bye. Compare the legal starting alternative Swift (3.50), and evaluate Hall's future value separately.",
+    "reviewed_at": "2026-12-08T09:02:00-05:00",
+    "review_report": "../analysis/2026-week-14.md"
   }
 }

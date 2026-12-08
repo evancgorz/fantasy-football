@@ -116,8 +116,10 @@
     "infographic": "../analysis/infographics/2026-week-13-sunday-afternoon.png"
   },
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": null
+    "actual_points": 0.4,
+    "alternative_actual_points": 23.76,
+    "process_review": "Daniels exited injured after a legal start. Love had been eligible at the same pregame lock and scored 23.76. The hypothetical swing would flip the result. No legal in-game substitution.",
+    "reviewed_at": "2026-12-08T09:02:00-05:00",
+    "review_report": "../analysis/2026-week-14.md"
   }
 }

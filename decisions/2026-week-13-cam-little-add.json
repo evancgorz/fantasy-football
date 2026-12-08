@@ -58,8 +58,10 @@
     "infographic": "../analysis/infographics/2026-week-13-cam-little-add.png"
   },
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": null
+    "actual_points": 3,
+    "alternative_actual_points": 13,
+    "process_review": "Reichard was the direct replacement and was available again by the Sunday review. Little scored 10 fewer points. A one-slot switch would not have flipped the result. Reassess stadium conditions close to kickoff.",
+    "reviewed_at": "2026-12-08T09:02:00-05:00",
+    "review_report": "../analysis/2026-week-14.md"
   }
 }
