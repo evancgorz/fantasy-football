@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-13-monday-final",
+  "season": 2026,
+  "week": 13,
+  "observed_at": "2026-12-07T19:03:00-05:00",
+  "status": "monitoring",
+  "category": "lineup",
+  "summary": "Verified Smith-Njigba is active for 8:15 p.m. Eastern and kept him in the scoring lineup. No ESPN changes. The Jets lead 113.40–110.64 actual with one receiver left for each side.",
+  "responsible_automation": "monday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Signed-in Week 13 team 3. Smith-Njigba the only playable unlocked starter. All bench receivers have locked. Taylor and Jeanty are on bye and cannot fill a WR slot. Full bench and IR.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod",
+      "fact": "113.40–110.64 actual. Pregame projection column 156.1–139.3. Smith-Njigba 24.9 and Lamb 20.4, each starting at 8:15 p.m. Eastern.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/seahawks-vs-cowboys-week-13-inactives",
+      "fact": "Official Seattle game-day list omits Smith-Njigba, Kupp and Shaheed. Starting linemen Bradford and Lucas remain out.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181659/abe-lucas-jarran-reed-among-seahawks-inactives-vs-cowboys",
+      "fact": "Published Dallas game-day list omits Lamb and Flournoy. Ferguson, Turpin and Mingo are inactive.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+      "fact": "Smith-Njigba practiced fully Friday and Saturday after rest. Kupp had limited final participation with a hip injury and no game designation.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2013%20Capsules.pdf#page=14",
+      "fact": "Smith-Njigba leads the NFL with 1,345 receiving yards and 11 touchdown catches entering this game. Dallas was 31st in passing yards allowed at 243.2 per game.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Same-kickoff available receivers: Kupp 8.1 projected, Shaheed 7.1 and Flournoy 7.0, marked free agents.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per reception, individual kickoff locks, seven bench plus one IR, one-day waivers, inverse-standings waiver priority and expired trade deadline.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "No later Jets transaction than the processed Dec. 2 Pollard and Little moves appeared.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "fact": "Processed Pittsburgh defense award visible. No pending-action indicator on the team page, and a separate private queue was not exposed.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "fact": "Jefferson's next lock is Thursday Dec. 10 at 8:15 p.m. Eastern. Daniels Sunday Dec. 13 at 1 p.m. and Love at 8:20 p.m.",
+      "observed_at": "2026-12-07T19:03:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep active Smith-Njigba, 24.9 projected and 26.4 season average. Every bench receiver has already played.",
+    "Kupp (8.1, recently limited hip), Shaheed (7.1, secondary role) and Flournoy (7.0, stronger competition for targets and a difficult matchup) are available emergency options. A full roster would require a roster opening and no upgrade justifies one."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Retain the clear highest expected-scoring legal lineup and preserve the playoff roster.",
+    "confidence": "high"
+  },
+  "rationale": "No game designation or workload restriction surfaced for Smith-Njigba, and Seattle's game-day list confirms he is available. Seattle's offensive line absences temper the matchup but do not close the receiving-role and projected-value gap. Both opponents have a receiver remaining. Keep the verified Pollard and Little placements and leave locked slots alone.",
+  "missing_evidence": [
+    "Final Week 13 score and stat corrections pending.",
+    "Separate private waiver or offer queue not exposed."
+  ],
+  "execution_conditions": [
+    "Preserve Smith-Njigba through the Monday 8:15 p.m. Eastern lock unless new confirmed availability evidence warrants a legal and beneficial replacement.",
+    "Reconcile the Week 13 result and Pollard/Little decision impact in Tuesday's weekly review. Refresh Jefferson before Thursday 8:15 p.m. and Daniels' mobility/practice against Love before Sunday 1 p.m."
+  ],
+  "fallback": "No contingency triggered. Hold Jordan Love as Week 14 quarterback insurance.",
+  "recheck_at": "2026-12-08T09:00:00-05:00",
+  "deadline_at": "2026-12-07T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-07T19:03:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Verified authenticated matchup, legal slots, roster, current market, official Seattle inactives, public Dallas inactive list and visible activity. No ESPN mutation."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
