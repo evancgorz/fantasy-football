@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-hockenson-backup-claim",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-08T19:06:06-05:00",
+  "status": "submitted",
+  "category": "waiver",
+  "summary": "Submitted T.J. Hockenson as the backup tight-end claim, with D’Andre Swift as the same conditional drop.",
+  "responsible_automation": "tuesday-wednesday-acquisition",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-08T19:06:06-05:00",
+      "fact": "After reload, Pending Moves 2 with Fannin first and Hockenson second, each to bench with Swift as the conditional release and both due Wednesday Dec. 9 morning."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-08T19:06:06-05:00",
+      "fact": "Hockenson showed WA (Wed), 11.6 projected, 11.5 average, second-ranked opponent against tight ends, Thu 8:15 p.m."
+    },
+    {
+      "url": "https://www.nfl.com/players/t-j-hockenson/stats/logs/2026/",
+      "observed_at": "2026-12-08T19:06:06-05:00",
+      "fact": "Four catches for 68 yards Week 13 and five for 73 and a touchdown Week 12."
+    }
+  ],
+  "alternatives": [
+    "Fannin remains first for the better matchup rank and later decision window.",
+    "Warren projects 8.9 against fifth-ranked Philadelphia. Compare unclaimed options after the batch if neither claim wins.",
+    "No backup claim saves a queue entry but risks an avoidable bye zero if Fannin goes to a rival and the fallback pool shrinks."
+  ],
+  "expected_benefit": {
+    "points": 11.6,
+    "basis": "ESPN player projection if awarded and started in the currently bye slot. Mutually exclusive with the Fannin claim and no immediate scoring effect.",
+    "confidence": "moderate"
+  },
+  "rationale": "Hockenson offers credible reception volume even with a difficult matchup. Claim shares Swift as conditional drop, so successful Fannin processing removes that player and leaves no legal second active opening. Cost and depth evaluation are in the first claim. ESPN has league priority fourth of four and Hockenson second within our submissions.",
+  "missing_evidence": [
+    "Exact processing minute",
+    "Final Thursday active status",
+    "Award or failure"
+  ],
+  "execution_conditions": [
+    "Persisted second in the queue, with the exact shared conditional drop and no separate lineup action.",
+    "Verify both outcomes before attempting another add."
+  ],
+  "fallback": "If Hockenson is awarded, pass placement into McBride’s spot to the Thursday lineup run. If neither award clears, refresh free-agent tight ends on Wednesday.",
+  "recheck_at": "2026-12-09T19:00:00-05:00",
+  "deadline_at": "2026-12-10T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-08T19:06:06-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Reloaded Pending Moves 2 showed Fannin queue order 1 and Hockenson queue order 2, both to bench, each with Swift the conditional release, Dec. 9 morning. Swift remained on bench; McBride remained starter on bye; actual 0.0 and projection 129.0."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
