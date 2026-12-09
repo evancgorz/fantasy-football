@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-fannin-claim",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-08T19:03:43-05:00",
+  "status": "submitted",
+  "category": "waiver",
+  "summary": "Submitted a claim for Harold Fannin Jr. with D’Andre Swift as the conditional drop. ESPN shows the claim pending Wednesday morning processing.",
+  "responsible_automation": "tuesday-wednesday-acquisition",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-08T19:03:43-05:00",
+      "fact": "Week 14 full roster, locked-by-kickoff timing, league priority 4 of 4 and saved Pending Moves 1. Fannin is scheduled for the bench if awarded and Swift remains on the bench until processing."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-08T19:03:43-05:00",
+      "fact": "Fannin 10.8 projected and 11.7 average, Hockenson 11.6 and 11.5, Warren 8.9 and 10.2. Fannin/Hockenson/Warren list Wednesday December 9 morning Eastern. Henry 16.6, Hampton 15.9, Jacobs 15.6 and Judkins 14.5 projected as replacement-market comparables."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "observed_at": "2026-12-08T19:03:43-05:00",
+      "fact": "One point per catch, seven bench spots and one occupied injured reserve, one tight end starter, standard one-day waivers reset weekly in reverse standings with no displayed fantasy dollar budget, and trades closed Dec. 2 at noon Eastern."
+    },
+    {
+      "url": "https://www.nfl.com/players/harold-fannin-jr/stats/logs/2026/",
+      "observed_at": "2026-12-08T19:03:43-05:00",
+      "fact": "NFL offensive receiving log. 11.1 last game per ESPN after concussion clearance reported December 5."
+    },
+    {
+      "url": "https://amp.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5",
+      "observed_at": "2026-12-08T19:03:43-05:00",
+      "fact": "Fannin cleared concussion protocol before Week 13."
+    },
+    {
+      "url": "https://www.nfl.com/players/d-andre-swift/stats/logs/2026/",
+      "observed_at": "2026-12-08T19:03:43-05:00",
+      "fact": "Swift had 12 carries, 35 yards and no catches Sunday after a strong receiving game against Detroit. Chicago's Week 13 gamebook in the morning report records 12 Monangai rushes."
+    },
+    {
+      "url": "https://www.chicagobears.com/schedule/2026/",
+      "observed_at": "2026-12-08T19:03:43-05:00",
+      "fact": "Chicago visits Buffalo Week 15 and hosts Green Bay on Christmas Day at 1 p.m. Eastern in Week 16."
+    },
+    {
+      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-07/harbs-on-nabers-we-got-to-get-him-targeted-more",
+      "observed_at": "2026-12-08T19:03:43-05:00",
+      "fact": "Nabers drew six targets in each of his last two games and his coach seeks more use, with no workload guarantee."
+    }
+  ],
+  "alternatives": [
+    "Hockenson gives 11.6 projected with two recent productive receiving games. New England ranks second against the position in ESPN and Hockenson locks Thursday at 8:15 p.m.",
+    "Warren gives 8.9 projected after six catches for 63 yards in his last game. Philadelphia ranks fifth against the position in ESPN.",
+    "Retain Swift and accept the bye zero or wait for free agency. Swift's 16.5 season average and Week 12 receiving output have real playoff value, with roster replacement uncertainty after Wednesday.",
+    "Drop Nabers instead. He has a heel issue and 4.7 last game but offers a healthy-game ceiling and a later receiver contingency. Retaining him preserves coverage behind an early-lock Jefferson and next to London/Olave.",
+    "Drop injured-reserve Hurts. This frees only the injured-reserve spot. No verified eligible and beneficial transfer creates an active spot."
+  ],
+  "expected_benefit": {
+    "points": 10.8,
+    "basis": "ESPN Week 14 projection versus the bye slot's zero if awarded and separately placed in the lineup; zero immediate change to actual points or current lineup projection.",
+    "confidence": "moderate"
+  },
+  "rationale": "Cover McBride’s bye in a seeding game. Choose Fannin for a strong recent baseline, better opposing tight-end matchup than the alternate priority targets, and Sunday flexibility. A poor Cleveland passing game can suppress his output. Swift ranks sixth on this roster in current running-back projections and split recent work. Robinson, Irving, Pollard, Taylor and Jeanty all have games and sufficient current role/availability evidence for three scoring spots and two reserves; Henry, Hampton, Jacobs and Judkins show comparable replacement range today but may be claimed. Swift's 16.5 average and prior receiving usage make him a real loss and he could be claimed by an opponent. Preserve Love while Daniels is questionable and three bench receivers with London’s quarterback change and Nabers’ heel to monitor. Priority cost is fourth-of-four in standard reverse-standings waivers. No budget or lineup action.",
+  "missing_evidence": [
+    "Exact Wednesday processing minute",
+    "Week 14 practice reports and Fannin/Swift recent snap and route rates",
+    "Award and future replacement market after other managers' claims"
+  ],
+  "execution_conditions": [
+    "ESPN confirmed the exact one-for-one conditional claim and displayed no fantasy dollar cost.",
+    "Any backup claim must share the same conditional drop, have later in-team priority verified and receive its own archive commit. Never treat a saved request as an award."
+  ],
+  "fallback": "Verify Wednesday awards first. If no claim processes successfully, compare available free agents or later claims. If awarded, hand off Fannin's lineup placement for before Sunday December 13 at 1 p.m. Eastern.",
+  "recheck_at": "2026-12-09T19:00:00-05:00",
+  "deadline_at": null,
+  "verification": {
+    "observed_at": "2026-12-08T19:03:43-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Reloaded Week 14 clubhouse showed Pending Moves 1 and a persisted first claim for Harold Fannin Jr. to bench and Swift conditionally to waivers. ESPN says morning of Dec. 9. Swift still on the bench; McBride in tight-end slot on bye. Clubhouse actual 0.0; projection 129.0."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
