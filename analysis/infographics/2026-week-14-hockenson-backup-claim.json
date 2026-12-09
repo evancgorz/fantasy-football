@@ -1,0 +1,45 @@
+{
+  "title": "Front office buys a second clipboard",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-08T19:06:06-05:00",
+  "metrics": [
+    {
+      "label": "Hockenson if he starts",
+      "value": 11.6,
+      "kind": "projection",
+      "observed_at": "2026-12-08T19:06:06-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Request Hockenson",
+      "status": "submitted",
+      "reason": "Backup request for a tight end. Swift leaves only if this request wins.",
+      "joke": "We now have two clipboards and still only one chair."
+    }
+  ],
+  "notes": [
+    "ESPN processes Wednesday morning, December 9. Check the actual award Wednesday at 7 p.m. Eastern.",
+    "If awarded, put Hockenson in the scoring lineup before Thursday at 8:15 p.m. Eastern."
+  ],
+  "disclaimer": "Claim pending. Projection applies only if the player is awarded and starts.",
+  "sources": [
+    {
+      "label": "ESPN Pending Moves",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-08T19:06:06-05:00"
+    },
+    {
+      "label": "ESPN player market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-08T19:06:06-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "The second claim covers the same single scoring spot.",
+      "joke": "We now have two clipboards and still only one chair.",
+      "report": "../2026-week-14.md"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-tuesday-market-review",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-08T19:08:16-05:00",
+  "status": "monitoring",
+  "category": "retain",
+  "summary": "Hold Pittsburgh defense, Cam Little and remaining roster through Wednesday processing. Review pending claims before evaluating post-waiver free agents.",
+  "responsible_automation": "tuesday-wednesday-acquisition",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-08T19:08:16-05:00",
+      "fact": "0.0 actual, full 16-player active roster and Hurts on injured reserve. Exactly two pending waiver requests."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "observed_at": "2026-12-08T19:08:16-05:00",
+      "fact": "0–0 actual. ESPN projected 129.0 to 107.8. PAYrents has LaPorta while our starter McBride is idle."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-08T19:08:16-05:00",
+      "fact": "Warren at 8.9 against Philadelphia and Barner at 8.6 against the Giants are post-processing candidates. Barner scored 16.6 last week but averages 7.5. Both still on Wednesday waivers tonight. Loveland has a zero projection and no established active workload for Week 14. Chicago projects 8.2 in a favorable Miami matchup, Seattle 8.1 with an 8.8 season average, and Denver 5.7. Pittsburgh 6.1 with 8.9 average and documented favorable title-round options. A direct swap either risks losing Pittsburgh or uses another bench slot, plus league waiver priority. Recheck Seattle/Chicago as free agents after processing and requirements for holding over playoffs. Kicker Sanders 10.7 with 10.2 season average, Shrader 10.1 with 10.6, and Reichard 10.0 with 10.1. Little 10.4 with 10.8 average and Monday flexibility. None offers enough dependable improvement to give up Little or use a waiver claim."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "observed_at": "2026-12-08T19:08:16-05:00",
+      "fact": "No newer processed Jets acquisition than December 2 Pollard and Little in visible activity. Pending Moves shows two waivers; no separate incoming-offer queue was exposed and trade deadline has passed."
+    },
+    {
+      "url": "https://support.espn.com/hc/en-us/articles/360000041152-Waivers-Overview",
+      "observed_at": "2026-12-08T19:08:16-05:00",
+      "fact": "ESPN support lists typical 3–5 a.m. Eastern, but the player-specific site and claims show Wednesday morning without minute."
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-08T19:08:16-05:00",
+      "fact": "Smith-Njigba plays Saturday Dec. 19 at 5 p.m. Eastern. Hurts if activated also plays then. Swift if retained plays Saturday at 8:20 p.m."
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "observed_at": "2026-12-08T19:08:16-05:00",
+      "fact": "Hurts if activated Christmas Eve 8:15 p.m.; Love and any retained Swift Christmas Day 1 p.m.; Smith-Njigba Christmas Day 8:15 p.m. Eastern."
+    }
+  ],
+  "alternatives": [
+    "Warren at 8.9 against Philadelphia and Barner at 8.6 against the Giants are post-processing candidates. Barner scored 16.6 last week but averages 7.5. Both still on Wednesday waivers tonight. Loveland has a zero projection and no established active workload for Week 14.",
+    "Chicago projects 8.2 in a favorable Miami matchup, Seattle 8.1 with an 8.8 season average, and Denver 5.7. Pittsburgh 6.1 with 8.9 average and documented favorable title-round options. A direct swap either risks losing Pittsburgh or uses another bench slot, plus league waiver priority. Recheck Seattle/Chicago as free agents after processing and requirements for holding over playoffs.",
+    "Kicker Sanders 10.7 with 10.2 season average, Shrader 10.1 with 10.6, and Reichard 10.0 with 10.1. Little 10.4 with 10.8 average and Monday flexibility. None offers enough dependable improvement to give up Little or use a waiver claim."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Preserve priority and defensive playoff options while two tight-end requests process. Compare alternatives after reviewing awards.",
+    "confidence": "moderate"
+  },
+  "rationale": "Two mutually exclusive claims cover an immediate scoring hole. Warren and Barner are comparable lower-projection fallbacks, so reserve another claim for verified results and free-agent prices. Seattle or Chicago can offer roughly two projected Week 14 points, but losing Pittsburgh's playoff utility against Carolina and Tennessee or sacrificing another reserve is a meaningful cost. Hold Little on stronger season average. No separate IR roster opening or current trade window.",
+  "missing_evidence": [
+    "Award results, exact Wednesday processing minute, final practice statuses, future weather and flexes",
+    "Separate closed-window offer queue",
+    "Configured Windows PowerShell infographic renderer unavailable in current environment"
+  ],
+  "execution_conditions": [
+    "Verify awards Wednesday before retry; no lineup swap in acquisition duty.",
+    "Reassess Jefferson and any Hockenson start before Thursday 8:15 p.m. Eastern; if Fannin receives the slot use his Sunday 1 p.m. lock."
+  ],
+  "fallback": "If neither claim clears, compare Warren and Barner and the then-available market before the next affected kickoff. Flag Sunday 1 p.m. Daniels practice and later Love fallback.",
+  "recheck_at": "2026-12-09T19:00:00-05:00",
+  "deadline_at": "2026-12-10T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-08T19:08:16-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Clubhouse, waiver queue, league settings, trade deadline, current box score, market and activity reviewed. Two individually archived submissions; no other ESPN change."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

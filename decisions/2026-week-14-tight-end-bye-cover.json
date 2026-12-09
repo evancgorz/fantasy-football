@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "observed_at": "2026-12-08T09:02:00-05:00",
-  "status": "proposed",
+  "status": "superseded",
   "category": "acquisition",
   "summary": "Fill Trey McBride’s Week 14 bye with an active tight end before the respective individual lock. No claim was submitted in the read-only review.",
   "responsible_automation": "tuesday-wednesday-acquisition",
@@ -93,6 +93,7 @@
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "The Tuesday run refreshed the market and separately submitted and verified Fannin as first and Hockenson as backup. This planning record is superseded by the two submitted records. No award yet. See 2026-week-14-fannin-claim.json and 2026-week-14-hockenson-backup-claim.json.",
+    "reviewed_at": "2026-12-08T19:08:16-05:00"
   }
 }
