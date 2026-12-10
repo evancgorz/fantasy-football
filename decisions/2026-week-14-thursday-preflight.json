@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-thursday-preflight",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-10T17:08:04-05:00",
+  "status": "proposed",
+  "category": "lineup",
+  "summary": "Read-only Thursday preflight. Retain Jefferson in a receiver slot if active tonight. Fannin reportedly returned to practice and is the preferred McBride bye cover subject to recheck.",
+  "responsible_automation": "thursday-final-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Authenticated ESPN team 3 league 582597924 season 2026 Week 14. Jefferson in a receiver slot; McBride starter on bye; Fannin on bench marked questionable and both move controls available. No pending indicator. Full roster with nine starters, seven bench and Hurts on injured reserve."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "One point per reception, 16 roster plus one injured reserve, individual kickoff locks, standard waivers and Dec. 2 noon Eastern trade deadline."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Latest visible Jets processed move is Wednesday Fannin/Swift. No separate offer queue surfaced."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Actual 0–0 in team matchup. Starter-table predictions 129.1–107.8."
+    },
+    {
+      "url": "https://amp.nfl.com/news/nfl-week-14-injury-report-2026-season",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Final Thursday designations list neither Jefferson nor Hockenson; official inactives not yet verified at preflight."
+    },
+    {
+      "url": "https://www.nfl.com/players/justin-jefferson/stats/logs/2026/",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "13 catches, 219 yards and a touchdown last game."
+    },
+    {
+      "url": "https://www.clevelandbrowns.com/team/injury-report/week/reg-14",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Fannin missed Wednesday with a groin injury. Thursday reps field was blank in the official table at preflight."
+    },
+    {
+      "url": "https://www.rotoballer.com/player-news?pid=30001315&sport=",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Dec. 10 1:25 p.m. report citing ESPN’s Daniel Oyefusi said Fannin returned to Thursday practice."
+    },
+    {
+      "url": "https://www.commanders.com/team/injury-report/week/reg-14",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Daniels progressed from limited Wednesday to full Thursday; Friday/game status pending."
+    },
+    {
+      "url": "https://www.giants.com/team/injury-report/week/reg-14",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Nabers limited Wed and Thu with heel injury."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Free-agent Hockenson 11.6 tonight, Warren 8.9 Sun 1, Barner 8.6 Sun 4:25, Kraft 7.8 Sun 8:20."
+    },
+    {
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Jefferson and Hockenson Thu 8:15; Fannin and Daniels Sun 1. No rostered gap this week before Thursday or Sunday normal checks."
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Smith-Njigba Sat Dec. 19 at 5 p.m."
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "observed_at": "2026-12-10T17:08:04-05:00",
+      "fact": "Love Christmas Day 1 p.m.; Smith-Njigba Christmas Day 8:15 p.m.; designated Week 16 flex games still TBD."
+    }
+  ],
+  "alternatives": [
+    "Jefferson 19.8 projected, recent 13 catches for 219 yards and a score. Active-looking at preflight and absent from final injury designations. Olave 14.0 (Sun 1), Nabers 13.8 (Sun 4:25, heel limited Wed/Thu) and London 13.5 (Sun 1, quarterback change) provide contingency only. Leave Jefferson in a receiver slot to preserve Sunday flex options.",
+    "Fannin 10.8 versus McBride on bye. Reported back at Thursday practice, precise participation and Sunday status unconfirmed. If no setback, move Fannin into the scoring spot at the action check and confirm Sunday. If he is later inactive, evaluate Warren (8.9 Sun 1) and Barner (8.6 Sun 4:25) with then-current availability. Kraft (7.8 Sun 8:20) is later fallback.",
+    "Hockenson 11.6 free agent before tonight 8:15, 11.5 season average, ESPN’s second-ranked defense against tight ends, and no Thursday game designation. Hypothetical 0.8 projection edge does not outweigh losing Fannin or another useful reserve after Fannin returned to practice and with later fallbacks. Reconsider only on material negative news and a verified legal one-for-one route.",
+    "For Sunday keep lineup decisions open: Robinson 18.0 and Irving 20.2 have strong roles. Pollard 17.0 vs Taylor 17.1 or Jeanty 16.5 remains close. Review recent share, workloads, and kickoff flexibility at Sunday action, and keep Love as Daniels’ active fallback. Pittsburgh and Little retain their Monday slots until defense/kicker review."
+  ],
+  "expected_benefit": {
+    "points": 10.8,
+    "basis": "Fannin’s displayed projection of 10.8 versus McBride’s scheduled week off, if active and placed in the scoring lineup.",
+    "confidence": "moderate"
+  },
+  "rationale": "Protect Jefferson’s earliest lock and keep a flexible Sunday slot. Fannin's reported return with multiple Sunday alternatives justifies carrying the Sunday decision rather than paying another roster slot for Hockenson on a close projection. If the latest evidence stays favorable at 7 p.m., place Fannin in the scoring slot ahead of Sunday so the backup remains in place even if the next check is interrupted.",
+  "missing_evidence": [
+    "Thursday official game-day inactives at preflight",
+    "Fannin’s precise Thursday reps, Friday status and Sunday inactive list",
+    "Final Week 16 flexes and separate trade-offer queue",
+    "Configured Windows infographic renderer"
+  ],
+  "execution_conditions": [
+    "At 7 p.m. Eastern refresh official Thursday inactives before 8:15 p.m. Keep Jefferson in WR if active; if unexpectedly inactive use highest expected available Sunday WR and preserve flex.",
+    "Refresh Fannin official participation and market. If no meaningful regression, execute Fannin for McBride in TE as a separate verified lineup change with its own archive. Retain McBride. If new evidence indicates likely absence, re-evaluate same-slot market and drop cost before Hockenson closes at 8:15 p.m.",
+    "On Sunday check Fannin and Daniels by noon and act before 1 p.m. Confirm remaining slots through afternoon, Sunday night and Monday."
+  ],
+  "fallback": "If Fannin is out and Hockenson has locked, prioritize available Warren before Sunday 1 p.m., with Barner before 4:25 p.m. or Kraft before 8:20 p.m. only after checking live replacement value and roster capacity.",
+  "recheck_at": "2026-12-10T19:00:00-05:00",
+  "deadline_at": "2026-12-10T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-10T17:08:04-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Signed-in clubhouse, Week 14 unchanged lineup, ESPN rules, market and activity inspected. No mutation during the read-only window.",
+    "source_briefing": "../analysis/infographics/2026-week-14-thursday-preflight.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

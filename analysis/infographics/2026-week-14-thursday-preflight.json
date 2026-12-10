@@ -1,0 +1,50 @@
+{
+  "title": "The scoring chair is technically occupied",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-10T17:08:04-05:00",
+  "metrics": [
+    {
+      "label": "Fannin if he starts",
+      "value": 10.8,
+      "kind": "projection",
+      "observed_at": "2026-12-10T17:08:04-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Start Fannin if the injury check holds",
+      "status": "proposed",
+      "reason": "McBride has the week off. Fannin returned to practice according to a Thursday report.",
+      "joke": "The front office assigned one chair to a man who has the week off."
+    }
+  ],
+  "notes": [
+    "Check Jefferson’s game-day availability before Thursday Dec. 10 at 8:15 p.m. Eastern.",
+    "Check Fannin’s game-day availability before Sunday Dec. 13 at 1 p.m. Eastern."
+  ],
+  "disclaimer": "Read-only check. No lineup edit has been made.",
+  "sources": [
+    {
+      "label": "ESPN clubhouse",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-10T17:08:04-05:00"
+    },
+    {
+      "label": "Thursday practice report",
+      "url": "https://www.rotoballer.com/player-news?pid=30001315&sport=",
+      "observed_at": "2026-12-10T17:08:04-05:00"
+    },
+    {
+      "label": "NFL schedule",
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "observed_at": "2026-12-10T17:08:04-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "McBride remains in the scoring slot during his scheduled bye.",
+      "joke": "The front office assigned one chair to a man who has the week off.",
+      "report": "../2026-week-14.md"
+    }
+  ]
+}
