@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "observed_at": "2026-12-08T19:03:43-05:00",
-  "status": "submitted",
+  "status": "completed",
   "category": "waiver",
   "summary": "Submitted a claim for Harold Fannin Jr. with D’Andre Swift as the conditional drop. ESPN shows the claim pending Wednesday morning processing.",
   "responsible_automation": "tuesday-wednesday-acquisition",
@@ -50,6 +50,11 @@
       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-07/harbs-on-nabers-we-got-to-get-him-targeted-more",
       "observed_at": "2026-12-08T19:03:43-05:00",
       "fact": "Nabers drew six targets in each of his last two games and his coach seeks more use, with no workload guarantee."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "ESPN Recent Activity shows the Dec. 9 3:51 a.m. Eastern waiver add of Fannin and conditional drop of Swift. Waiver Report confirms award. Clubhouse has Fannin on bench, Swift absent, and McBride still in the tight-end slot on bye."
     }
   ],
   "alternatives": [
@@ -78,13 +83,21 @@
   "recheck_at": "2026-12-09T19:00:00-05:00",
   "deadline_at": null,
   "verification": {
-    "observed_at": "2026-12-08T19:03:43-05:00",
-    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
-    "result": "Reloaded Week 14 clubhouse showed Pending Moves 1 and a persisted first claim for Harold Fannin Jr. to bench and Swift conditionally to waivers. ESPN says morning of Dec. 9. Swift still on the bench; McBride in tight-end slot on bye. Clubhouse actual 0.0; projection 129.0."
+    "observed_at": "2026-12-09T19:00:31-05:00",
+    "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+    "result": "ESPN Recent Activity shows the Dec. 9 3:51 a.m. Eastern waiver add of Fannin and conditional drop of Swift. Waiver Report confirms award. Clubhouse has Fannin on bench, Swift absent, and McBride still in the tight-end slot on bye.",
+    "source_briefing": "../analysis/infographics/2026-week-14-wednesday-waiver-review.json"
   },
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "ESPN Recent Activity shows the Dec. 9 3:51 a.m. Eastern waiver add of Fannin and conditional drop of Swift. Waiver Report confirms award. Clubhouse has Fannin on bench, Swift absent, and McBride still in the tight-end slot on bye.",
+    "reviewed_at": "2026-12-09T19:00:31-05:00",
+    "review_report": "../analysis/2026-week-14.md"
+  },
+  "submission_verification": {
+    "observed_at": "2026-12-08T19:03:43-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Reloaded Week 14 clubhouse showed Pending Moves 1 and a persisted first claim for Harold Fannin Jr. to bench and Swift conditionally to waivers. ESPN says morning of Dec. 9. Swift still on the bench; McBride in tight-end slot on bye. Clubhouse actual 0.0; projection 129.0."
   }
 }

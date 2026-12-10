@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "observed_at": "2026-12-08T19:06:06-05:00",
-  "status": "submitted",
+  "status": "rejected",
   "category": "waiver",
   "summary": "Submitted T.J. Hockenson as the backup tight-end claim, with D’Andre Swift as the same conditional drop.",
   "responsible_automation": "tuesday-wednesday-acquisition",
@@ -25,6 +25,11 @@
       "url": "https://www.nfl.com/players/t-j-hockenson/stats/logs/2026/",
       "observed_at": "2026-12-08T19:06:06-05:00",
       "fact": "Four catches for 68 yards Week 13 and five for 73 and a touchdown Week 12."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "ESPN Waiver Report marked Hockenson unsuccessful because a player involved had already been dropped. Swift had already been released on the successful Fannin claim. Hockenson remains a free agent."
     }
   ],
   "alternatives": [
@@ -51,13 +56,21 @@
   "recheck_at": "2026-12-09T19:00:00-05:00",
   "deadline_at": "2026-12-10T20:15:00-05:00",
   "verification": {
-    "observed_at": "2026-12-08T19:06:06-05:00",
-    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
-    "result": "Reloaded Pending Moves 2 showed Fannin queue order 1 and Hockenson queue order 2, both to bench, each with Swift the conditional release, Dec. 9 morning. Swift remained on bench; McBride remained starter on bye; actual 0.0 and projection 129.0."
+    "observed_at": "2026-12-09T19:00:31-05:00",
+    "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+    "result": "ESPN Waiver Report marked Hockenson unsuccessful because a player involved had already been dropped. Swift had already been released on the successful Fannin claim. Hockenson remains a free agent.",
+    "source_briefing": "../analysis/infographics/2026-week-14-wednesday-waiver-review.json"
   },
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "ESPN Waiver Report marked Hockenson unsuccessful because a player involved had already been dropped. Swift had already been released on the successful Fannin claim. Hockenson remains a free agent.",
+    "reviewed_at": "2026-12-09T19:00:31-05:00",
+    "review_report": "../analysis/2026-week-14.md"
+  },
+  "submission_verification": {
+    "observed_at": "2026-12-08T19:06:06-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Reloaded Pending Moves 2 showed Fannin queue order 1 and Hockenson queue order 2, both to bench, each with Swift the conditional release, Dec. 9 morning. Swift remained on bench; McBride remained starter on bye; actual 0.0 and projection 129.0."
   }
 }

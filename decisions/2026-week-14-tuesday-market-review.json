@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "observed_at": "2026-12-08T19:08:16-05:00",
-  "status": "monitoring",
+  "status": "superseded",
   "category": "retain",
   "summary": "Hold Pittsburgh defense, Cam Little and remaining roster through Wednesday processing. Review pending claims before evaluating post-waiver free agents.",
   "responsible_automation": "tuesday-wednesday-acquisition",
@@ -78,6 +78,7 @@
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "Wednesday completed the pending waivers review. Fannin awarded, Hockenson backup unsuccessful because Swift was already released. See the Wednesday waiver review record.",
+    "reviewed_at": "2026-12-09T19:00:31-05:00"
   }
 }

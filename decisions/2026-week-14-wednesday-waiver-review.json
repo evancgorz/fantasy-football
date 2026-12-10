@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-wednesday-waiver-review",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-09T19:00:31-05:00",
+  "status": "monitoring",
+  "category": "waiver",
+  "summary": "Verified the Fannin/Swift award and the unavailable shared-drop backup. Preserve the roster while tracking Fannin’s groin before Thursday and Sunday lineup deadlines.",
+  "responsible_automation": "tuesday-wednesday-acquisition",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "ESPN Recent Activity shows the Dec. 9 3:51 a.m. Eastern waiver add of Fannin and conditional drop of Swift. Waiver Report confirms award. Clubhouse has Fannin on bench, Swift absent, and McBride still in the tight-end slot on bye. ESPN Waiver Report marked Hockenson unsuccessful because a player involved had already been dropped. Swift had already been released on the successful Fannin claim. Hockenson remains a free agent."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Official displayed Dec. 9 3:51 a.m. add/drop."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Authenticated Week 14 team 3. Fannin bench and questionable. Swift absent. Nine occupied starter slots, seven bench and Hurts on injured reserve. No pending indicator."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Head-to-head points with one point per catch, individual kickoff locks, standard one-day waivers without a fantasy cash budget and closed Dec. 2 noon trade deadline."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Clubhouse actual 0–0, starter table projections 129.1–107.8. Header projected summaries returned zeros despite nonzero position tables."
+    },
+    {
+      "url": "https://www.clevelandbrowns.com/team/injury-report/week/reg-14",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Fannin did not practice Wednesday with a groin issue. No game designation posted yet."
+    },
+    {
+      "url": "https://www.nfl.com/players/harold-fannin-jr/stats/logs/2026/",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Fannin five catches for 61 yards against Cincinnati and six for 52 the prior game."
+    },
+    {
+      "url": "https://www.giants.com/team/injury-report/week/reg-14",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Nabers limited Wednesday with heel injury."
+    },
+    {
+      "url": "https://amp.nfl.com/news/nfl-week-14-injury-report-2026-season",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Jefferson and Hockenson absent from final Thursday game designations."
+    },
+    {
+      "url": "https://www.commanders.com/news/final-thoughts-positive-updates-on-jayden-daniels",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Daniels was expected to practice after clean ankle MRI. ESPN still questionable; current Wednesday workload unverified."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Hockenson, Warren, Barner, Henry, Purdy, Chicago, Seattle, Denver and comparison kickers available as free agents."
+    },
+    {
+      "url": "https://www.nfl.com/players/aj-barner/stats/logs/2026/",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Barner ran for two touchdowns last game alongside one reception."
+    },
+    {
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Thursday 8:15 p.m. Jefferson/Hockenson. Sunday 1 p.m. Fannin, Warren and Daniels. Sunday 4:25 p.m. Barner; 8:20 p.m. Love."
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Smith-Njigba’s Dec. 19 5 p.m. Saturday kickoff."
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "observed_at": "2026-12-09T19:00:31-05:00",
+      "fact": "Love and Smith-Njigba have Dec. 25 kickoffs at 1 and 8:15 p.m. respectively. Four other roster-relevant games remain TBD including two Saturday flex slots."
+    }
+  ],
+  "alternatives": [
+    "Keep Fannin, 10.8 projected, 11.7 average, five catches for 61 yards last week. Base case returns to practice and plays. Downside is late inactive or reduced usage. Upside is normal involvement against ESPN’s 17th-ranked opponent versus the position.",
+    "Hockenson is a free agent at 11.6, 11.5 average, 4 catches for 68 yards last game, with no Thursday game designation and a tough second-ranked matchup. If Fannin gets worse before Thursday's review, compare a direct replacement and loss of Fannin against securing an active tight end by 8:15 p.m.",
+    "Warren is a free agent at 8.9, 10.2 average, six catches for 63 yards last appearance, Sunday 1 p.m. vs fifth-ranked Philadelphia. Barner is a free agent at 8.6, 7.5 average, Sunday 4:25 p.m.; 16.6 last game partly came from two rushing touchdowns.",
+    "Henry (16.6 projected, 15.8 average) is a free agent but no additional bench back materially improves the five-back room. Purdy (20.0, 23.1 average) is a stronger projection than Love this week but plays earlier and no additional cut is justified within this verification. Reassess as part of quarterback lineup prep only if new health news changes the need.",
+    "Chicago 8.2, Seattle 8.1 and Denver 5.7 are free agents against Pittsburgh's 6.1. Seattle/Chicago offer small one-week gains but a direct replacement risks losing the 8.9 season average Pittsburgh unit and its Carolina/Tennessee title-round matchups. A second defense costs a reserve.",
+    "Cam Little 10.4 and 10.8 average with a Monday kickoff. Free-agent kickers Sanders (10.7/10.2), Shrader (10.1/10.6) and Reichard (10.0/10.1) lack a clear enough gain for a swap."
+  ],
+  "expected_benefit": {
+    "points": 10.8,
+    "basis": "Fannin’s ESPN projection compared with the bye slot, conditional on playing and a separate starter placement. No points from the award itself.",
+    "confidence": "moderate"
+  },
+  "rationale": "Award restores coverage without a second active roster release. One Wednesday missed practice and credible Sunday free agents favor monitoring Fannin over a preemptive release. Roster is full so an extra tight end would cost an additional player. Fannin remains a Sunday lineup handoff, with early injury and Thursday Hockenson contingency. No new ESPN mutation.",
+  "missing_evidence": [
+    "Fannin’s Thursday/Friday workload and final availability, verified Daniels Wednesday participation, current route/snap rates, private trade queue and Week 16 flexes",
+    "Configured Windows infographic renderer unavailable"
+  ],
+  "execution_conditions": [
+    "Thursday 5 p.m. preflight stays read-only; review Fannin and Hockenson availability and Jefferson before the Thursday 7 p.m. action check.",
+    "If Fannin’s outlook materially worsens, Thursday 7 p.m. checks Hockenson terms before his 8:15 p.m. kickoff; otherwise keep Sunday Warren and Barner contingency.",
+    "Confirm Fannin and Daniels by Sunday noon before 1 p.m.; place Fannin if active and suitable or execute an eligible fallback in lineup duty."
+  ],
+  "fallback": "If Fannin is out, act before Warren's Sunday 1 p.m. kickoff if still the best available or Barner's 4:25 p.m. kickoff. McBride stays on the roster.",
+  "recheck_at": "2026-12-10T17:00:00-05:00",
+  "deadline_at": "2026-12-10T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-09T19:00:31-05:00",
+    "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+    "result": "ESPN Recent Activity shows the Dec. 9 3:51 a.m. Eastern waiver add of Fannin and conditional drop of Swift. Waiver Report confirms award. Clubhouse has Fannin on bench, Swift absent, and McBride still in the tight-end slot on bye. ESPN Waiver Report marked Hockenson unsuccessful because a player involved had already been dropped. Swift had already been released on the successful Fannin claim. Hockenson remains a free agent.",
+    "source_briefing": "../analysis/infographics/2026-week-14-wednesday-waiver-review.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

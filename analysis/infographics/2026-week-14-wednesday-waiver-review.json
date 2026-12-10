@@ -1,0 +1,54 @@
+{
+  "title": "New tight end issued a bench chair",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-09T19:00:31-05:00",
+  "metrics": [
+    {
+      "label": "Fannin if he starts",
+      "value": 10.8,
+      "kind": "projection",
+      "observed_at": "2026-12-09T19:00:31-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Harold Fannin Jr. added",
+      "status": "executed",
+      "reason": "ESPN awarded the tight-end claim. Fannin is on the bench.",
+      "joke": "The front office assigned the new arrival a chair. The scoring chair is in a different department."
+    },
+    {
+      "label": "Backup request closed",
+      "status": "rejected",
+      "reason": "Swift was already released with the Fannin award."
+    }
+  ],
+  "notes": [
+    "Fannin missed Wednesday practice with a groin issue. Check Thursday before 8:15 p.m. Eastern and Sunday before 1 p.m. Eastern."
+  ],
+  "disclaimer": "Fannin's projection assumes he plays and is placed in the scoring lineup.",
+  "sources": [
+    {
+      "label": "ESPN Waiver Report",
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "observed_at": "2026-12-09T19:00:31-05:00"
+    },
+    {
+      "label": "ESPN clubhouse",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-09T19:00:31-05:00"
+    },
+    {
+      "label": "Browns Wednesday practice report",
+      "url": "https://www.clevelandbrowns.com/team/injury-report/week/reg-14",
+      "observed_at": "2026-12-09T19:00:31-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Fannin is rostered on the bench. McBride remains in the scoring slot.",
+      "joke": "The front office assigned the new arrival a chair. The scoring chair is in a different department.",
+      "report": "../2026-week-14.md"
+    }
+  ]
+}
