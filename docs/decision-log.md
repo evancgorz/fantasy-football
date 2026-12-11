@@ -718,3 +718,7 @@ ESPN activity records the 3:51 a.m. Eastern Fannin award and Swift release. The 
 ### 2026-12-10T17:08:04-05:00 — Week 14 — Thursday read-only lineup preflight
 
 Verified signed-in lineup and legal locks. Jefferson remains in a receiver spot before tonight’s 8:15 p.m. Eastern kickoff. Fannin reportedly returned to Thursday practice and remains on bench with McBride on bye. Refresh official inactives and practice at 7 p.m. If Fannin’s outlook holds, hand off placing him in the scoring slot and rechecking him Sunday before 1 p.m. No ESPN mutation. [Team](https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026) · [Record](../decisions/2026-week-14-thursday-preflight.json) · [Report](../analysis/2026-week-14.md#thursday-read-only-preflight--december-10)
+
+### 2026-12-10T19:05:21-05:00 — Week 14 — Started Fannin over McBride
+
+ESPN saved the tight-end slot change and reload verified Fannin starting, McBride on the bench on his bye, and Jefferson still at receiver. Cleveland confirmed Fannin limited Thursday after missing Wednesday with a groin injury. Jets projected 139.7, previously 129.0. Actual 0–0. No additional roster transaction. Recheck Fannin Sunday noon before his 1 p.m. Eastern kickoff. [ESPN](https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026) · [Decision](../decisions/2026-week-14-thursday-fannin-start.json) · [Week 14 report](../analysis/2026-week-14.md#thursday-final-lineup--december-10)

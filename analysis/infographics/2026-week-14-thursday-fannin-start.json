@@ -1,0 +1,44 @@
+{
+  "title": "Tight end moved into the scoring chair",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-10T19:05:21-05:00",
+  "metrics": [
+    {
+      "label": "Fannin projection",
+      "value": 10.8,
+      "kind": "projection",
+      "observed_at": "2026-12-10T19:05:21-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Started Harold Fannin Jr.",
+      "status": "executed",
+      "reason": "Trey McBride has a scheduled week off and remains on the bench.",
+      "joke": "The scoring chair has finally been assigned to someone with a game."
+    }
+  ],
+  "notes": [
+    "Fannin's groin injury limited Thursday practice. Recheck before Sunday's 1 p.m. Eastern kickoff."
+  ],
+  "disclaimer": "Projection only. Actual matchup score remains 0–0.",
+  "sources": [
+    {
+      "label": "ESPN saved lineup",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-10T19:05:21-05:00"
+    },
+    {
+      "label": "Browns injury report",
+      "url": "https://www.clevelandbrowns.com/team/injury-report/week/reg-14",
+      "observed_at": "2026-12-10T19:05:21-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Fannin is scheduled to play and replaced an idle starter.",
+      "joke": "The scoring chair has finally been assigned to someone with a game.",
+      "report": "../2026-week-14.md"
+    }
+  ]
+}

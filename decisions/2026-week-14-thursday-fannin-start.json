@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-thursday-fannin-start",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-10T19:05:21-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Started Harold Fannin Jr. at tight end for Trey McBride, who is on bye. ESPN saved and persisted both slots.",
+  "responsible_automation": "thursday-final-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-10T19:05:21-05:00",
+      "fact": "ESPN displayed Moves Saved. After reload, Week 14 shows Fannin at starting tight end, McBride on the bench, Jefferson still at wide receiver, and 139.7 projected with 0.0 actual. Both tight ends remain rostered. Before the move the clubhouse projected 129.0 points."
+    },
+    {
+      "url": "https://www.clevelandbrowns.com/team/injury-report/week/reg-14",
+      "observed_at": "2026-12-10T19:05:21-05:00",
+      "fact": "Official injury report lists Wednesday did not practice and Thursday limited with a groin injury. Friday game status has not been issued."
+    },
+    {
+      "url": "https://www.nfl.com/players/harold-fannin-jr/stats/logs/2026/",
+      "observed_at": "2026-12-10T19:05:21-05:00",
+      "fact": "Five catches for 61 yards in Week 13; six for 52 in his previous game."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-10T19:05:21-05:00",
+      "fact": "Hockenson free agent at 11.6 against ESPN's second-ranked tight-end matchup and Thursday 8:15 kickoff. Warren 8.9 Sun 1 and Kraft 7.8 Sun 8:20 were still free agents."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "observed_at": "2026-12-10T19:05:21-05:00",
+      "fact": "Actual 0–0. Last pre-move matchup table 129.0–104.3 projected. Team reload gives 139.7 for the Jets."
+    },
+    {
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "observed_at": "2026-12-10T19:05:21-05:00",
+      "fact": "Fannin and Daniels Sun Dec. 13 at 1 p.m. Eastern. Jefferson Thu Dec. 10 at 8:15 p.m."
+    },
+    {
+      "url": "https://www.commanders.com/team/injury-report/week/reg-14",
+      "observed_at": "2026-12-10T19:05:21-05:00",
+      "fact": "Daniels full Thursday after limited Wednesday."
+    },
+    {
+      "url": "https://amp.nfl.com/news/nfl-week-14-injury-report-2026-season",
+      "observed_at": "2026-12-10T19:05:21-05:00",
+      "fact": "No final Thursday injury designation for Jefferson. Kept his established receiver slot."
+    }
+  ],
+  "alternatives": [
+    "Leave bye player McBride starting until Sunday. Swapping now protects against access trouble and leaves Fannin's spot adjustable until Sunday.",
+    "Add Hockenson at 11.6, requiring a player release on a full roster. His 0.8 displayed edge against New England does not justify losing Fannin or other depth now that Fannin is practicing. Atlanta is a better matchup by ESPN rank.",
+    "If Fannin cannot play at 1 p.m., screen Warren, Barner and Kraft in updated market and use best legal available pickup before the applicable kickoff. Keep McBride."
+  ],
+  "expected_benefit": {
+    "points": 10.8,
+    "basis": "Fannin's player projection adjacent to a zero-point bye. Displayed Jets totals moved from 129.0 to 139.7 at ESPN's rounding precision. Actual points are unchanged.",
+    "confidence": "moderate"
+  },
+  "rationale": "Fannin returned to limited practice and is the only rostered tight end scheduled to play. A reversible slot swap protects the scoring spot without an additional roster release. Fannin can be evaluated at Sunday noon with viable later options if unavailable.",
+  "missing_evidence": [
+    "Fannin final injury status, actual Sunday availability and workload",
+    "Configured Windows briefing renderer"
+  ],
+  "execution_conditions": [
+    "Verified both occupied slots after ESPN reload and left Jefferson at receiver."
+  ],
+  "fallback": "Sunday noon: verify Fannin and Daniels before 1 p.m. Update eligible tight end if Fannin is out; consider Jordan Love if Daniels is unavailable or materially limited.",
+  "recheck_at": "2026-12-13T12:00:00-05:00",
+  "deadline_at": "2026-12-13T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-10T19:05:21-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "ESPN displayed Moves Saved. After reload, Week 14 shows Fannin at starting tight end, McBride on the bench, Jefferson still at wide receiver, and 139.7 projected with 0.0 actual. Both tight ends remain rostered.",
+    "source_briefing": "../analysis/infographics/2026-week-14-thursday-fannin-start.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
