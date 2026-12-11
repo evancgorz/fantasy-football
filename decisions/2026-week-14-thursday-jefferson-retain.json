@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-thursday-jefferson-retain",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-10T19:08:22-05:00",
+  "status": "completed",
+  "category": "retain",
+  "summary": "Kept Jefferson in the wide receiver slot for Thursday, with game-day ESPN inactive entries and the official injury designations checked.",
+  "responsible_automation": "thursday-final-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Jefferson at WR, 19.8 projected, unlocked ahead of 8:15 p.m. Eastern. No injury badge. Olave 14.0, Nabers 13.8, London 13.5. No pending indicator and 4 of 4 waiver order."
+    },
+    {
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873109",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "ESPN Gamecast injury table included game-day Inactive and coach's decision entries, with Jefferson and Hockenson absent. It also listed Jefferson as Minnesota’s lead receiver. The primary team's standalone game-day list was not retrievable."
+    },
+    {
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Final Thursday injury designations omit Jefferson and list 8:15 p.m. Eastern kickoff."
+    },
+    {
+      "url": "https://www.nfl.com/players/justin-jefferson/stats/logs/2026/",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "13 catches, 219 yards and a touchdown last game, after games with 7 and 8 catches."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Verified one point per catch, individual kickoff locks, 16 active spots, seven bench, one IR, standard one-day waivers, one starting tight end and Dec. 2 trade deadline."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Processed Fannin/Swift remains the latest roster transaction. No separate incoming-offer queue surfaced."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Reloaded after tight-end change: actual 0–0 on clubhouse, projected 139.7–104.3 in starter table."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Warren 8.9, Barner 8.6 and Kraft 7.8 remained free agents at 1 p.m., 4:25 p.m. and 8:20 p.m. Sunday respectively. Chicago defense 8.2 and Seattle 8.1 remain alternatives to Pittsburgh 6.0 if one is available and later analysis justifies the playoff opportunity cost."
+    },
+    {
+      "url": "https://www.nfl.com/players/tony-pollard/stats/logs/2026/",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Pollard ran 37 times for 105 yards with no rushing touchdown vs Washington, after 20 or more carries in each of the previous two games."
+    },
+    {
+      "url": "https://www.nfl.com/players/jonathan-taylor/stats/logs/2026/",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Taylor ran 21 times for 133 yards and two touchdowns and caught three passes for 46 yards in his last game before bye."
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Smith-Njigba Dec. 19 at 5 p.m. Saturday"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "observed_at": "2026-12-10T19:08:22-05:00",
+      "fact": "Love Christmas Day at 1 p.m., Smith-Njigba 8:15 p.m.; two Week 16 Saturday flex games still need assignment."
+    }
+  ],
+  "alternatives": [
+    "Olave or London (both Sunday at 1) if an unexpected inactive appeared, with Nabers (Sunday at 4:25) limited Thursday with his heel. Jefferson has the clear higher expected value and no pregame limitation surfaced.",
+    "Hold Pollard at 17.0 against 16th-ranked Detroit for now. Taylor at 17.1 against 15th-ranked Philadelphia offers rested receiving and touchdown upside. Pollard has the firmer recent carry floor but last week's efficiency and recovery matter. Jeanty 16.5 at 4:05 preserves a later option and faces a favorable defense by ESPN rank. Decide at Sunday check.",
+    "Keep kicker Little and Pittsburgh for now. A short-term forecast edge for Seattle/Chicago can be revisited before Sunday kickoff, weighing losing Pittsburgh’s Carolina/Tennessee playoff slate. No justified second roster release."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Preserve lead-receiver expected scoring and keep the Sunday flexible slot available.",
+    "confidence": "high"
+  },
+  "rationale": "ESPN game-day inactive indicators and official pregame designations aligned. Jefferson's volume and match-up rank provide a clear reason to retain his receiver slot. Other close calls share a Sunday window or later, so hold for better workload and inactive information.",
+  "missing_evidence": [
+    "Standalone team game-day inactive publication unavailable; used ESPN’s live listed inactive entries and official final designations.",
+    "Fannin Friday status, Sunday inactive list, later game flex assignments and private offer queue."
+  ],
+  "execution_conditions": [
+    "No ESPN mutation for this retain decision. On Sunday verify latest inactives, starts, game times and availability before any fallback."
+  ],
+  "fallback": "Sunday noon test Fannin and Daniels before their 1 p.m. lock. Keep Christmas and Saturday coverage in the weekly report.",
+  "recheck_at": "2026-12-13T12:00:00-05:00",
+  "deadline_at": "2026-12-10T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-10T19:08:22-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Reloaded ESPN team showed Jefferson still at WR. ESPN Gamecast game-day inactive rows did not include him, and no NFL final game designation was listed."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

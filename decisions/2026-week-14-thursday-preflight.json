@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "observed_at": "2026-12-10T17:08:04-05:00",
-  "status": "proposed",
+  "status": "superseded",
   "category": "lineup",
   "summary": "Read-only Thursday preflight. Retain Jefferson in a receiver slot if active tonight. Fannin reportedly returned to practice and is the preferred McBride bye cover subject to recheck.",
   "responsible_automation": "thursday-final-lineup",
@@ -117,6 +117,7 @@
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "Final Thursday check retained Jefferson and separately executed and verified Fannin over McBride. See the Thursday retain and start records and the current report.",
+    "reviewed_at": "2026-12-10T19:08:22-05:00"
   }
 }
