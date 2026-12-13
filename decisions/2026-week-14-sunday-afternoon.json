@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-sunday-afternoon",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-13T15:01:38-05:00",
+  "status": "monitoring",
+  "category": "retain",
+  "summary": "Retained Jaxon Smith-Njigba for 4:25 p.m. Eastern. Seattle shows him at the stadium with no final injury designation. The full game-day inactive list was unavailable at the check.",
+  "responsible_automation": "sunday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated Week 14. Taylor still starting, Pollard still benched, Fannin starting, earlier slots locked. All 16 active roster slots plus injured reserve occupied, no pending indicator.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "fact": "Live actual 65.62–48.80. ESPN live projected final 128.9–89.9. Taylor 16.9 and Pollard 7.5 were in-game values only; Josh Allen remained for PAYrents at 8:20 p.m.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/nfl-week-14-inactives-players-ruled-out-sunday-2026-season",
+      "fact": "NFL posted Raiders inactive list, omitting Jeanty. Its Seattle/Giants section showed kickoff but no inactive entries on the inspected snapshot.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks",
+      "fact": "Smith-Njigba had a rest entry with no final designation. Starting right tackle Abraham Lucas out; Quenton Nelson questionable but expected to play per coach.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/photos/photos-seahawks-arrive-at-lumen-field-for-week-14-matchup-vs-giants",
+      "fact": "Seattle documented Smith-Njigba at the stadium.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://www.giants.com/team/injury-report/week/reg-14",
+      "fact": "Nabers was limited twice and missed Friday practice with heel/finger; no final game designation.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://www.espn.com/nfl/game?gameId=401873121",
+      "fact": "ESPN's pregame injury table showed Friday designations and had not exposed separate Seattle/Giants game-day inactive rows.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/jaxon-smith-njigba/stats/logs/2026/",
+      "fact": "Smith-Njigba followed seven catches for 138 yards and a touchdown in Week 12 with two for 32 in Week 13.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "ESPN verified one point per catch, individual kickoff locks and trade deadline passed on Dec. 2.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Latest visible Jets roster transaction remains the processed Fannin award. Separate trade offers view unavailable.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Seattle defense 8.0 and Golden 16.7/Fields 9.5 available; Chicago underway. Market recovered after initial 429.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://www.steelers.com/team/injury-report/week/reg-14",
+      "fact": "Pittsburgh injury report has Ramsey full Saturday and multiple defenders out. Reassess Monday.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-team/pittsburgh-steelers",
+      "fact": "Title-round matchups for Pittsburgh are Carolina and Tennessee.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-team/seattle-seahawks",
+      "fact": "Seattle plays Saturday Dec. 19 at 5 p.m. and Christmas Day at 8:15 p.m. Eastern.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "Green Bay at Chicago Christmas Day 1 p.m., and some Week 16 flexes to be announced.",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Smith-Njigba, 19.8 projected and 24.6 ESPN season average. Nabers 13.8 vs ESPN’s second-ranked receiver defense and missed Friday; use only if Smith-Njigba is ruled out and Nabers remains eligible.",
+    "Matthew Golden (16.7, 8:20 p.m.) and Malachi Fields (9.5, 4:25 p.m.) were free-agent fallbacks requiring a release; neither clears the healthy starter threshold.",
+    "Jeanty 16.5 at 4:05 p.m. cannot replace any of the locked 1 p.m. backs or flex. Love 15.7 at 8:20 cannot reopen the locked QB slot.",
+    "Seattle defense 8.0 versus Pittsburgh 5.9. Seattle’s counterpart starts at 4:25; no priority cost for a free agent but direct swap risks Pittsburgh’s later Carolina/Tennessee matchups. Carrying both would require a reserve cut. Retain Little at 10.4 Monday."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Strongest remaining legal receiver role and workload, and preserve existing playoff assets.",
+    "confidence": "high"
+  },
+  "rationale": "Smith-Njigba remains the highest expected-scoring choice and the final official injury designations offer no signal to replace him. An actual lead does not alter the choice. Hold under current evidence and document the incomplete inactive list separately.",
+  "missing_evidence": [
+    "Full Seattle and Giants official inactive lists at this check",
+    "Future Week 16 flexes and final Monday inactive list",
+    "Configured Windows infographic renderer unavailable"
+  ],
+  "execution_conditions": [
+    "If a surprise inactive is confirmed before 4:25, select best legal available alternative and archive the verified move. Do not edit already locked positions.",
+    "At 7 p.m. capture Seattle outcome and remaining matchup before opponent's 8:20 p.m. game. Check Pittsburgh and Little before Monday 8:15 p.m."
+  ],
+  "fallback": "Nabers if available and healthy, or Golden after whole-roster/drop review if a verified emergency warrants it. Check actual individual kickoffs.",
+  "recheck_at": "2026-12-13T19:00:00-05:00",
+  "deadline_at": "2026-12-13T16:25:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-13T15:01:38-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Authenticated active lineup and lock review. Kept Smith-Njigba and Monday starters. No ESPN mutation.",
+    "source_briefing": "../analysis/infographics/2026-week-14-sunday-afternoon.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

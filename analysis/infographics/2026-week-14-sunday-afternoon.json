@@ -1,0 +1,51 @@
+{
+  "title": "Third-quarter victory parade denied",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-13T15:01:38-05:00",
+  "metrics": [
+    {
+      "label": "Jets actual",
+      "value": 65.62,
+      "kind": "actual",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "label": "PAYrents actual",
+      "value": 48.8,
+      "kind": "actual",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Kept Jaxon Smith-Njigba in the lineup",
+      "status": "completed",
+      "reason": "Seattle’s lead receiver is due to play at 4:25 p.m. Eastern.",
+      "joke": "The front office has declined to declare victory during the third quarter."
+    }
+  ],
+  "notes": [
+    "Live points at the afternoon check.",
+    "Pittsburgh’s defense and Cam Little play Monday at 8:15 p.m. Eastern."
+  ],
+  "disclaimer": "Actual score during the early games; the matchup is still in progress.",
+  "sources": [
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    },
+    {
+      "label": "Seattle injury report",
+      "url": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks",
+      "observed_at": "2026-12-13T15:01:38-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "The Jets were ahead in the live matchup while NFL games were still in progress.",
+      "joke": "The front office has declined to declare victory during the third quarter.",
+      "report": "../2026-week-14.md"
+    }
+  ]
+}
