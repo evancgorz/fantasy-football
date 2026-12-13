@@ -722,3 +722,7 @@ Verified signed-in lineup and legal locks. Jefferson remains in a receiver spot 
 ### 2026-12-10T19:05:21-05:00 — Week 14 — Started Fannin over McBride
 
 ESPN saved the tight-end slot change and reload verified Fannin starting, McBride on the bench on his bye, and Jefferson still at receiver. Cleveland confirmed Fannin limited Thursday after missing Wednesday with a groin injury. Jets projected 139.7, previously 129.0. Actual 0–0. No additional roster transaction. Recheck Fannin Sunday noon before his 1 p.m. Eastern kickoff. [ESPN](https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026) · [Decision](../decisions/2026-week-14-thursday-fannin-start.json) · [Week 14 report](../analysis/2026-week-14.md#thursday-final-lineup--december-10)
+
+### 2026-12-13T12:02:37-05:00 — Week 14 — Started Taylor for Pollard
+
+Both Colts and Titans backs available before 1 p.m. Eastern. Taylor’s rested 24-touch performance and receiving role edged Pollard's stronger recent carries in a close call. ESPN reload: Taylor at RB, Pollard bench, 140.2 projected and 15.30 actual. No roster release. [Team](https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026) · [Decision](../decisions/2026-week-14-noon-taylor-start.json) · [Week 14 report](../analysis/2026-week-14.md#sunday-noon-lineup-check--december-13)

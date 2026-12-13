@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-noon-taylor-start",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-13T12:02:37-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Started Jonathan Taylor for Tony Pollard before their shared Sunday 1 p.m. Eastern kickoff. ESPN reloaded with both slots persisted.",
+  "responsible_automation": "sunday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "After browser reload, ESPN showed Jonathan Taylor in the starting running-back slot and Tony Pollard on the bench, both still on the roster. The Jets' starter-table projection was 140.2 after the swap, up from 140.1, and the actual matchup remained 15.30–0.00. Taylor 17.1 vs Philadelphia (15th ESPN opponent rank), Pollard 17.0 vs Detroit (16th). Jeanty 16.5 vs Chargers.",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/jonathan-taylor/stats/logs/2026/",
+      "fact": "Taylor had 21 carries, 3 catches, 179 scrimmage yards and two touchdowns in his last game before the bye.",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/tony-pollard/stats/logs/2026/",
+      "fact": "Pollard ran 37 times for 105 yards last week and had at least 20 carries in three straight games.",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/news/game-inactives-week-14-titans-at-lions",
+      "fact": "Official Titans inactives omitted Pollard and included tackle Dan Moore Jr. and guard Garrett Dellinger.",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    },
+    {
+      "url": "https://www.colts.com/news/colts-announce-7-inactive-players-for-week-14-game-vs-philadelphia-eagles",
+      "fact": "Official Colts inactives omit Taylor and include reserve running back Seth McGowan.",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Pollard at 17.0. His three-game rushing volume provides a strong floor, with efficiency and offensive-line uncertainty. A neutral game script sustains that value; falling behind can reduce pure rushing work.",
+    "Start Jeanty at 16.5 with a later kickoff. That would preserve a later decision only if the relevant slot stayed eligible. Both primary candidates already cleared their pregame lists, and Taylor has the better receiving and scoring case.",
+    "Keep Irving and Robinson. Their current roles and projections (20.2, 18.0) exceed the alternatives."
+  ],
+  "expected_benefit": {
+    "points": 0.1,
+    "basis": "ESPN 17.1 vs 17.0 projection and Jets starter-table change from 140.1 to 140.2. Close subjective edge from Taylor's rest, receiving and rushing workload profile. No actual-points claim.",
+    "confidence": "moderate"
+  },
+  "rationale": "With both active and sharing the same lock, Taylor has the slight expected-score edge in reception scoring. He has a 24-touch recent workload, fresh legs off the bye and a stronger recent receiving/scoring mix. Pollard's carry volume is real and the decision is close, but 2.8 yards per carry last week and two listed inactive Titans linemen temper his outlook. No opponent-score-based variance preference.",
+  "missing_evidence": [
+    "Actual Week 14 points and workload",
+    "Configured Windows infographic renderer unavailable"
+  ],
+  "execution_conditions": [
+    "Both running backs were movable in Week 14 and active per team announcements. Reload verified legal positions."
+  ],
+  "fallback": "After 1 p.m. neither running back can move. Recheck remaining starters and Seattle game-day inactives at 3 p.m. ahead of 4:25 p.m.",
+  "recheck_at": "2026-12-13T15:00:00-05:00",
+  "deadline_at": "2026-12-13T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-13T12:02:37-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "After browser reload, ESPN showed Jonathan Taylor in the starting running-back slot and Tony Pollard on the bench, both still on the roster. The Jets' starter-table projection was 140.2 after the swap, up from 140.1, and the actual matchup remained 15.30–0.00.",
+    "source_briefing": "../analysis/infographics/2026-week-14-noon-taylor-start.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

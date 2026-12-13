@@ -1,0 +1,55 @@
+{
+  "title": "The return from vacation is going well",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-13T12:02:37-05:00",
+  "metrics": [
+    {
+      "label": "Taylor projection",
+      "value": 17.1,
+      "kind": "projection",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    },
+    {
+      "label": "Pollard projection",
+      "value": 17,
+      "kind": "projection",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Jonathan Taylor starts",
+      "status": "executed",
+      "reason": "Taylor’s receiving and rushing mix slightly edged Pollard after the bye.",
+      "joke": "Scheduling promoted the runner who took a week off. Payroll says this is unprecedented."
+    }
+  ],
+  "notes": [
+    "Both backs kick off at 1 p.m. Eastern."
+  ],
+  "disclaimer": "Projections only. Pollard remains on the roster.",
+  "sources": [
+    {
+      "label": "ESPN clubhouse",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    },
+    {
+      "label": "NFL Taylor game log",
+      "url": "https://www.nfl.com/players/jonathan-taylor/stats/logs/2026/",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    },
+    {
+      "label": "NFL Pollard game log",
+      "url": "https://www.nfl.com/players/tony-pollard/stats/logs/2026/",
+      "observed_at": "2026-12-13T12:02:37-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Taylor returns from a bye and takes Pollard’s starting slot.",
+      "joke": "Scheduling promoted the runner who took a week off. Payroll says this is unprecedented.",
+      "report": "../2026-week-14.md"
+    }
+  ]
+}
