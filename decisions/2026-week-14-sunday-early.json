@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "observed_at": "2026-12-13T07:59:44-05:00",
-  "status": "monitoring",
+  "status": "superseded",
   "category": "lineup",
   "summary": "No unlocked game before 1 p.m. Eastern; verified Fannin and Daniels remain in scoring slots and finished Friday practice in full. Recheck official inactives at noon.",
   "responsible_automation": "sunday-lineup",
@@ -121,6 +121,7 @@
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "Noon check confirmed the early lineup health and separately executed Taylor for Pollard. See the Week 14 noon review and Taylor start records.",
+    "reviewed_at": "2026-12-13T12:05:15-05:00"
   }
 }

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-sunday-noon-review",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-13T12:05:15-05:00",
+  "status": "completed",
+  "category": "retain",
+  "summary": "Kept Fannin, Daniels, Robinson and Irving after the 1 p.m. game-day checks. Taylor was the sole separate lineup change. Set 3 p.m. handoff for the remaining receiver slot and late acquisition options.",
+  "responsible_automation": "sunday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated Week 14, nine starters, seven bench players plus Hurts on injured reserve, no pending-move indicator. Jefferson locked at 15.30.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "fact": "Post-swap actual score 15.30–0.00. Live projected final 135.8–79.2.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Head-to-head one point per reception, individual locks, 16 active spots, one-day standard waivers, Dec. 2 noon trade deadline.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Fannin for Swift is latest visible roster acquisition. No independent offers pane surfaced.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://www.hogshaven.com/washington-commanders-injuries/461334/washington-commanders-vs-houston-texans-inactives-in-nfl-week-14",
+      "fact": "Published Washington inactive list omits Daniels; Gamecast also showed other Washington inactive rows and omitted Daniels.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://www.espn.com/nfl/game?gameId=401873110",
+      "fact": "Gamecast game-day inactive rows include Judkins, but omit Fannin and Robinson.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://www.espn.com/nfl/game?gameId=401873116",
+      "fact": "Gamecast inactive rows include Chris Godwin Jr. but omit Irving.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Warren 8.9, Barner 8.6 and Kraft 7.8 remain free agents. Chicago defense 8.2 and Seattle 8.0. Sanders 10.7 and Shrader 10.1.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://www.reuters.com/sports/reports-lions-rb-jahmyr-gibbs-ankle-expected-sit-out-sunday--flm-2026-12-13/",
+      "fact": "PAYrents starter Gibbs officially inactive per game-day reporting.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "fact": "1 p.m. early locks, Jeanty 4:05, Seattle/Giants 4:25, Green Bay/Buffalo 8:20 and kick/defense at Jacksonville Monday 8:15 Eastern.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Saturday Dec. 19 5 p.m. Seattle kickoff.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "Christmas Day Green Bay 1 p.m. and Seattle 8:15 p.m. eastern.",
+      "observed_at": "2026-12-13T12:05:15-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Fannin (11.1) through his game, ahead of Warren (8.9), Barner (8.6) and Kraft (7.8). They would require a roster release, and McBride remains on bye.",
+    "Keep Daniels (17.8) ahead of Love (15.7) with two consecutive full practices and no inactive designation. Love at 8:20 cannot replace Daniels after the early lock.",
+    "Keep Robinson (18.0) and Irving (20.2). Irving had 33 touches last game and shows no inactive designation. Olave and London are receiver depth and not compelling starts over these backs.",
+    "Chicago at 8.2 or Seattle at 8.0 could raise the Week 14 defense forecast over Pittsburgh at 5.9. Direct swap risks losing the stronger title-round Pittsburgh slate and an extra defense requires a cut. Keep Seattle on the 3 p.m. screen only if changed matchup information warrants the cost.",
+    "Keep Little at 10.4. Sanders 10.7 is a small near-term edge with worse season average, Shrader 10.1 is lower and Reichard already played."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Keep the higher expected remaining starters and preserve roster depth for playoffs.",
+    "confidence": "moderate"
+  },
+  "rationale": "No early injury required further action. Avoid sacrificing depth for a standby or small projection change. Taylor’s verified start is separately archived. Seattle has a live receiver starter to verify at its actual available kickoff.",
+  "missing_evidence": [
+    "Seattle/Giants game-day inactives; Friday Nabers limitations need refresh",
+    "Full Cleveland, Atlanta and Tampa standalone team inactive releases were not retrievable, so used ESPN game-day inactive entries and official final injury designations",
+    "Private offer queue, precise snap forecasts and Week 16 flexes"
+  ],
+  "execution_conditions": [
+    "At 3 p.m. check Smith-Njigba’s status and eligible Nabers before 4:25 p.m. Jeanty kicks at 4:05, but cannot replace a locked 1 p.m. running back or flex. If receiver action needed, use legal available option.",
+    "Recheck Pittsburgh and Little ahead of Monday at 8:15 p.m. Keep separate Saturday and Christmas checks."
+  ],
+  "fallback": "If the starter receiver is a surprise inactive, compare Nabers and later legal free agents before their actual kicks.",
+  "recheck_at": "2026-12-13T15:00:00-05:00",
+  "deadline_at": "2026-12-13T16:25:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-13T12:05:15-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Kept four early starters and current Monday slots. The sole ESPN mutation, Taylor for Pollard, has its own verified commit and record."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
