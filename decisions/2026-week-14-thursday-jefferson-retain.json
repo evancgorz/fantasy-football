@@ -99,8 +99,9 @@
     "result": "Reloaded ESPN team showed Jefferson still at WR. ESPN Gamecast game-day inactive rows did not include him, and no NFL final game designation was listed."
   },
   "outcome": {
-    "actual_points": null,
+    "actual_points": 15.3,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "ESPN recorded 15.3 Week 14 actual points from Jefferson. NFL log shows seven catches for 83 yards. Other Week 14 receivers were still unplayed at the early check; no counterfactual or settled week outcome yet.",
+    "reviewed_at": "2026-12-13T07:59:44-05:00"
   }
 }

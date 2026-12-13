@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-sunday-early",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-13T07:59:44-05:00",
+  "status": "monitoring",
+  "category": "lineup",
+  "summary": "No unlocked game before 1 p.m. Eastern; verified Fannin and Daniels remain in scoring slots and finished Friday practice in full. Recheck official inactives at noon.",
+  "responsible_automation": "sunday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Signed-in Week 14; Jefferson locked with 15.30, Fannin at TE, McBride benched, 16 active rostered plus Hurts on IR and no pending indicator.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "fact": "15.30–0.00 actual. ESPN live projected final 135.6–79.2. Opponent has Gibbs 0.0 projected and Pickens and Aubrey on bye in scoring slots; provisional.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per reception, individual kickoff locks, 7 bench + one IR, standard one-day waivers, trade deadline Dec. 2 noon Eastern.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Latest visible Jets roster movement was the Dec. 9 Fannin award. No distinct offer queue surfaced.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://www.clevelandbrowns.com/team/injury-report/week/reg-14",
+      "fact": "Fannin went from DNP to limited to full Friday and no game designation.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://www.commanders.com/team/injury-report/week/reg-14",
+      "fact": "Daniels limited Wednesday, full Thursday and Friday and no game designation.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/team/injury-report/week/reg-14",
+      "fact": "Irving full Friday after rest Thursday, no designation.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/bucky-irving/stats/logs/2026/",
+      "fact": "30 carries and three catches last game.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://www.giants.com/team/injury-report/week/reg-14",
+      "fact": "Nabers missed Friday with heel/finger after two limited days; no final designation listed by club.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://www.cbssports.com/fantasy/football/news/lions-jahmyr-gibbs-unlikely-to-play-sunday/",
+      "fact": "Opponent's Gibbs reported unlikely by Ian Rapoport via CBS/RotoWire; official pregame status pending.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/justin-jefferson/stats/logs/2026/",
+      "fact": "Jefferson caught seven passes for 83 yards Thursday.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Warren, Barner, Kraft, Purdy, Chicago and Seattle available at snapshot.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/week-14-schedule-change",
+      "fact": "First Sunday kickoffs at 1 p.m. Eastern. No early, international or holiday Week 14 gap.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Seattle plays Saturday Dec. 19 at 5 p.m. Eastern.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "Green Bay plays Christmas Day 1 p.m., Seattle plays at 8:15 p.m. and the designated Saturday flexes remain TBD.",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Fannin over McBride's bye. Warren 8.9 free agent at 1 p.m., Barner 8.6 at 4:25 p.m., Kraft 7.8 at 8:20 p.m. Require live health and confirmed legal roster capacity before acquisition.",
+    "Daniels 17.8 vs Love 15.7 later. Full consecutive practices support Daniels, who would yield to Love if inactive or materially limited. Purdy 20.0 as free agent at 4:25 p.m. warrants a whole-roster comparison only if the starting need changes; no open spot.",
+    "Keep Robinson and Irving as the clearest Sunday backs. Irving had 33 touches last game, a Thursday rest day and full Friday practice. Pollard's three consecutive 20-plus carry games, last week's 37 carries with 105 rushing yards, and Taylor's rested 24-touch 179-yard game make the final back slot close. Taylor 17.1, Pollard 17.0 and Jeanty 16.5. Verify beat reports and official status at noon before choosing; Jeanty locks at 4:05 p.m.",
+    "Keep Thursday's completed WR slot and Smith-Njigba at 4:25 p.m. Olave (14.0) and London (13.5) are early WR depth. Nabers (13.8) missed Friday with heel/finger issues and is a later contingency. Do not leave a starting hole to preserve theoretical flexibility.",
+    "Pittsburgh 5.9 Monday vs Chicago 8.2 Sunday at 1 and Seattle 8.0 at 4:25. One-week edge costs replacing a playoff option or releasing a reserve. Revisit pre-kickoff only if matchup/availability meaningfully changes. Retain Little at 10.4 Monday based on his season average and replacement comparison already logged."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "No pre-1 p.m. lock and no confirmed absence under current scoring lineup. Await stronger official information for close early-window decisions.",
+    "confidence": "high"
+  },
+  "rationale": "The verified Thursday moves persist. Preserve Fannin, Daniels and healthy-volume backs until the scheduled noon decision. No need to sacrifice a roster asset for a contingency before official inactives. Opponent starter gaps do not justify using weaker options.",
+  "missing_evidence": [
+    "Official pregame inactives and final workload for 1 p.m. teams at morning check",
+    "Current private offer queue, exact game-day snap/route rates and official Week 16 flexes",
+    "Configured Windows infographic renderer unavailable"
+  ],
+  "execution_conditions": [
+    "Refresh official 1 p.m. inactives and workload at noon. Start highest evidence-adjusted option before 1 p.m.; verify and archive each change immediately.",
+    "Recheck Smith-Njigba and Nabers before 4:25 p.m. if their slots remain relevant, and Pittsburgh and Little before Monday 8:15 p.m."
+  ],
+  "fallback": "If Fannin cannot go, trigger best legal free-agent contingency before its kickoff. If Daniels cannot go or has a meaningful workload limit, pivot to the best verified later option before his 1 p.m. slot locks.",
+  "recheck_at": "2026-12-13T12:00:00-05:00",
+  "deadline_at": "2026-12-13T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-13T07:59:44-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Signed-in read of current roster, slots, latest completed waiver, game times and live matchup. No ESPN mutation.",
+    "source_briefing": "../analysis/infographics/2026-week-14-sunday-early.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

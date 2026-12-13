@@ -1,0 +1,51 @@
+{
+  "title": "One receiver clocks in before the rest of the office",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-13T07:59:44-05:00",
+  "metrics": [
+    {
+      "label": "Chet and the Jets actual",
+      "value": 15.3,
+      "kind": "actual",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "label": "PAYrents actual",
+      "value": 0,
+      "kind": "actual",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Confirmed Thursday’s points",
+      "status": "completed",
+      "reason": "Justin Jefferson caught seven passes for 83 yards. He has finished playing for the week.",
+      "joke": "Jefferson submitted all the points on a single Thursday time sheet."
+    }
+  ],
+  "notes": [
+    "No lineup changes at the early check.",
+    "Confirm Fannin and Daniels before Sunday 1 p.m. Eastern."
+  ],
+  "disclaimer": "Actual score at the early Sunday check. Most players had yet to play.",
+  "sources": [
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    },
+    {
+      "label": "NFL receiver logs",
+      "url": "https://www.nfl.com/players/justin-jefferson/stats/logs/2026/",
+      "observed_at": "2026-12-13T07:59:44-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Jefferson scored all 15.3 of the team's actual points so far.",
+      "joke": "Jefferson submitted all the points on a single Thursday time sheet.",
+      "report": "../2026-week-14.md"
+    }
+  ]
+}
