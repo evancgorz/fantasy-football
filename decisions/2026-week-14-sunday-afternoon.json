@@ -118,10 +118,10 @@
     "source_briefing": "../analysis/infographics/2026-week-14-sunday-afternoon.json"
   },
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": "Smith-Njigba was active and had 42.10 to Nabers’ 9.80 during the fourth quarter. Verify final fantasy totals Monday. The 4:25 lineup decision is settled.",
-    "observed_at": "2026-12-13T19:05:48-05:00",
+    "actual_points": 42.1,
+    "alternative_actual_points": 13.6,
+    "process_review": "ESPN final NFL game rows verified Smith-Njigba 42.10 and Nabers 13.60 after the game ended. The original choice was already supported by expected usage and the available health evidence.",
+    "observed_at": "2026-12-14T17:05:12-05:00",
     "source": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod"
   }
 }

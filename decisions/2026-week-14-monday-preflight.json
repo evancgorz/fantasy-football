@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-monday-preflight",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-14T17:05:12-05:00",
+  "status": "monitoring",
+  "category": "retain",
+  "summary": "Verified ESPN access and both Monday starters. Proposed retain Pittsburgh defense and Cam Little subject to official inactives; newly confirmed Week 16 Saturday deadlines need coverage.",
+  "responsible_automation": "monday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Signed-in Work cloud team page. 2026 Week 14, team 3 in league 582597924. Nine starters, seven bench slots occupied, Hurts in sole IR slot. Only Pittsburgh defense and Cam Little have unplayed games. No pending banner.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "fact": "Actual 136.26–96.94. ESPN projected final 152.7–96.9. PAYrents has no unplayed starter after Josh Allen’s 35.14. Final individual Sunday scores: Smith-Njigba 42.10, Nabers 13.60, Love 29.28, Daniels 14.66.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per catch, individual scheduled kickoff locks, one-day waivers, Dec. 2 noon Eastern trade deadline passed.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Latest visible Jets acquisition is the Dec. 9 processed Fannin award with Swift released. No separate private pending claims or offers view surfaced.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Jacksonville defense (6.8) and Chris Boswell (8.7) both show free-agent add status and the same 8:15 p.m. Monday kickoff. Pittsburgh 6.0, Little 10.4. No scoring position could take an additional offensive free agent.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/injuries/league/2026/reg14",
+      "fact": "Official practice report: Watt, Heyward and Ramsey full with no designation. Echols and Sawyer out. Dowdle and Tuten questionable, Parker Washington out, Meyers full. Little is absent from the injury report. Game-day inactives unavailable at this check.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://www.steelers.com/news/steelers-make-roster-move-ahead-of-jaguars-game",
+      "fact": "Pittsburgh elevated linebacker Jacoby Windmon at 3:55 p.m. Eastern as defensive depth.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/cam-little/stats/logs/",
+      "fact": "Jacksonville kicker made his only field-goal attempt in Week 13. ESPN shows 10.8 fantasy points per game vs Boswell’s 9.3.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-team/pittsburgh-steelers",
+      "fact": "Pittsburgh hosts Baltimore Week 15, hosts Carolina Sunday Dec. 27 at 1 p.m. and visits Tennessee Sunday Jan. 3 at 1 p.m.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Seattle and Philadelphia kick off Dec. 19 at 5 p.m. Eastern.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "NFL now lists Indianapolis Dec. 26 at 4:30 p.m. and Washington at Minnesota at 8 p.m. Eastern. Philadelphia Dec. 24 at 8:15 p.m., Green Bay Dec. 25 at 1 p.m., Seattle Dec. 25 at 8:15 p.m.",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    }
+  ],
+  "alternatives": [
+    "Pittsburgh projects 6.0, with a season average of 8.9. Jacksonville projects 6.8, averaging 6.5. Jacksonville’s home matchup and Pittsburgh’s absences could favor an immediate swap if additional key Steelers are inactive. Pittsburgh’s full-practice veterans and title-round schedule favor keeping it under current evidence. Adding a second defense would cost a reserve.",
+    "Little projects 10.4 and averages 10.8. Boswell projects 8.7 and averages 9.3 with the same kickoff. Similar downside if drives fail to produce attempts. Keep Little’s expected scoring edge and use Boswell only for a verified material issue or changed role.",
+    "No available Monday skill player can fill a legal Week 14 slot. The two active fallback roles are defense and kicker."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Maintain the stronger season-long roster and positive kicker projection while keeping verified late fallbacks available.",
+    "confidence": "moderate"
+  },
+  "rationale": "The 5 p.m. run is ESPN read-only. Keep Pittsburgh and Little as the starting recommendation. Neither the score lead nor a small uncertain projection difference justifies a roster transaction on the evidence available.",
+  "missing_evidence": [
+    "Monday official game-day inactive lists and any resulting workload change",
+    "Private claim and offer queue",
+    "Supported Windows infographic renderer"
+  ],
+  "execution_conditions": [
+    "At 7 p.m. Eastern refresh official inactives and team/market state. Verify both 8:15 p.m. locks, any kicker replacement role, and available roster space before an authorized move. If both starters clear, retain. If a surprise kicker issue materially threatens expected scoring, verify Boswell as an immediately available fallback. Reassess Jacksonville defense only if new evidence justifies replacing Pittsburgh or releasing a reserve.",
+    "Use fresh Week 15 and Week 16 lineup handoffs ahead of Saturday and holiday locks."
+  ],
+  "fallback": "Jacksonville defense and Boswell are verified free-agent contingency options at observation. Re-check live status and whole-roster cost before any move.",
+  "recheck_at": "2026-12-14T19:00:00-05:00",
+  "deadline_at": "2026-12-14T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-14T17:05:12-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Read-only Work cloud browser access confirmed and team tab preserved. No mutation or submission.",
+    "source_briefing": "../analysis/infographics/2026-week-14-monday-preflight.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  },
+  "matchup_snapshot": {
+    "actual": {
+      "jets": 136.26,
+      "payrents": 96.94
+    },
+    "projected": {
+      "jets": 152.7,
+      "payrents": 96.9
+    }
+  }
+}

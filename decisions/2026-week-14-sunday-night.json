@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "observed_at": "2026-12-13T19:05:48-05:00",
-  "status": "monitoring",
+  "status": "superseded",
   "category": "retain",
   "summary": "Kept the Jets' lineup. No Jets starter has a Sunday-night kickoff. Pittsburgh defense and Cam Little remain eligible Monday.",
   "responsible_automation": "sunday-lineup",
@@ -101,7 +101,10 @@
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "The Monday read-only preflight verified signed-in access and refreshed the live defense/kicker recommendation, score, and newly published Week 16 kickoff times.",
+    "follow_up": "2026-week-14-monday-preflight.json",
+    "observed_at": "2026-12-14T17:05:12-05:00",
+    "source": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod"
   },
   "matchup_snapshot": {
     "actual": {

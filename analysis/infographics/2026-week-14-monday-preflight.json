@@ -1,0 +1,56 @@
+{
+  "title": "Front office discovers Saturday",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-14T17:05:12-05:00",
+  "metrics": [
+    {
+      "label": "Jets actual",
+      "value": 136.26,
+      "kind": "actual",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "label": "PAYrents actual",
+      "value": 96.94,
+      "kind": "actual",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Prepare for Monday kickoff",
+      "status": "proposed",
+      "reason": "Keep Pittsburgh’s defense and kicker Cam Little if the last injury check clears.",
+      "joke": "Management has finished inspecting the calendar and is considering inspecting it again."
+    }
+  ],
+  "notes": [
+    "Monday lineup deadline is 8:15 p.m. Eastern.",
+    "Dec. 26: Taylor plays at 4:30 p.m. and Daniels and Jefferson play at 8 p.m. Eastern."
+  ],
+  "disclaimer": "Live matchup totals before the final Monday game. ESPN preflight was read-only.",
+  "sources": [
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "label": "Official injury report",
+      "url": "https://www.nfl.com/injuries/league/2026/reg14",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    },
+    {
+      "label": "Week 16 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "observed_at": "2026-12-14T17:05:12-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "The NFL added two confirmed Week 16 Saturday kickoff times to the published schedule.",
+      "joke": "Management has finished inspecting the calendar and is considering inspecting it again.",
+      "report": "../2026-week-14.md"
+    }
+  ]
+}
