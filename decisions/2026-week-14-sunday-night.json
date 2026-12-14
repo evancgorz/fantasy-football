@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-14-sunday-night",
+  "season": 2026,
+  "week": 14,
+  "observed_at": "2026-12-13T19:05:48-05:00",
+  "status": "monitoring",
+  "category": "retain",
+  "summary": "Kept the Jets' lineup. No Jets starter has a Sunday-night kickoff. Pittsburgh defense and Cam Little remain eligible Monday.",
+  "responsible_automation": "sunday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Signed-in team 3, league 582597924, 2026 Week 14. Nine starters, seven bench and Hurts in the single IR slot. Taylor and Fannin still start. No pending indicator shown.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "fact": "Live actual 136.26–61.80. ESPN matchup projection 156.7–81.1. Only Pittsburgh D/ST and Cam Little are yet to play for the Jets. Josh Allen is the last PAYrents starter to play. Jordan Love is on the bench with Jayden Daniels locked.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Head-to-head full PPR and individual scheduled kickoff locks. Sixteen regular roster spots, seven bench slots, one IR slot, and one-day waivers.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Latest visible Jets add/drop is the processed Dec. 9 Fannin award. Dedicated private offers or pending claims were not exposed.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Free-agent Jacksonville defense 6.8 vs Pittsburgh 6.0. Cam Little 10.4 vs free agents Chris Boswell 8.7 Monday and Trey Smack 9.0 Sunday night. Seattle and Chicago have already locked.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://www.buffalorumblings.com/buffalo-bills-news/147535/buffalo-bills-week-14-inactives-at-the-green-bay-packers",
+      "fact": "Game-day Buffalo inactive list omits Josh Allen. Rousseau is out.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://www.packers.com/news/packers-list-five-questionable-rule-out-two-vs-bills-week-14-injury-report",
+      "fact": "Jordan Love has no final injury designation. The separate Packers game-day inactive list was not verified.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/injuries/league/2026/reg14",
+      "fact": "Pittsburgh at Jacksonville Monday 8:15 p.m. Eastern. Watt, Heyward and Ramsey were full. Echols and Sawyer are out, Dowdle is questionable, Parker Washington is out, Meyers was full and Little is unlisted. Monday game-day inactives are still due.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-team/pittsburgh-steelers",
+      "fact": "Pittsburgh’s next opponents after this week are Carolina and Tennessee.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Seattle at Philadelphia Sat. Dec. 19 at 5 p.m. Eastern.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "Philadelphia Dec. 24 at 8:15 p.m., Green Bay Dec. 25 at 1 p.m. and Seattle Dec. 25 at 8:15 p.m. Eastern. Some Week 16 kickoffs remain to be confirmed.",
+      "observed_at": "2026-12-13T19:05:48-05:00"
+    }
+  ],
+  "alternatives": [
+    "Jordan Love (15.7) at 8:20 p.m. has no legal slot because Jayden Daniels is locked. A Sunday-night skill player likewise cannot replace a locked starter.",
+    "Jacksonville D/ST (6.8) is available Monday. A direct switch risks losing Pittsburgh before Carolina and Tennessee. Carrying both defenses requires releasing a reserve. Keep Pittsburgh (6.0) pending Monday’s final checks.",
+    "Keep Cam Little (10.4, 10.8 season average) over Chris Boswell (8.7, 9.3 season average) and Trey Smack (9.0, 8.3 season average)."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Preserve legal scoring lineup and playoff roster value while retaining Monday options.",
+    "confidence": "high"
+  },
+  "rationale": "No legal Sunday-night offensive swap. The small one-week defensive projection edge does not justify a release on tonight's evidence. Little has the stronger projection and season average. Matchup lead did not drive the decisions.",
+  "missing_evidence": [
+    "Final Monday inactives",
+    "Private claim and trade queue",
+    "Separate Green Bay game-day inactive list",
+    "Final Seattle–Giants fantasy totals",
+    "Configured Windows infographic renderer unavailable"
+  ],
+  "execution_conditions": [
+    "Monday 5 p.m. Eastern ESPN read-only preflight. Recheck official inactives and the market in the 7 p.m. action window. Pittsburgh defense and Little lock at 8:15 p.m. Eastern.",
+    "Confirm remaining Week 16 slots once the NFL publishes them and cover Saturday and Christmas games ahead of individual kickoff."
+  ],
+  "fallback": "Jacksonville D/ST and Boswell are the Monday fallbacks if a verified last-minute issue justifies the roster cost. Refresh both ESPN availability and official team reports before a change.",
+  "recheck_at": "2026-12-14T17:00:00-05:00",
+  "deadline_at": "2026-12-14T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-13T19:05:48-05:00",
+    "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+    "result": "Signed-in roster, rules, market, league activity and live matchup confirmed. No ESPN mutation and no new submission.",
+    "source_briefing": "../analysis/infographics/2026-week-14-sunday-night.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  },
+  "matchup_snapshot": {
+    "actual": {
+      "jets": 136.26,
+      "payrents": 61.8
+    },
+    "projected": {
+      "jets": 156.7,
+      "payrents": 81.1
+    }
+  }
+}

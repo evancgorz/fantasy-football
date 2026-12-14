@@ -80,8 +80,10 @@
     "source_briefing": "../analysis/infographics/2026-week-14-thursday-fannin-start.json"
   },
   "outcome": {
-    "actual_points": null,
+    "actual_points": 16.5,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "ESPN showed Fannin’s game completed with 16.50 points. McBride had a scheduled week off.",
+    "observed_at": "2026-12-13T19:05:48-05:00",
+    "source": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod"
   }
 }

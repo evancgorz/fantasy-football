@@ -65,8 +65,10 @@
     "source_briefing": "../analysis/infographics/2026-week-14-noon-taylor-start.json"
   },
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": null
+    "actual_points": 23.5,
+    "alternative_actual_points": 24.8,
+    "process_review": "ESPN final NFL game rows showed Taylor 23.50 and Pollard 24.80. The 1.30-point result favors Pollard. The pregame margin was small and both played. Verify workload in the weekly review.",
+    "observed_at": "2026-12-13T19:05:48-05:00",
+    "source": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod"
   }
 }
