@@ -1,0 +1,61 @@
+{
+  "title": "Top seed, fourth in line",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-15T08:59:05-05:00",
+  "metrics": [
+    {
+      "label": "Jets final",
+      "value": 149.26,
+      "kind": "actual",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "label": "PAYrents final",
+      "value": 96.94,
+      "kind": "actual",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Review kicker and playoff starts",
+      "status": "proposed",
+      "reason": "First round is against Oldies. Waiver requests clear Wednesday morning.",
+      "joke": "The front office is asking if first place comes with first place in line. It does not."
+    }
+  ],
+  "notes": [
+    "Jets finished 10–4 and earned the No. 1 seed.",
+    "Smith-Njigba’s lineup deadline is Saturday, Dec. 19 at 5 p.m. Eastern."
+  ],
+  "disclaimer": "Week 14 final scores. Week 15 lineup suggestions are pending review.",
+  "sources": [
+    {
+      "label": "ESPN Week 14 final",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "label": "ESPN standings",
+      "url": "https://fantasy.espn.com/football/league/standings?leagueId=582597924",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "label": "ESPN waiver market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "label": "NFL Week 15 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "The Jets are first in the standings and fourth in waiver priority.",
+      "joke": "The front office is asking if first place comes with first place in line. It does not.",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}

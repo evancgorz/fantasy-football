@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-lineup-handoff",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-15T08:59:05-05:00",
+  "status": "proposed",
+  "category": "lineup",
+  "summary": "Current lean: Love over Daniels, McBride over Fannin, keep core backs/receivers, Pittsburgh defense and Little pending waiver/health refresh.",
+  "responsible_automation": "lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Current starters 150.4 projected with Daniels and Fannin. Love 20.3 vs Daniels 18.7. McBride 15.2 vs Fannin 11.5. Smith-Njigba Saturday 5 p.m.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "ESPN first-round matchup vs Oldies at 0.00–0.00 actual, 150.4–117.1 projected.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://www.packers.com/team/players-roster/jordan-love/logs/",
+      "fact": "Love 25-of-35, 282 passing yards and three TDs last week.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://www.houstontexans.com/gameday/2026/week-14-texans-at-commanders/box-score",
+      "fact": "Daniels 79 passing yards and 75 rushing yards after a Week 13 ankle injury.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/team/players-roster/trey-mcbride/logs/",
+      "fact": "McBride returns from Week 14 bye.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Thursday kickoff applies to any acquired 49er or Charger. Smith-Njigba locks Saturday.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://media.nfl.com/content/dam/communications/documents/2026/Week%2016%20Schedule%20Announcement.pdf#page=1",
+      "fact": "Christmas and Saturday coverage gaps apply to rostered players.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    }
+  ],
+  "alternatives": [
+    "If a Thursday player is acquired, handle by Dec. 17 at 8:15 p.m. Eastern rather than the Saturday deadline.",
+    "Love if the roster is unchanged and current practices support; Daniels or verified acquired QB if warranted.",
+    "McBride after bye if available, or Fannin before his Sunday 1 p.m. individual lock if McBride status is materially uncertain.",
+    "Keep Smith-Njigba in a receiver slot before Saturday 5 p.m. if active. London and Olave are Sunday 1 p.m. contingency options."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Evidence-adjusted expected scoring and playoff roster value. ESPN differences are forecasts.",
+    "confidence": "moderate"
+  },
+  "rationale": "Read-only weekly review. Verify new health, roles, legal slots, and market evidence before acting within the next duty.",
+  "missing_evidence": [
+    "Week 15 final practice reports and inactives",
+    "Exact waiver processing clock time",
+    "Private pending claim/offer queue"
+  ],
+  "execution_conditions": [
+    "Review Thursday at 5 p.m. read-only, then 7 p.m. action check. Cover Saturday ahead of 5 p.m. ET, and recheck Sunday early-game actives before 1 p.m.",
+    "Verify pending acquisitions and completed lineup actions before any new move. Check late Jefferson before the early receiver alternatives lock."
+  ],
+  "fallback": "Use legal, verified later alternatives and re-evaluate only unlocked slots.",
+  "recheck_at": "2026-12-17T17:00:00-05:00",
+  "deadline_at": "2026-12-19T17:00:00-05:00",
+  "verification": null,
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  },
+  "report": "../analysis/2026-week-15.md",
+  "conditional_earlier_deadline_at": "2026-12-17T20:15:00-05:00"
+}

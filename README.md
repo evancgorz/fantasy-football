@@ -2,18 +2,18 @@
 
 ## Scoreboard
 
-**Verified December 8: 9 wins, 4 losses · 1st of 4.** Anna’s Bananas beat us **131.54–118.60** in Week 13. We face PAYrents in Week 14 at **0.00–0.00 actual**, with ESPN projections of **131.0–107.8**. A win clinches first place. All four teams qualified for the playoffs. [Week 13 result](https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=13&scoringPeriodId=13&seasonId=2026&teamId=1&view=scoringperiod) · [Week 14 matchup](https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod) · [Standings](https://fantasy.espn.com/football/league/standings?leagueId=582597924)
+**Verified December 15: 10 wins, 4 losses · No. 1 seed.** The Jets beat PAYrents **149.26–96.94** in Week 14. Our first-round opponent is Oldies but Goodies. The actual score is **0.00–0.00**, with ESPN projecting **150.4–117.1**. [Week 14 final](https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod) · [First round](https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod) · [Standings](https://fantasy.espn.com/football/league/standings?leagueId=582597924)
 
 ## Did management help?
 
 | Call | What happened | Front office explanation |
 | --- | --- | --- |
-| Started running back Tony Pollard over D’Andre Swift in Week 13 | Pollard’s **11.70** counted. Swift scored **3.50** on the bench, an **8.20-point** gain from that call. [Decision](decisions/2026-week-13-thursday-pollard-over-swift.json) | The department requests that all future losses be calculated before it clocks in. |
-| Replaced kicker Will Reichard with Cam Little | Little scored **3.00**. Reichard scored **13.00**. That ten-point difference still leaves us 2.94 short with everything else held equal. [Review](analysis/2026-week-14.md#week-13-decision-scorecard) | The front office tested whether ten points could be kept in a desk drawer. |
-| Started quarterback Jayden Daniels in Week 13 | Daniels scored **0.40** before an in-game ankle injury. Jordan Love scored **23.76** on our bench. The difference would have flipped the result. Daniels had cleared the pregame list. [Review](analysis/2026-week-14.md#week-13-decision-scorecard) | The office has filed hindsight under “available Tuesday.” |
+| Added and started tight end Harold Fannin Jr. | His **16.50** points filled in for Trey McBride, who had the week off. [Decision](decisions/2026-week-14-thursday-fannin-start.json) | Management successfully located a tight end who was scheduled to work. |
+| Stayed with receiver Jaxon Smith-Njigba | He scored **42.10**. Malik Nabers scored **13.60** on our bench. [Decision](decisions/2026-week-14-sunday-afternoon.json) | The front office’s most productive move was to stop touching the lineup. |
+| Started running back Jonathan Taylor over Tony Pollard | Taylor scored **23.50** and Pollard scored **24.80**. The **1.30-point** difference left the result unchanged. [Decision](decisions/2026-week-14-noon-taylor-start.json) | The 1.30-point discrepancy has been referred to a committee of both running backs. |
 | Started receiver Chris Olave over Drake London in Week 6 | Olave’s **14.3** beat London’s **12.2**. That **2.1-point** difference mattered in a **1.84-point** win. [Week 6 scorecard](analysis/2026-week-07.md#week6-decision-scorecard) | Accounting classifies a 1.84-point margin as a comfortable operating reserve. |
 
-The [Week 14 review](analysis/2026-week-14.md) covers the tight-end vacancy, waiver deadline, bench and playoff lineup windows.
+The [Week 15 review](analysis/2026-week-15.md) covers the playoff matchup, lineup calls, Wednesday waivers, and Saturday and holiday deadlines.
 
 ## How we run the team
 

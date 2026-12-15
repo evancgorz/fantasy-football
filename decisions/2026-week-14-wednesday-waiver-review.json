@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 14,
   "observed_at": "2026-12-09T19:00:31-05:00",
-  "status": "monitoring",
+  "status": "completed",
   "category": "waiver",
   "summary": "Verified the Fannin/Swift award and the unavailable shared-drop backup. Preserve the roster while tracking Fannin’s groin before Thursday and Sunday lineup deadlines.",
   "responsible_automation": "tuesday-wednesday-acquisition",
@@ -122,6 +122,9 @@
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "Fannin played Week 14 after the award and contributed 16.50 in the scoring lineup. Hockenson’s shared-drop claim was rejected. New Week 15 recommendations are in the weekly report.",
+    "observed_at": "2026-12-15T08:59:05-05:00",
+    "source": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+    "review_report": "../analysis/2026-week-15.md"
   }
 }

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-acquisition-handoff",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-15T08:59:05-05:00",
+  "status": "proposed",
+  "category": "acquisition",
+  "summary": "Prioritize a fresh comparison of Jason Sanders and Cam Little. Monitor Golden, Purdy, Charbonnet and Seattle. No transaction submitted.",
+  "responsible_automation": "tuesday-wednesday-acquisition",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Sanders 13.1, Shrader 11.4, Golden 17.9, Purdy 23.6, Charbonnet 19.8, Seattle 9.3. Candidate tooltips show Wednesday Dec. 16 morning Eastern.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Little 10.4, Pittsburgh 7.5. All bench and IR places occupied, waiver priority 4 of 4.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Waivers, inverse standings, trade deadline passed.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Prior Fannin award and Dec. 9 3:51 a.m. posted time, which is historical.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    },
+    {
+      "url": "https://media.nfl.com/content/dam/communications/documents/2026/Week%2016%20Schedule%20Announcement.pdf#page=1",
+      "fact": "Holiday and Saturday kickoffs affect championship alternatives.",
+      "observed_at": "2026-12-15T08:59:05-05:00"
+    }
+  ],
+  "alternatives": [
+    "Sanders for Little only if fresh role and playoff-schedule review support the direct swap. Shrader next kicker at 11.4.",
+    "Golden for vulnerable receiver depth only with verified injury/workload and full-roster benefit.",
+    "Purdy or Seattle only with a useful starting upgrade that justifies the release and earlier lock. Keep Pittsburgh for Carolina/Tennessee unless a clear improved path emerges.",
+    "Keep existing back depth over Charbonnet or Warren unless injuries or verified volume change the comparison."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Evidence-adjusted expected scoring and playoff roster value. ESPN differences are forecasts.",
+    "confidence": "moderate"
+  },
+  "rationale": "Read-only weekly review. Verify new health, roles, legal slots, and market evidence before acting within the next duty.",
+  "missing_evidence": [
+    "Week 15 final practice reports and inactives",
+    "Exact waiver processing clock time",
+    "Private pending claim/offer queue"
+  ],
+  "execution_conditions": [
+    "ESPN tooltips say Wednesday Dec. 16 morning Eastern, exact clock unknown. Complete any justified priority claim Tuesday evening ahead of that window. Check for duplicates.",
+    "Wednesday evening verify processed awards, failed claims, slots, and any free agents. A move becomes completed only after ESPN verification and per-move Git archiving."
+  ],
+  "fallback": "Retain roster if no justified net upgrade. Recheck the free-agent market after processing.",
+  "recheck_at": "2026-12-15T19:00:00-05:00",
+  "deadline_at": null,
+  "verification": null,
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  },
+  "report": "../analysis/2026-week-15.md",
+  "deadline_window": "2026-12-16 Wednesday morning Eastern, exact processing time unavailable"
+}

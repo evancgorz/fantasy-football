@@ -103,9 +103,15 @@
     "source_briefing": "../analysis/infographics/2026-week-14-monday-final.json"
   },
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": null
+    "actual_points": 13,
+    "alternative_actual_points": 21,
+    "process_review": "Pittsburgh 4.00 plus Little 9.00. Both available at decision time, Jacksonville defense finished with 10.00 and Boswell finished with 11.00, an 8-point combined edge excluding roster cost. The Week 14 win by 52.32 was unaffected. Keeping Pittsburgh preserved its championship-week matchups.",
+    "observed_at": "2026-12-15T08:59:05-05:00",
+    "source": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod",
+    "comparison_sources": [
+      "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "https://www.steelers.com/game-day/2026/week14/steelers-at-jaguars/"
+    ]
   },
   "matchup_snapshot": {
     "actual": {
