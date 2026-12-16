@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 15,
   "observed_at": "2026-12-15T08:59:05-05:00",
-  "status": "proposed",
+  "status": "superseded",
   "category": "acquisition",
   "summary": "Prioritize a fresh comparison of Jason Sanders and Cam Little. Monitor Golden, Purdy, Charbonnet and Seattle. No transaction submitted.",
   "responsible_automation": "tuesday-wednesday-acquisition",
@@ -65,7 +65,9 @@
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "Tuesday completed the market refresh and submitted the Sanders claim. Wednesday verification follows the claim record.",
+    "observed_at": "2026-12-15T19:00:08-05:00",
+    "follow_up": "2026-week-15-sanders-claim.json"
   },
   "report": "../analysis/2026-week-15.md",
   "deadline_window": "2026-12-16 Wednesday morning Eastern, exact processing time unavailable"

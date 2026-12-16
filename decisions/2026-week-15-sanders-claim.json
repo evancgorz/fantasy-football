@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-sanders-claim",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-15T19:00:08-05:00",
+  "status": "submitted",
+  "category": "waiver",
+  "summary": "ESPN saved Jason Sanders to the bench as a pending waiver claim with Cam Little as the conditional release. Processing Wednesday morning Eastern.",
+  "responsible_automation": "tuesday-wednesday-acquisition",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "After submission and reload, Pending Moves 1 shows Jason Sanders conditionally added to the bench and Cam Little conditionally dropped, processing the morning of Dec. 16. Little still occupies the kicker slot. The pending row displays priority 1 and the clubhouse shows league priority 4 of 4. Nine starters, seven reserves and Hurts in the one IR slot.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Before submission, Sanders 13.2, Shrader 11.5, Stevens 10.8, Reichard 10.2, Golden 18.0, Purdy 23.0, Charbonnet 19.8, Warren 15.5, Seattle defense 9.3. The Sanders availability tooltip said Wednesday morning Dec. 16 Eastern. Little 10.2 on the roster.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "PPR, 16 active slots, one separate IR slot, individual kickoff locks, one-day waivers and inverse-standings priority resets. No fantasy bid budget shown. Dec. 2 trade deadline passed.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Latest completed Jets transaction is Dec. 9 3:51 a.m. Eastern Fannin award, a historical processing time only.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "Jets vs Oldies actual 0.00–0.00, ESPN projected 150.2–117.1. Claim does not change either score.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/jason-sanders/stats/logs/2026/",
+      "fact": "Sanders attempted six, four, two, four and five field goals in his last five games. Made five of six last week, and four of four at New England earlier this season.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/cam-little/stats/logs/2026/",
+      "fact": "Little attempted two, one, three, four and four field goals in his last five games and converted all 14. He attempted one in the previous Houston game.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-team/new-york-jets",
+      "fact": "Sanders plays at Arizona in Week 15 and hosts New England and Minnesota in Weeks 16–17.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-team/jacksonville-jaguars",
+      "fact": "Little plays at Houston, then at Dallas and versus Washington. Week 17 kickoff TBD.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Smith-Njigba has the earliest rostered start Sat. Dec. 19 at 5 p.m. Eastern. Little, if still rostered, plays Sun. 1 p.m. and Sanders, if awarded, plays Sun. 4:05 p.m.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "url": "https://media.nfl.com/content/dam/communications/documents/2026/Week%2016%20Schedule%20Announcement.pdf#page=1",
+      "fact": "Christmas and Saturday deadlines remain as listed in the Week 15 report.",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Little, 10.2 projected, 10.6 season average, excellent recent accuracy, and Dallas/Washington after Houston. Sanders 13.2 and 10.8 season average with four games of four-plus attempts in his last five. Direct kicker swap preserves seven reserves and existing injured reserve placement.",
+    "Shrader 11.5, Stevens 10.8, Reichard 10.2. No nested backup claim because Little is a satisfactory fallback. Kicker rank depends on game environment and volume.",
+    "Retain all seven reserves. Golden, Purdy, Charbonnet and Seattle were covered by the full-roster review, and each costs a useful reserve or affects title-round plans."
+  ],
+  "expected_benefit": {
+    "points": 3,
+    "basis": "ESPN Week 15 kicker projection difference if awarded and subsequently placed in lineup. No realized points.",
+    "confidence": "moderate"
+  },
+  "rationale": "The single-elimination round makes a projection edge supported by recent attempts worthwhile. Sanders has a viable championship schedule, with prior output against New England, and the only release is the incumbent kicker. Little remains stronger on recent accuracy and could benefit from a better offense. A lower-volume Sanders game is the primary downside. League waiver priority was already fourth and resets weekly.",
+  "missing_evidence": [
+    "Exact Wednesday minute",
+    "Week 15 official game-day inactives and later weather",
+    "Private trade offers",
+    "Configured Windows infographic renderer"
+  ],
+  "execution_conditions": [
+    "Submitted before the ESPN Wednesday-morning window. Verify outcome via waiver report, activity and roster before considering any transaction.",
+    "If awarded, confirm Sanders’ bench placement and actual kicker-slot occupancy. Route filling an empty kicker slot to the Thursday action-capable lineup check and verify again before Sunday 4:05 p.m. Eastern.",
+    "If unsuccessful and Little remains rostered, retain Little unless fresh evidence justifies a legal free-agent move. Verify his 1 p.m. Sunday lock."
+  ],
+  "fallback": "Cam Little remains starting while the claim is pending. If a claim fail leaves him rostered, he is the fallback.",
+  "recheck_at": "2026-12-16T19:00:00-05:00",
+  "deadline_at": null,
+  "deadline_window": "ESPN says morning of Wednesday Dec. 16 Eastern, exact minute unavailable",
+  "verification": {
+    "observed_at": "2026-12-15T19:00:08-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Reload showed one pending move. Opened pending details and verified exact Sanders-to-bench terms and Little conditional drop. Little still starts. No lineup edit.",
+    "source_briefing": "../analysis/infographics/2026-week-15-sanders-claim.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

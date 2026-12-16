@@ -1,0 +1,56 @@
+{
+  "title": "Kicker paperwork entered the queue",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-15T19:00:08-05:00",
+  "metrics": [
+    {
+      "label": "Sanders projected",
+      "value": 13.2,
+      "kind": "projection",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "label": "Little projected",
+      "value": 10.2,
+      "kind": "projection",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Submitted claim for Jason Sanders",
+      "status": "submitted",
+      "reason": "Cam Little goes to waivers only if ESPN awards the claim.",
+      "joke": "The front office has filed a request to replace one person who kicks things with another."
+    }
+  ],
+  "notes": [
+    "ESPN processes the claim Wednesday morning Eastern.",
+    "If awarded, verify the scoring kicker slot before Sunday."
+  ],
+  "disclaimer": "Projections are for Week 15. ESPN has saved the claim and the roster is awaiting processing.",
+  "sources": [
+    {
+      "label": "ESPN roster and pending move",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "label": "ESPN market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    },
+    {
+      "label": "NFL kicking game log",
+      "url": "https://www.nfl.com/players/jason-sanders/stats/logs/2026/",
+      "observed_at": "2026-12-15T19:00:08-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "The team submitted a one-for-one kicker claim subject to waivers.",
+      "joke": "The front office has filed a request to replace one person who kicks things with another.",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}
