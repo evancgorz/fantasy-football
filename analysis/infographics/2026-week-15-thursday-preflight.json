@@ -1,0 +1,63 @@
+{
+  "title": "Flex decision due before Sunday kickoff",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-17T17:06:05-05:00",
+  "metrics": [
+    {
+      "label": "Pollard projected",
+      "value": 19.9,
+      "kind": "projection",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "label": "London projected",
+      "value": 15.2,
+      "kind": "projection",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "label": "Jeanty projected",
+      "value": 15.1,
+      "kind": "projection",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Consider Pollard for the flex",
+      "status": "proposed",
+      "reason": "Pollard practiced fully Thursday. Recheck his status and workload.",
+      "joke": "The front office has discovered there is a backup plan on the bench."
+    }
+  ],
+  "notes": [
+    "Thursday preflight was read-only.",
+    "Smith-Njigba locks Saturday at 5 p.m. Eastern.",
+    "Early flex options lock Sunday at 1 p.m. Eastern."
+  ],
+  "disclaimer": "ESPN projections only. Final game-day statuses are pending.",
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "label": "Titans practice report",
+      "url": "https://www.tennesseetitans.com/news/week-15-injury-report-titans-vs-colts",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "label": "NFL schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "Three rostered bench players are viable flex options.",
+      "joke": "The front office has discovered there is a backup plan on the bench.",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}

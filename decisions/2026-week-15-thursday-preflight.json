@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-thursday-preflight",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-17T17:06:05-05:00",
+  "status": "proposed",
+  "category": "lineup",
+  "summary": "Read-only preflight verified access, Sanders starting and Irving in flex with zero projected. Pollard practiced fully and is the leading flex replacement.",
+  "responsible_automation": "thursday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Signed-in team 3, league 582597924, season 2026, Week 15. Nine starters, seven reserves and Hurts in the occupied IR spot. Irving remains in flex at 0.0 and Sanders is still starting at 13.2. No pending move marker. First rostered kickoff is Smith-Njigba Saturday 5 p.m. Eastern.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "Actual 0–0. Current projection Jets 132.6–117.1 Oldies. Opponent McCaffrey (21.4) and Kittle (14.1) start Thursday at 8:15 p.m. Eastern.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per catch, sixteen active roster slots, individual kickoff locks and one-day waivers. Trade deadline has passed.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Latest visible Jets move is Wednesday's processed Sanders award and Little release. Separate private offers view unavailable.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://sports.yahoo.com/nfl/articles/bucky-irving-misses-practice-again-184515336.html",
+      "fact": "USA TODAY reports Irving missed Thursday practice again.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/news/5-bucs-to-watch-against-the-saints-week-15-2026",
+      "fact": "Team identifies Tucker and Williams as fallback if Irving misses Sunday. No official Sunday ruling verified.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/news/week-15-injury-report-titans-vs-colts",
+      "fact": "Pollard practiced fully Thursday after missing Wednesday with an ankle issue.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/news/injury-report-week-15-vs-jets",
+      "fact": "McBride absent from Arizona's Week 15 injury report and projected at 15.2, Sunday 4:05 p.m. Eastern.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/news/kedon-slovis-earns-second-start-at-qb-carson-beck-to-be-backup-against-jets",
+      "fact": "Arizona announced Slovis as Week 15 starter.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-browns-week-15-metlife-stadium",
+      "fact": "Fannin was limited Wednesday with groin. ESPN lists 11.7 and a Sunday 1 p.m. kickoff.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.commanders.com/news/commanders-vs-falcons-week-15-injury-report-2026",
+      "fact": "Daniels full Wednesday and Thursday despite an elbow entry.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.packers.com/team/players-roster/jordan-love/logs/",
+      "fact": "Love had 282 passing yards and three touchdowns in Week 14. ESPN 20.3 versus Daniels 18.9.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+      "fact": "Smith-Njigba was full Wednesday after rest. Charbonnet was limited Wednesday (rest/knee).",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Purdy 23.0 and San Francisco defense 8.9 are free agents before Thursday 8:15. Charbonnet 19.8, Seattle defense 9.3 and Golden 18.0 were also available.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac",
+      "fact": "San Francisco has no final injury designation for Purdy, McCaffrey or Kittle. Thursday official inactives were not verified during preflight.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Saturday 5 p.m. Seattle–Philadelphia kickoff falls before Sunday checks.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    },
+    {
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Christmas and Dec. 26 deadlines are published.",
+      "observed_at": "2026-12-17T17:06:05-05:00"
+    }
+  ],
+  "alternatives": [
+    "Pollard 19.9 with 23 touches and five catches last week, London 15.2 with 12 targets, Jeanty 15.1 with 20 touches and later 4:25 kickoff, Olave 14.7 with 11 targets. Base case favors Pollard if cleared, with ankle downside and full-volume upside.",
+    "McBride 15.2 at 4:05 p.m. versus Fannin 11.7 at 1 p.m. Confirm McBride health and retain Fannin as an early option if uncertainty rises.",
+    "Love 20.3 versus Daniels 18.9 at the same 1 p.m. deadline. Purdy projects 23.0 but a release and early lock are material costs. Retain Pittsburgh over the earlier defenses because the current and championship depth tradeoff is unpersuasive."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Cover unavailable-workload risk and preserve later flexibility. Projection gaps are conditional.",
+    "confidence": "moderate"
+  },
+  "rationale": "Pollard's full practice is a better availability signal than the still-uncertain path to work for Irving. The Thursday opponent starts can be monitored while retaining the roster. ESPN read-only preflight.",
+  "missing_evidence": [
+    "Official game-day inactive lists",
+    "Final Sunday designations and workloads",
+    "Separate private offers view",
+    "Configured Windows infographic renderer"
+  ],
+  "execution_conditions": [
+    "At 7 p.m. recheck Thursday news and live legal slots. With Irving still at zero and Pollard confirmed full, start Pollard in flex unless evidence of a setback or a different expected workload changes the choice. If Pollard is limited, compare London and Jeanty, with Olave another legal option. Verify early flex and tight end before Sunday 1 p.m. Eastern. Compare Love over Daniels and McBride over Fannin if status holds. Keep Smith-Njigba at receiver and check official actives Saturday before 5 p.m."
+  ],
+  "fallback": "Use best eligible healthy flex, keeping a later Jeanty pivot where useful. Preserve Sanders at kicker and fresh-check the Saturday Seattle status.",
+  "recheck_at": "2026-12-17T19:00:00-05:00",
+  "deadline_at": "2026-12-19T17:00:00-05:00",
+  "conditional_earlier_deadline_at": "2026-12-17T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-17T17:06:05-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Verified signed-in roster, scoring, kickoff locks, recent activity and available replacements. No ESPN mutation.",
+    "source_briefing": "../analysis/infographics/2026-week-15-thursday-preflight.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
