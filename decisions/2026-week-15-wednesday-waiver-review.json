@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-wednesday-waiver-review",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-16T19:05:03-05:00",
+  "status": "completed",
+  "category": "waiver_review",
+  "summary": "Verified ESPN awarded Sanders at 3:45 a.m. and released Little. Sanders occupies the scoring kicker slot. Flagged Irving at zero projected after missed practice and Pollard’s ankle for the lineup checks.",
+  "responsible_automation": "tuesday-wednesday-acquisition",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated team 3, league 582597924, season 2026 Week 15. Sanders in the scoring kicker slot at 13.2, Little absent, Irving still in Flex at 0.0 projected, and no pending marker. Full active roster and Hurts in the sole IR slot.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "fact": "Dec. 16 processed claims lists one entry, confirmed Sanders awarded and Little released.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Posted award and release at 3:45 a.m. Eastern Dec. 16.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Full PPR, 16 regular slots, seven bench and one IR, individual kickoff lock, one-day waivers resetting by inverse standings, trade deadline passed Dec. 2.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "Oldies and Jets 0.00–0.00 actual. Current projected final Jets 131.5–117.1 while Irving is projected 0.0.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Free agents Charbonnet 19.8, Purdy 23.0, Golden 18.0, Jacobs 17.7, Warren 15.5, Seattle defense 9.3, SF defense 8.9, Denver defense 7.6, Shrader 11.5, Stevens 10.8, Reichard 10.2. Little remains on Thursday waivers.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-16-week-15",
+      "fact": "Tampa lists Irving out of Wednesday practice with ankle/personal. No final designation on this report.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/news/todd-bowles-bucky-irving-status-fluid-has-team-support",
+      "fact": "Coach said Irving's status is fluid. Tucker and Williams would share duties if Irving is unavailable.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/news/week-15-injury-report-titans-vs-colts",
+      "fact": "Pollard did not participate with ankle.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.raiders.com/news/raiders-broncos-week-15-injury-report",
+      "fact": "Jeanty not listed on first Week 15 injury report.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-wednesday",
+      "fact": "Olave not listed on first Week 15 injury report.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.atlantafalcons.com/news/atlanta-falcons-week-15-depth-chart-vs-washington-commanders",
+      "fact": "London is listed as a starting receiver in Atlanta's Week 15 depth chart.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.commanders.com/news/commanders-vs-falcons-week-15-injury-report-2026",
+      "fact": "Daniels full with left elbow.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.packers.com/news/packers-dolphins-injury-report-dec-16-2026",
+      "fact": "Love and Golden absent from the Packers' first Week 15 injury list.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-browns-week-15-metlife-stadium",
+      "fact": "Nabers absent from the Giants' first Week 15 injury list.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+      "fact": "The initial walkthrough report lists Smith-Njigba and Charbonnet for rest.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/team/players-roster/zach-charbonnet/logs/",
+      "fact": "Charbonnet recorded 18, 23 and 15 carries in his last three games.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Thursday game at 8:15 p.m., Seattle at Philadelphia on Saturday Dec. 19 at 5 p.m. and Sanders' Jets at Arizona Sunday 4:05 p.m. Eastern.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Christmas Eve, Christmas Day and Saturday Dec. 26 deadlines confirmed.",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep full roster pending Thursday/final health. Pollard 19.9 if normal, London 15.2, Jeanty 15.1, Olave 14.7. Safer interim choice is a healthy option when both backs lack clearance.",
+    "Charbonnet is first external flex candidate if both backs remain uncertain. His lead volume is supported, but the Saturday lock, forecasts that disagree, and potential loss of a reserve through the championship narrow the expected gain. Refresh his health, market and an exact drop before acting.",
+    "Golden, Purdy, Jacobs and Warren do not currently justify a release. Keep Sanders and Pittsburgh over available alternatives."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Verify award and avoid a preventable empty or unavailable scoring slot with sufficient time to act in the lineup duty.",
+    "confidence": "high"
+  },
+  "rationale": "Wednesday run verified the finished claim and the full roster. Existing eligible flex depth gives time to resolve fresh practice uncertainty. A prospect or core player release would reduce playoff insurance. An automatic placement already filled the kicker slot.",
+  "missing_evidence": [
+    "Final game designations, including Irving and Pollard",
+    "Separate private offers view",
+    "Configured Windows infographic renderer"
+  ],
+  "execution_conditions": [
+    "At Thursday 5 p.m. Eastern read-only check refresh Irving, Pollard and eligible alternatives. At 7 p.m., if Irving still lacks a credible path to normal work, set a healthy flex. Pollard leads if cleared for normal work. If his ankle remains uncertain, compare London and Jeanty at current evidence and preserve Olave as a 1 p.m. alternative. Recheck Sunday before 1 p.m. Eastern. Jeanty is a 4:25 p.m. fallback if the flex remains eligible. Keep Smith-Njigba in WR and verify before Saturday 5 p.m. Sanders already starts."
+  ],
+  "fallback": "Use live healthy flex alternatives before their individual locks. Monitor a Charbonnet pickup only if fresh health/workload and an identified expendable release justify it. If a new kicker issue arises, refresh Shrader prior to his earlier 1 p.m. lock.",
+  "recheck_at": "2026-12-17T17:00:00-05:00",
+  "deadline_at": "2026-12-19T17:00:00-05:00",
+  "flex_deadline_at": "2026-12-20T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-16T19:05:03-05:00",
+    "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+    "result": "Award and release agree across Waiver Report, Recent Activity and the signed-in roster. Sanders is in K. No new ESPN submission or edit.",
+    "source_briefing": "../analysis/infographics/2026-week-15-wednesday-waiver-review.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "Award completed. Place no duplicate kicker transaction. The flex handoff remains actionable."
+  }
+}

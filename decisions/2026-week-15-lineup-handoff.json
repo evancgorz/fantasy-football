@@ -65,6 +65,7 @@
     "Private pending claim/offer queue"
   ],
   "execution_conditions": [
+    "At Thursday 5 p.m. Eastern read-only check refresh Irving, Pollard and eligible alternatives. At 7 p.m., if Irving still lacks a credible path to normal work, set a healthy flex. Pollard leads if cleared for normal work. If his ankle remains uncertain, compare London and Jeanty at current evidence and preserve Olave as a 1 p.m. alternative. Recheck Sunday before 1 p.m. Eastern. Jeanty is a 4:25 p.m. fallback if the flex remains eligible. Keep Smith-Njigba in WR and verify before Saturday 5 p.m. Sanders already starts.",
     "Review Thursday at 5 p.m. read-only, then 7 p.m. action check. Cover Saturday ahead of 5 p.m. ET, and recheck Sunday early-game actives before 1 p.m.",
     "Verify pending acquisitions and completed lineup actions before any new move. Check late Jefferson before the early receiver alternatives lock."
   ],
@@ -78,5 +79,11 @@
     "process_review": null
   },
   "report": "../analysis/2026-week-15.md",
-  "conditional_earlier_deadline_at": "2026-12-17T20:15:00-05:00"
+  "conditional_earlier_deadline_at": "2026-12-17T20:15:00-05:00",
+  "latest_review": {
+    "observed_at": "2026-12-16T19:05:03-05:00",
+    "record": "2026-week-15-wednesday-waiver-review.json",
+    "instructions": "At Thursday 5 p.m. Eastern read-only check refresh Irving, Pollard and eligible alternatives. At 7 p.m., if Irving still lacks a credible path to normal work, set a healthy flex. Pollard leads if cleared for normal work. If his ankle remains uncertain, compare London and Jeanty at current evidence and preserve Olave as a 1 p.m. alternative. Recheck Sunday before 1 p.m. Eastern. Jeanty is a 4:25 p.m. fallback if the flex remains eligible. Keep Smith-Njigba in WR and verify before Saturday 5 p.m. Sanders already starts.",
+    "source": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026"
+  }
 }

@@ -1,0 +1,55 @@
+{
+  "title": "Kicker reports directly to the lineup",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-16T19:05:03-05:00",
+  "metrics": [
+    {
+      "label": "Sanders projected",
+      "value": 13.2,
+      "kind": "projection",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Sanders awarded and shown as starting kicker",
+      "status": "completed",
+      "reason": "ESPN processed the claim at 3:45 a.m. Eastern and released Little.",
+      "joke": "The front office learned that ESPN can put a kicker in the kicker slot without a meeting."
+    }
+  ],
+  "notes": [
+    "Irving and Pollard missed Wednesday practice.",
+    "Verify a healthy flex before Sunday at 1 p.m. Eastern."
+  ],
+  "disclaimer": "Sanders’ number is an ESPN projection. Week 15 actual score is 0–0.",
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "label": "ESPN waiver result",
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "label": "Tampa Bay practice report",
+      "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-16-week-15",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    },
+    {
+      "label": "Tennessee practice report",
+      "url": "https://www.tennesseetitans.com/news/week-15-injury-report-titans-vs-colts",
+      "observed_at": "2026-12-16T19:05:03-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "fact": "ESPN put Sanders into the starting kicker slot as the claim processed.",
+      "joke": "The front office learned that ESPN can put a kicker in the kicker slot without a meeting.",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}

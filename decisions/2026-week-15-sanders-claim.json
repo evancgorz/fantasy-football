@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 15,
   "observed_at": "2026-12-15T19:00:08-05:00",
-  "status": "submitted",
+  "status": "completed",
   "category": "waiver",
   "summary": "ESPN saved Jason Sanders to the bench as a pending waiver claim with Cam Little as the conditional release. Processing Wednesday morning Eastern.",
   "responsible_automation": "tuesday-wednesday-acquisition",
@@ -102,6 +102,10 @@
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": null
+    "process_review": "ESPN activity posted the award and release at 3:45 a.m. Eastern Dec. 16. Waiver Report agrees. Sanders occupies the scoring kicker slot and Little is absent. ESPN’s final slot differs from the pending bench label. No agent lineup move. Week 15 points remain pending.",
+    "processed_at": "2026-12-16T03:45:00-05:00",
+    "observed_at": "2026-12-16T19:05:03-05:00",
+    "source": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+    "follow_up": "2026-week-15-wednesday-waiver-review.json"
   }
 }
