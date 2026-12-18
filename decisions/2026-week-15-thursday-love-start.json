@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-thursday-love-start",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-17T19:02:40-05:00",
+  "status": "executed",
+  "category": "lineup",
+  "summary": "Started Jordan Love at quarterback",
+  "responsible_automation": "thursday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off lineup authority",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "ESPN reload verified Love at quarterback, Daniels on the bench, and Pollard and McBride in their new slots. The Jets’ starter projection moved from 155.7 to 157.1, and their actual total was still 0.0.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "url": "https://www.packers.com/team/players-roster/jordan-love/logs/",
+      "fact": "Love passed for 282 yards and three touchdowns in Week 14.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "url": "https://www.commanders.com/news/commanders-vs-falcons-week-15-injury-report-2026",
+      "fact": "Daniels practiced fully with an elbow entry.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "url": "https://www.packers.com/news/coming-off-strong-game-packers-offense-knows-what-to-expect-from-dolphins-defense-dec-17-2026",
+      "fact": "Green Bay hosts Miami at 1 p.m. Eastern; Miami coach Jeff Hafley knows the Packers offense from two seasons as coordinator.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    }
+  ],
+  "alternatives": [
+    "Base case favors Love’s passing volume; Miami’s familiar defensive scheme is his downside. Daniels can outscore him with a strong rushing workload.",
+    "Free agent Purdy 23.0 required an active-roster cut and an early Thursday lock. Preserve Daniels, playoff depth and flexibility."
+  ],
+  "expected_benefit": {
+    "points": 1.4,
+    "basis": "Difference between the cited player projections; actual game outcomes are unknown.",
+    "confidence": "moderate"
+  },
+  "rationale": "Love projects 20.3 against Miami after 282 passing yards and three touchdowns last week. Daniels projects 18.9 against Atlanta. Daniels practiced fully despite the elbow entry and retains meaningful rushing upside, making this a close choice. Both lock at the same time and can be reassessed at noon Eastern.",
+  "missing_evidence": [
+    "Final Sunday inactives and exact workloads"
+  ],
+  "execution_conditions": [
+    "Both slots editable before their individual kickoffs; no roster cost."
+  ],
+  "fallback": "Keep Daniels ready before Sunday 1 p.m. Eastern. Hurts remains in injured reserve and is not an active fallback.",
+  "recheck_at": "2026-12-20T12:00:00-05:00",
+  "deadline_at": "2026-12-20T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-17T19:02:40-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "ESPN reload verified Love at quarterback, Daniels on the bench, and Pollard and McBride in their new slots. The Jets’ starter projection moved from 155.7 to 157.1, and their actual total was still 0.0.",
+    "source_briefing": "../analysis/infographics/2026-week-15-thursday-love-start.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

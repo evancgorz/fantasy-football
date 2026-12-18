@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "title": "Front office calls a meeting to approve 1.4 theoretical points",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "status": "executed",
+  "observed_at": "2026-12-17T19:02:40-05:00",
+  "metrics": [
+    {
+      "label": "Jets forecast",
+      "value": 157.1,
+      "kind": "projection",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "Oldies forecast",
+      "value": 117.1,
+      "kind": "projection",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Started Jordan Love at quarterback",
+      "reason": "Love projects 20.3 against Miami after 282 passing yards and three touchdowns last week. Daniels projects 18.9 against Atlanta. Daniels practiced fully despite the elbow entry and retains meaningful rushing upside, making this a close choice. Both lock at the same time and can be reassessed at noon Eastern.",
+      "joke": "Front office calls a meeting to approve 1.4 theoretical points",
+      "status": "executed"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "www.packers.com",
+      "url": "https://www.packers.com/team/players-roster/jordan-love/logs/",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "www.commanders.com",
+      "url": "https://www.commanders.com/news/commanders-vs-falcons-week-15-injury-report-2026",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "www.packers.com",
+      "url": "https://www.packers.com/news/coming-off-strong-game-packers-offense-knows-what-to-expect-from-dolphins-defense-dec-17-2026",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    }
+  ],
+  "notes": [
+    "Verify Smith-Njigba before Saturday 5 p.m. Eastern.",
+    "Refresh Sunday 1 p.m. starters at noon Eastern."
+  ],
+  "disclaimer": "Forecasts are estimates. Final game-day statuses are pending.",
+  "comedic_anchors": [
+    {
+      "joke": "Front office calls a meeting to approve 1.4 theoretical points",
+      "fact": "Started Jordan Love at quarterback",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}
