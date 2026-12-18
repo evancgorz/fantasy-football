@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 15,
   "observed_at": "2026-12-17T17:06:05-05:00",
-  "status": "proposed",
+  "status": "completed",
   "category": "lineup",
   "summary": "Read-only preflight verified access, Sanders starting and Irving in flex with zero projected. Pollard practiced fully and is the leading flex replacement.",
   "responsible_automation": "thursday-lineup",
@@ -131,5 +131,15 @@
     "actual_points": null,
     "alternative_actual_points": null,
     "process_review": null
+  },
+  "resolution": {
+    "observed_at": "2026-12-17T19:02:40-05:00",
+    "result": "The read-only handoff was consumed in the Thursday 7 p.m. run. See the three individual execution records and final lock handoff.",
+    "records": [
+      "decisions/2026-week-15-thursday-final-handoff.json",
+      "decisions/2026-week-15-thursday-pollard-start.json",
+      "decisions/2026-week-15-thursday-mcbride-start.json",
+      "decisions/2026-week-15-thursday-love-start.json"
+    ]
   }
 }

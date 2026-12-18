@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-thursday-final-handoff",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-17T19:02:40-05:00",
+  "status": "completed",
+  "category": "lineup_review",
+  "summary": "Retain full roster after three verified lineup swaps. Cover the Saturday kickoff before Sunday automation; refresh early injury alternatives Sunday.",
+  "responsible_automation": "thursday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "ESPN reload verified the three starters, updated projections, nine starters, seven reserves and one occupied IR spot.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Market alternatives and their projections.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Week 15 kickoff windows, including Seattle Saturday 5 p.m. Eastern.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+      "fact": "Smith-Njigba practice and Charbonnet's questionable designation.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season",
+      "fact": "Jefferson’s Wednesday limitation was listed as rest.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Week 16 holiday schedule and Saturday games.",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Purdy, Golden and Charbonnet as market comparisons without dropping existing playoff depth.",
+    "Keep Pittsburgh and Sanders over current defense and kicker alternatives."
+  ],
+  "rationale": "The new starting lineup covers the availability risk. The available market improvements do not warrant roster disruption on current evidence.",
+  "expected_benefit": {
+    "points": null,
+    "basis": "Preserved lineup flexibility and playoff depth",
+    "confidence": "moderate"
+  },
+  "missing_evidence": [
+    "Official Thursday inactives in searched sources",
+    "Saturday and Sunday official inactives and final workloads",
+    "Separate private offers view",
+    "Configured Windows renderer"
+  ],
+  "execution_conditions": [
+    "Before Saturday 5 p.m. Eastern confirm Smith-Njigba is active and Hurts remains eligible on IR. If Smith-Njigba is unavailable, compare London, Olave and Nabers for his receiver slot.",
+    "At noon Sunday refresh the 1 p.m. health and workload decisions and check later starters before early alternatives lock."
+  ],
+  "fallback": "Use London or Olave for an early flex substitution, or retain Jeanty as the late pivot. Fannin is a tight-end fallback only before 1 p.m. Eastern.",
+  "recheck_at": "2026-12-19T15:30:00-05:00",
+  "deadline_at": "2026-12-19T17:00:00-05:00",
+  "verification": {
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "observed_at": "2026-12-17T19:02:40-05:00",
+    "result": "Three persisted lineup swaps have individual records and commits on main. No additional ESPN transaction was submitted.",
+    "source_briefing": "../analysis/infographics/2026-week-15-thursday-final-handoff.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

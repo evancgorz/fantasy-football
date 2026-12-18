@@ -1,0 +1,81 @@
+{
+  "title": "Jets front office admits three bench players were sitting right there",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-17T19:02:40-05:00",
+  "metrics": [
+    {
+      "label": "Jets forecast",
+      "value": 157.1,
+      "kind": "projection",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "Oldies forecast",
+      "value": 117.1,
+      "kind": "projection",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Tony Pollard in the scoring lineup",
+      "reason": "Practiced fully Thursday.",
+      "status": "executed"
+    },
+    {
+      "label": "Trey McBride in the scoring lineup",
+      "reason": "Stronger forecast and later kickoff.",
+      "status": "executed"
+    },
+    {
+      "label": "Jordan Love in the scoring lineup",
+      "reason": "Narrow quarterback edge.",
+      "status": "executed"
+    }
+  ],
+  "notes": [
+    "Actual score before kickoff was 0–0.",
+    "Verify Smith-Njigba before Saturday 5 p.m. Eastern.",
+    "Recheck Sunday 1 p.m. players at noon Eastern."
+  ],
+  "disclaimer": "Forecasts are estimates. Final player availability is pending.",
+  "sources": [
+    {
+      "label": "fantasy.espn.com",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "fantasy.espn.com",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "www.nfl.com",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "www.seahawks.com",
+      "url": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "www.vikings.com",
+      "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    },
+    {
+      "label": "media.nfl.com",
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "observed_at": "2026-12-17T19:02:40-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "joke": "Jets front office admits three bench players were sitting right there",
+      "fact": "Three scoring-lineup players were promoted from the bench.",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}
