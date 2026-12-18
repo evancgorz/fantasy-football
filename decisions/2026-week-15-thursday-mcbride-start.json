@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-thursday-mcbride-start",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-17T19:01:33-05:00",
+  "status": "executed",
+  "category": "lineup",
+  "summary": "Started Trey McBride at tight end",
+  "responsible_automation": "thursday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off lineup authority",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "ESPN reload verified McBride at tight end, Fannin on the bench and Pollard still in flex. The Jets’ displayed starter projection moved from 153.6 to 155.7, including rounding, and actual Jets scoring remained 0.0.",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/news/injury-report-week-15-vs-jets",
+      "fact": "McBride was unlisted on the Week 15 injury report.",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/news/kedon-slovis-earns-second-start-at-qb-carson-beck-to-be-backup-against-jets",
+      "fact": "Arizona named Slovis starter.",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    },
+    {
+      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-browns-week-15-metlife-stadium",
+      "fact": "Fannin appeared on the Cleveland report for a groin issue.",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    }
+  ],
+  "alternatives": [
+    "Fannin is the early backup at 13.2. A normal workload improves his outlook if McBride suffers a setback. A limited Fannin workload or an ordinary healthy McBride workload favors McBride."
+  ],
+  "expected_benefit": {
+    "points": 2,
+    "basis": "Difference between the cited player projections; actual game outcomes are unknown.",
+    "confidence": "moderate"
+  },
+  "rationale": "McBride was absent from Arizona’s injury report and projected for 15.2. Fannin projected for 13.2 after limited practice with a groin issue. McBride’s later kickoff preserves the option to pivot if news changes before Fannin’s game, with quarterback Kedon Slovis adding uncertainty to Arizona’s passing game.",
+  "missing_evidence": [
+    "Final Sunday inactives and exact workloads"
+  ],
+  "execution_conditions": [
+    "Both slots editable before their individual kickoffs; no roster cost."
+  ],
+  "fallback": "Check McBride’s status before Fannin locks Sunday at 1 p.m. Eastern. McBride starts at 4:05 p.m. Eastern.",
+  "recheck_at": "2026-12-20T12:00:00-05:00",
+  "deadline_at": "2026-12-20T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-17T19:01:33-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "ESPN reload verified McBride at tight end, Fannin on the bench and Pollard still in flex. The Jets’ displayed starter projection moved from 153.6 to 155.7, including rounding, and actual Jets scoring remained 0.0.",
+    "source_briefing": "../analysis/infographics/2026-week-15-thursday-mcbride-start.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "title": "Front office schedules one fewer groin-related meeting",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "status": "executed",
+  "observed_at": "2026-12-17T19:01:33-05:00",
+  "metrics": [
+    {
+      "label": "Jets forecast",
+      "value": 155.7,
+      "kind": "projection",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    },
+    {
+      "label": "Oldies forecast",
+      "value": 117.1,
+      "kind": "projection",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    }
+  ],
+  "moves": [
+    {
+      "label": "Started Trey McBride at tight end",
+      "reason": "McBride was absent from Arizona’s injury report and projected for 15.2. Fannin projected for 13.2 after limited practice with a groin issue. McBride’s later kickoff preserves the option to pivot if news changes before Fannin’s game, with quarterback Kedon Slovis adding uncertainty to Arizona’s passing game.",
+      "joke": "Front office schedules one fewer groin-related meeting",
+      "status": "executed"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    },
+    {
+      "label": "www.azcardinals.com",
+      "url": "https://www.azcardinals.com/news/injury-report-week-15-vs-jets",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    },
+    {
+      "label": "www.azcardinals.com",
+      "url": "https://www.azcardinals.com/news/kedon-slovis-earns-second-start-at-qb-carson-beck-to-be-backup-against-jets",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    },
+    {
+      "label": "www.giants.com",
+      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-browns-week-15-metlife-stadium",
+      "observed_at": "2026-12-17T19:01:33-05:00"
+    }
+  ],
+  "notes": [
+    "Verify Smith-Njigba before Saturday 5 p.m. Eastern.",
+    "Refresh Sunday 1 p.m. starters at noon Eastern."
+  ],
+  "disclaimer": "Forecasts are estimates. Final game-day statuses are pending.",
+  "comedic_anchors": [
+    {
+      "joke": "Front office schedules one fewer groin-related meeting",
+      "fact": "Started Trey McBride at tight end",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}
