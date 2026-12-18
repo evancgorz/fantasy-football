@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-thursday-pollard-start",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-17T19:00:14-05:00",
+  "status": "executed",
+  "category": "lineup",
+  "summary": "Started Tony Pollard in the flex",
+  "responsible_automation": "thursday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off lineup authority",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "ESPN reload verified Pollard at flex and Irving on the bench in Week 15. The team’s starter projection rose from 133.7 to 153.6; actual Jets scoring remained 0.0.",
+      "observed_at": "2026-12-17T19:00:14-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/news/week-15-injury-report-titans-vs-colts",
+      "fact": "Pollard was full Thursday after missing Wednesday with an ankle issue.",
+      "observed_at": "2026-12-17T19:00:14-05:00"
+    },
+    {
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday",
+      "fact": "Irving did not practice Wednesday or Thursday.",
+      "observed_at": "2026-12-17T19:00:14-05:00"
+    }
+  ],
+  "alternatives": [
+    "London 15.2 after 12 targets; Olave 14.7 after 11; both play Sunday at 1 p.m. Eastern.",
+    "Jeanty 15.1 after 20 touches plays Sunday at 4:25 p.m. Eastern and remains a later option.",
+    "Charbonnet 19.8 would need a roster release and locks Saturday."
+  ],
+  "expected_benefit": {
+    "points": 19.9,
+    "basis": "Difference between the cited player projections; actual game outcomes are unknown.",
+    "confidence": "moderate"
+  },
+  "rationale": "Pollard returned to full practice Thursday and handled 23 touches, including five catches, last week. Irving missed both practices and ESPN showed 0.0. Pollard led the healthy replacement options in this one-point-per-catch league.",
+  "missing_evidence": [
+    "Final Sunday inactives and exact workloads"
+  ],
+  "execution_conditions": [
+    "Both slots editable before their individual kickoffs; no roster cost."
+  ],
+  "fallback": "Confirm Pollard’s ankle and expected work before Sunday 1 p.m. Eastern. Use London as an early option or Jeanty as a 4:25 p.m. pivot if needed.",
+  "recheck_at": "2026-12-20T12:00:00-05:00",
+  "deadline_at": "2026-12-20T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-17T19:00:14-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "ESPN reload verified Pollard at flex and Irving on the bench in Week 15. The team’s starter projection rose from 133.7 to 153.6; actual Jets scoring remained 0.0.",
+    "source_briefing": "../analysis/infographics/2026-week-15-thursday-pollard-start.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
