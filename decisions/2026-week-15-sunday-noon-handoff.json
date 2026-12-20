@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-sunday-noon-handoff",
+  "season": 2026,
+  "week": 15,
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Hold the Jets' lineup after checking the posted early-game inactives. Late-window status checks remain due.",
+  "responsible_automation": "sunday-early-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "alternatives": [
+    "Love 20.3 vs Daniels 18.9. Daniels' rushing and Antonio Williams' return narrow the choice; Love has the stronger recent passing output.",
+    "Pollard 20.0 vs London 15.1, Olave 14.7 or Jeanty 15.1. Pollard cleared and has the clearest high-volume role.",
+    "McBride 15.2 vs active Fannin 11.9. Fannin starts earlier and remains suitable only if Arizona news changes before 1 p.m.",
+    "Jefferson 20.3 vs London 15.1, Olave 14.7 or Nabers 13.7. Rest-only listing and no game designation do not justify sacrificing expected points for the early options. Williams 12.2 is a provisional late market contingency.",
+    "Tampa Bay defense 7.8 has a slight current projection edge but faces Spencer Rattler, who passed for 327 yards last week. Keep Pittsburgh 7.4 for its Week 16 matchup against Carolina. Sanders 13.2 remains above Shrader 11.5, Reichard 10.2 and Little 9.7.",
+    "Golden 18.0, Jacobs 17.7 and Warren 15.6 require a release and do not improve the current scoring lineup."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Maintain preferred healthy starters and retain playoff roster flexibility.",
+    "confidence": "moderate"
+  },
+  "rationale": "No early scoring starter was listed inactive. The clearest roles and strongest overall expectations still support the current lineup.",
+  "missing_evidence": [
+    "Official late-window inactives and exact workloads",
+    "Separate private offers view"
+  ],
+  "execution_conditions": [
+    "Recheck McBride and Sanders at 3 p.m. before 4:05 Eastern. Jeanty plays at 4:25 and cannot replace a locked early starter.",
+    "Check Jefferson at 7 p.m. Eastern before 8:20. If there is adverse news, verify the slot remains open and explore a feasible late receiver such as Jameson Williams without sacrificing unnecessary playoff depth."
+  ],
+  "fallback": "If a late tight end or kicker unexpectedly sits, check Hockenson or Reichard, respectively, only with current availability and a justified legal release; Hockenson's own availability requires verification.",
+  "recheck_at": "2026-12-20T15:00:00-05:00",
+  "deadline_at": "2026-12-20T16:05:00-05:00",
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  },
+  "observed_at": "2026-12-20T11:59:44-05:00",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Week 15, team 3; Thursday’s three moves are still in place. No pending move shown.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "Actual Jets 17.5 to Oldies 50.0. Full projections Jets 156.5 to Oldies 116.9.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per catch, 16 active spots, player locks at game time. December 2 trade deadline.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "The Sanders waiver award was the most recent visible Jets acquisition.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://gocheckmysports.com/fantasy/inactives",
+      "fact": "Posted 1 p.m. team inactive lists were cross-checked; none of Love, Robinson, Taylor or Pollard appear. Irving is out. Browns linebacker Justin Jefferson is distinct from the Vikings receiver.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://www.thephinsider.com/miami-dolphins-injuries/126360/dolphins-vs-packers-inactive-list-ollie-gordon-injury-update-malik-willis-news-week-15",
+      "fact": "Packers' published inactives omit Love. Miami activated Malik Willis.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://www.hogshaven.com/washington-commanders-injuries/463070/washington-commanders-vs-atlanta-falcons-inactives-in-nfl-week-15",
+      "fact": "Commanders and Falcons Sunday inactives; Daniels remains the legal alternative, and Antonio Williams returned.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/news/quick-hits-on-the-titans-from-friday-of-colts-week-x8041",
+      "fact": "Pollard was cleared after full Friday practice and is in line for his usual carries and receiving role.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
+      "fact": "Tampa Bay ruled him out and ESPN shows him on the bench.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-browns-week-15-metlife-stadium",
+      "fact": "Fannin practiced fully Friday; absent from the Cleveland inactive list, still projects below McBride.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/news/injury-report-week-15-vs-jets",
+      "fact": "There was no final injury designation for McBride. Arizona's official late-game inactives were pending.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season",
+      "fact": "The Vikings listed rest only and no final game designation for their receiver. His game-day list follows later.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Golden 18.0, Jacobs 17.7 and Warren 15.6 are early free agents, Williams 12.2 is a Sunday night contingency, and listed kickers trail Sanders.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "No early/international Sunday game, first lock 1 p.m., later Jets locks 4:05, 4:25 and 8:20 p.m. Eastern.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Week 16 Christmas and Saturday deadlines remain outside the ordinary Sunday checks.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/news/2026-game-preview-saints-buccaneers-week-15",
+      "fact": "Rattler will continue as the Saints quarterback and passed for 327 yards last week.",
+      "observed_at": "2026-12-20T11:59:44-05:00"
+    }
+  ],
+  "verification": {
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "observed_at": "2026-12-20T11:59:44-05:00",
+    "result": "Signed-in roster and individual locks, actuals and projections, rules, market and activity reviewed; no state-changing ESPN action."
+  }
+}
