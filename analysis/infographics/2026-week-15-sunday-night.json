@@ -1,0 +1,67 @@
+{
+  "title": "Front office sets the roster pencil down before Sunday night",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-20T18:56:12-05:00",
+  "metrics": [
+    {
+      "label": "Jets scored",
+      "value": 112.6,
+      "kind": "actual",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "Oldies scored",
+      "value": 96.76,
+      "kind": "actual",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "Jets ESPN projection",
+      "value": 156.4,
+      "kind": "projection",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "Oldies ESPN projection",
+      "value": 116.9,
+      "kind": "projection",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    }
+  ],
+  "moves": [],
+  "notes": [
+    "Justin Jefferson is active for 8:20 p.m. Eastern.",
+    "Bijan Robinson and Drake London need Week 16 checks.",
+    "Oldies still has a Monday player."
+  ],
+  "disclaimer": "Score snapshot during the late games. ESPN matchup projections are separate from actual points.",
+  "sources": [
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "NFL game-day inactives",
+      "url": "https://amp.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "NFL Week 15 injuries",
+      "url": "https://amp.nfl.com/news/notable-injuries-news-sunday-week-15-games-2026",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "NFL Week 15 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "joke": "Front office sets the roster pencil down before Sunday night",
+      "fact": "The only remaining Jet was active and no lineup change was needed.",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}

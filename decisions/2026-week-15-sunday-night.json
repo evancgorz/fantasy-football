@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-sunday-night",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-20T18:56:12-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Kept active Justin Jefferson for Sunday night and opened a Week 16 watch on Bijan Robinson's knee, Drake London's concussion and Arizona's quarterback situation.",
+  "responsible_automation": "sunday-night-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Signed-in Week 15 team 3. Jefferson was the only unlocked scoring starter. Other starters and all rostered reserves had kicked off, with Hurts on injured reserve.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "Actual displayed Jets 112.60, Oldies 96.76. ESPN full-matchup projection column Jets 156.4, Oldies 116.9. Some afternoon games were still in progress. Oldies also had St. Brown Sunday night and Emmett Johnson Monday.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "ESPN settings",
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per reception, 16 active slots, one-day waivers, scheduled individual lock and December 2 trade deadline.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "ESPN recent activity",
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Processed Sanders waiver award is the latest visible Jets acquisition.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "ESPN market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Jameson Williams 12.2 appeared as a legal-position free agent in the same window. Hockenson 11.7, Reichard 10.2 and Stevenson 13.6 cannot play the remaining receiver slot.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "NFL game-day inactives",
+      "url": "https://amp.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+      "fact": "Jefferson, St. Brown and Williams were absent from the Lions–Vikings inactive lists. Kickoff is 8:20 p.m. Eastern.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "Vikings final injury report",
+      "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season",
+      "fact": "Jefferson's only practice entry was rest, with no game designation.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "NFL Week 15 injuries",
+      "url": "https://amp.nfl.com/news/notable-injuries-news-sunday-week-15-games-2026",
+      "fact": "Bijan Robinson left after knee contact and did not return. Coach Kevin Stefanski said the team held him out as a precaution. Drake London was ruled out with a concussion. Arizona quarterback Kedon Slovis was ruled out, and Carson Beck took over.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "Falcons roster update",
+      "url": "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones",
+      "fact": "Brian Robinson Jr. was activated before Week 15; refresh snaps and role rather than assuming a handcuff workload.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "NFL Week 15 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "Remaining games Sunday 8:20 p.m. and Monday 8:15 p.m.; no rostered Jet in Monday's game.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    },
+    {
+      "label": "NFL Week 16 assignments",
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Atlanta and Tampa Bay at 1 p.m. December 27, Tennessee–Las Vegas at 4:05 p.m., and Christmas and Saturday windows.",
+      "observed_at": "2026-12-20T18:56:12-05:00"
+    }
+  ],
+  "alternatives": [
+    "Jameson Williams was the practical same-game market alternative at 12.2 against Jefferson’s 20.3. Williams could have a strong game, but the expected value and cut cost favor Jefferson.",
+    "Rostered London, Olave and Nabers were locked. Stevenson, Hockenson and Reichard are ineligible for the receiver slot, and the early running-back, flex, tight end, kicker and defense slots are locked.",
+    "For Week 16, if Bijan is limited, compare Jeanty and Pollard with outside options such as Jacobs, Hall or Brian Robinson Jr. after refreshing availability, health and the role. Avoid a speculative cut while Bijan's status is unresolved.",
+    "If London remains in protocol, compare Olave and Nabers with free agents such as Golden. The market, matchup, workload and Christmas kickoff must be verified again."
+  ],
+  "expected_benefit": {
+    "points": 8.1,
+    "basis": "ESPN individual Jefferson-minus-Williams projection, not a guaranteed return.",
+    "confidence": "moderate"
+  },
+  "rationale": "Jefferson was active with no work limitation identified and holds the stronger scoring expectation. No roster release is justified for an unaffected starting slot. Early game injuries affect next week's preparation.",
+  "missing_evidence": [
+    "Final fantasy result and stat corrections",
+    "Week 16 Robinson, London and Slovis health and workload",
+    "Separate private offers view",
+    "Configured Windows infographic renderer"
+  ],
+  "execution_conditions": [
+    "Week 15 ends following Monday. No Jets starter has a Monday lock. Recheck the score and the opponent's Emmett Johnson before 8:15 p.m. Monday Eastern.",
+    "Refresh Bijan's follow-up reports and London's clearance before Week 16 waiver processing. Keep credible early backups available where needed. Review McBride's role with Arizona's latest quarterback and offensive line news.",
+    "Check Christmas Day and Dec. 26 player locks ahead of Sunday's cadence."
+  ],
+  "fallback": "Reopen Jefferson only on an independently verified late setback before 8:20 p.m. Eastern. Verify any legal release and current market status before considering Williams.",
+  "recheck_at": "2026-12-21T17:00:00-05:00",
+  "deadline_at": "2026-12-20T20:20:00-05:00",
+  "verification": {
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "observed_at": "2026-12-20T18:56:12-05:00",
+    "result": "Confirmed player slot, league settings and recent activity in signed-in ESPN, plus NFL inactive listings. No ESPN action submitted.",
+    "source_briefing": "../analysis/infographics/2026-week-15-sunday-night.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
