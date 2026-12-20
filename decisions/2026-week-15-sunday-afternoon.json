@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-sunday-afternoon",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-20T15:04:01-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Kept active McBride and Sanders for 4:05, held Jefferson for 8:20, and flagged London's concussion for subsequent roster review.",
+  "responsible_automation": "sunday-afternoon-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Week 15 team 3, correct legal lineup and full roster, no visible pending move; no ESPN change.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "Jets 69.98 and Oldies 62.4 actual. ESPN matchup projection column Jets 156.5 and Oldies 116.9, which is not a recalculated final forecast.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "ESPN settings",
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per catch, individual kickoff locks, 16 active slots, trade deadline passed December 2.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "ESPN activity",
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Last visible Jets acquisition was Wednesday's processed Sanders award and Little release.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "ESPN market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Hall 13.8, Williams 12.2, Reichard 10.2, Hockenson 11.7 and Stevenson 12.5 appeared available.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Posted inactive lists",
+      "url": "https://gocheckmysports.com/fantasy/inactives",
+      "fact": "Posted New York and Arizona lists at 2:40 p.m. Eastern omit Sanders and McBride. No posted complete Raiders list in checked sources.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Jets inactive coverage",
+      "url": "https://www.ganggreennation.com/new-york-jets-game-information/99640/jets-vs-cardinals-jelani-woods-headlines-jets-inactives",
+      "fact": "Sanders was not listed inactive.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Atlanta injury coverage",
+      "url": "https://www.thefalcoholic.com/atlanta-falcons-news/99639/drake-london-injury-update-week-15-vs-commanders",
+      "fact": "Bench receiver Drake London was ruled out after an in-game concussion.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Minnesota final injury report",
+      "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season",
+      "fact": "Vikings receiver Jefferson listed for rest only with no game status; Hockenson questionable.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Cardinals injury report",
+      "url": "https://www.azcardinals.com/news/injury-report-week-15-vs-jets",
+      "fact": "McBride is unlisted and maintains his usual receiving role.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Cardinals quarterback news",
+      "url": "https://www.azcardinals.com/news/kedon-slovis-earns-second-start-at-qb-carson-beck-to-be-backup-against-jets",
+      "fact": "Arizona retained Kedon Slovis as starting quarterback.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "NFL Week 15 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "The Jets have 4:05 p.m. and 8:20 p.m. starting-player locks, and Jeanty on the bench at 4:25 p.m.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "NFL Week 16 assignments",
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Christmas and Saturday timetable.",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    }
+  ],
+  "alternatives": [
+    "Fannin and all early bench receivers are locked. Jeanty has no legal unlocked running-back or flex starting slot.",
+    "Reichard 10.2 is lower than Sanders 13.2. Hockenson 11.7 is lower than McBride 15.2 and is questionable. Hall 13.8 and Stevenson 12.5 have no legal open running-back or flex slot.",
+    "Jameson Williams 12.2 is a provisional same-window Jefferson fallback if a documented release and move are possible; no reason to cut a reserve in advance."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Preserve the stronger available late starters and roster depth.",
+    "confidence": "moderate"
+  },
+  "rationale": "Both 4:05 starters were absent from posted inactive lists and lead late alternatives. Jefferson has no final injury designation. The concussion occurred to a locked bench player and changes the upcoming depth comparison.",
+  "missing_evidence": [
+    "Official Detroit–Minnesota inactives were pending",
+    "Complete Raiders game-day inactive list unavailable in checked sources at observation",
+    "Separate private offers view",
+    "Configured Windows infographic renderer"
+  ],
+  "execution_conditions": [
+    "Recheck Jefferson at 7 p.m. Eastern before the 8:20 p.m. lock, compare remaining matchup and confirm any emergency receiver is eligible and can be acquired legally.",
+    "Refresh London's health and receiver replacement value for Week 16. Consider Golden against Nabers and other depth with full-roster analysis, exact availability, and Christmas timing."
+  ],
+  "fallback": "If Jefferson is ruled out, refresh available Jameson Williams, all legal release options and any later free agents. Obtain no extra player simply to chase variance.",
+  "recheck_at": "2026-12-20T19:00:00-05:00",
+  "deadline_at": "2026-12-20T20:20:00-05:00",
+  "verification": {
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "observed_at": "2026-12-20T15:04:01-05:00",
+    "result": "Verified signed-in Week 15 lineup and preserved team tab. No ESPN transaction submitted.",
+    "source_briefing": "../analysis/infographics/2026-week-15-sunday-afternoon.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

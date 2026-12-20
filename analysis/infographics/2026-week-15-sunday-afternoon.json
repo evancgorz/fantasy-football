@@ -1,0 +1,72 @@
+{
+  "title": "Front office discovers that a lead can be counted before dinner",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-20T15:04:01-05:00",
+  "metrics": [
+    {
+      "label": "Jets scored",
+      "value": 69.98,
+      "kind": "actual",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Oldies scored",
+      "value": 62.4,
+      "kind": "actual",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Jets ESPN projection",
+      "value": 156.5,
+      "kind": "projection",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Oldies ESPN projection",
+      "value": 116.9,
+      "kind": "projection",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    }
+  ],
+  "moves": [],
+  "notes": [
+    "McBride and Sanders start at 4:05 p.m. Eastern.",
+    "Jefferson needs a 7 p.m. status check before 8:20.",
+    "Drake London left the early game with a concussion."
+  ],
+  "disclaimer": "The game is in progress. Projected totals are the ESPN matchup column and are not points scored.",
+  "sources": [
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Posted inactive lists",
+      "url": "https://gocheckmysports.com/fantasy/inactives",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Atlanta injury coverage",
+      "url": "https://www.thefalcoholic.com/atlanta-falcons-news/99639/drake-london-injury-update-week-15-vs-commanders",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "Minnesota final injury report",
+      "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    },
+    {
+      "label": "NFL Week 15 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-20T15:04:01-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "joke": "Front office discovers that a lead can be counted before dinner",
+      "fact": "The Jets were ahead by 7.58 at this live checkpoint.",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}
