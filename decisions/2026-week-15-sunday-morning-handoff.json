@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-sunday-morning-handoff",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-20T08:06:37-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Verified Saturday outcome and retained the Sunday morning lineup. No early Sunday or international deadline. Prep for Sunday noon injury and usage check.",
+  "responsible_automation": "sunday-early-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Team 3, Week 15 and all three Thursday lineup changes verified. Smith-Njigba finished; no Jets pending-move marker.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "ESPN displayed Jets 17.5, Oldies 50.0 actual and Jets 156.5, Oldies 116.9 projected.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "ESPN settings",
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per catch, 16 active spots and individual kickoff locks. Trades closed December 2.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "ESPN activity",
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Sanders award/release of Little was the latest visible Jets acquisition.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "ESPN market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Golden 18.0, Jacobs 17.7, Warren 15.6, Jameson Williams 12.2 available; available Tampa Bay defense 7.8, N.Y. Jets 7.5, Cleveland 7.3; Shrader 11.5, Reichard 10.2, Little 9.7.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Titans Friday update",
+      "url": "https://www.tennesseetitans.com/news/quick-hits-on-the-titans-from-friday-of-colts-week-x8041",
+      "fact": "Pollard practiced fully and was cleared.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Buccaneers Friday report",
+      "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
+      "fact": "Irving ruled out.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Giants/Browns injury report",
+      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-browns-week-15-metlife-stadium",
+      "fact": "Fannin returned to full practice Friday.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Cardinals final injury report",
+      "url": "https://www.azcardinals.com/news/injury-report-week-15-vs-jets",
+      "fact": "McBride was unlisted.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Vikings final injury report",
+      "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season",
+      "fact": "Jefferson listed for rest only, no final designation.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Seahawks game center",
+      "url": "https://www.seahawks.com/game-day/2026/reg-week15/seahawks-at-eagles/",
+      "fact": "Smith-Njigba played in Seattle’s 25–17 Saturday win.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "NFL schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "fact": "First Sunday kickoff is 1 p.m. Eastern, with no international game.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "NFL Week 16 assignments",
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Holiday and Saturday deadlines.",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    }
+  ],
+  "alternatives": [
+    "London 15.1 and Olave 14.7 provide early receiver/flex coverage. Jeanty 15.1 is the later flex alternative.",
+    "Daniels 18.9 and Fannin 11.9 remain early quarterback and tight-end alternatives.",
+    "Jameson Williams 12.2 is a provisional late receiver contingency if a new Jefferson risk arises and a justified release is available.",
+    "Golden 18.0, Jacobs 17.7 and Warren 15.6 offer reserve competition but do not improve the healthy starting lineup enough to make a roster cut now.",
+    "Tampa Bay 7.8 has a modest defense projection edge. Pittsburgh 7.4 preserves the preferred title-round option. Sanders 13.2 leads available kickers."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Avoid consuming depth or chasing score variance; retain superior healthy options.",
+    "confidence": "moderate"
+  },
+  "rationale": "Pollard was cleared and Irving ruled out; McBride and Love still lead their rostered alternatives. Smith-Njigba completed Saturday's game in the scoring lineup and Jefferson has no game designation.",
+  "missing_evidence": [
+    "Official Sunday inactives at the time of this morning check",
+    "Exact workloads for unsettled games",
+    "Separate private trade offers view",
+    "Independent evidence of a pre-kickoff Saturday check",
+    "Configured Windows infographic renderer"
+  ],
+  "execution_conditions": [
+    "At noon Eastern, refresh the Sunday 1 p.m. inactives and final expected work. Recheck Pollard, Love and core starters and read later Jefferson and McBride news before early options lock.",
+    "Before 4:05 p.m. recheck McBride and Sanders; before 8:20 p.m. recheck Jefferson and available legal receiver alternatives."
+  ],
+  "fallback": "If Pollard's status changes before 1 p.m., compare London, Olave and the later Jeanty. If McBride’s outlook changes before Fannin locks, use the best cleared tight end. If Jefferson is unexpectedly at risk, compare early bench receivers before 1 p.m.; later recheck NFL/ESPN status and available legal alternatives.",
+  "recheck_at": "2026-12-20T12:00:00-05:00",
+  "deadline_at": "2026-12-20T13:00:00-05:00",
+  "verification": {
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "observed_at": "2026-12-20T08:06:37-05:00",
+    "result": "ESPN signed-in scoreboard, roster, league rules, market and recent activity reviewed. No ESPN action submitted.",
+    "source_briefing": "../analysis/infographics/2026-week-15-sunday-morning-handoff.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

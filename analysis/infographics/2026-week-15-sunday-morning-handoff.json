@@ -1,0 +1,72 @@
+{
+  "title": "Front office locates Saturday points in the Saturday game",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-20T08:06:37-05:00",
+  "metrics": [
+    {
+      "label": "Jets scored",
+      "value": 17.5,
+      "kind": "actual",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Oldies scored",
+      "value": 50,
+      "kind": "actual",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Jets forecast",
+      "value": 156.5,
+      "kind": "projection",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Oldies forecast",
+      "value": 116.9,
+      "kind": "projection",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    }
+  ],
+  "moves": [],
+  "notes": [
+    "Smith-Njigba already played and scored 17.5.",
+    "Pollard was cleared. Irving is out and on the bench.",
+    "Next injury check at noon Eastern. First deadline 1 p.m."
+  ],
+  "disclaimer": "Actual is the score so far. Forecast is ESPN’s estimate for the full matchup.",
+  "sources": [
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Titans Friday update",
+      "url": "https://www.tennesseetitans.com/news/quick-hits-on-the-titans-from-friday-of-colts-week-x8041",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Buccaneers Friday report",
+      "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "Seahawks game center",
+      "url": "https://www.seahawks.com/game-day/2026/reg-week15/seahawks-at-eagles/",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    },
+    {
+      "label": "NFL schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "observed_at": "2026-12-20T08:06:37-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "joke": "Front office locates Saturday points in the Saturday game",
+      "fact": "Smith-Njigba scored all the Jets’ points to this point on Saturday.",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}

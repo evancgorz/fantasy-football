@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 15,
   "observed_at": "2026-12-15T08:59:05-05:00",
-  "status": "proposed",
+  "status": "superseded",
   "category": "lineup",
   "summary": "Current lean: Love over Daniels, McBride over Fannin, keep core backs/receivers, Pittsburgh defense and Little pending waiver/health refresh.",
   "responsible_automation": "lineup",
@@ -85,5 +85,10 @@
     "record": "2026-week-15-wednesday-waiver-review.json",
     "instructions": "At Thursday 5 p.m. Eastern read-only check refresh Irving, Pollard and eligible alternatives. At 7 p.m., if Irving still lacks a credible path to normal work, set a healthy flex. Pollard leads if cleared for normal work. If his ankle remains uncertain, compare London and Jeanty at current evidence and preserve Olave as a 1 p.m. alternative. Recheck Sunday before 1 p.m. Eastern. Jeanty is a 4:25 p.m. fallback if the flex remains eligible. Keep Smith-Njigba in WR and verify before Saturday 5 p.m. Sanders already starts.",
     "source": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026"
+  },
+  "resolution": {
+    "observed_at": "2026-12-20T08:06:37-05:00",
+    "result": "Thursday verified moves and Sunday morning roster verification supersede the pre-waiver lineup proposal. The Sunday noon conditions are in the linked handoff.",
+    "record": "2026-week-15-sunday-morning-handoff.json"
   }
 }
