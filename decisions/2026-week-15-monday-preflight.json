@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-monday-preflight",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-21T16:58:56-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Monday read-only preflight verified a 28.56-point Jets lead and no unlocked Jets rostered player.",
+  "responsible_automation": "monday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Week 15 team 3; all starters have played; Hurts in injured reserve; no Jets player remaining.",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "ESPN box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "Actual Jets 135.20, Oldies 106.64. Projection column 156.4–116.9. Only Emmett Johnson remains, individual projection 6.1.",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "League settings",
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "16 active roster spots, one point per catch, one-day waivers, individual kickoff locks, Dec. 2 trade deadline.",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "ESPN activity",
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Sanders award and Little release are the last visible Jets acquisition.",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "ESPN market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Rhamondre Stevenson is available at 13.6 for Monday but no Jets scoring slot is open.",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "Patriots preview",
+      "url": "https://www.patriots.com/news/game-preview-patriots-at-chiefs-nfl-week-15",
+      "fact": "Chiefs–Patriots kicks off Monday Dec. 21 at 8:15 p.m. Eastern.",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "Reuters Monday injury update",
+      "url": "https://www.reuters.com/sports/falcons-bijan-robinson-day-to-day-drake-london-protocol--flm-2026-12-21/",
+      "fact": "Testing found no structural damage to Bijan Robinson’s knee; day-to-day. Drake London remains in concussion protocol.",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "Cardinals quarterback report",
+      "url": "https://www.azcardinals.com/news/more-qb-shuffling-as-carson-beck-returns-during-cardinals-loss-to-jets",
+      "fact": "McBride caught six passes; Beck took over for injured Slovis.",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "NFL Week 16 schedule",
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Christmas and Saturday locks; ATL–TB Dec. 27 at 1 and TEN–LV at 4:05 Eastern.",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    }
+  ],
+  "alternatives": [
+    "No eligible current-week change; Stevenson cannot replace a locked starter.",
+    "Week 16: compare Jeanty/Pollard and Olave/Nabers if Atlanta starters are limited, and consider the market after refreshing roles."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Document the remaining opponent exposure and Week 16 injury conditions.",
+    "confidence": "high"
+  },
+  "rationale": "All Jets players finished. Only the opponent's Johnson can add points tonight.",
+  "missing_evidence": [
+    "Official Monday inactives at preflight",
+    "Separate private offers view",
+    "Week 16 injury clearance",
+    "Configured Windows renderer"
+  ],
+  "execution_conditions": [
+    "At 7 p.m. recheck Johnson against the official inactives and verify no Jets slot has reopened. Kickoff is 8:15 p.m. Eastern.",
+    "Refresh Atlanta and Arizona injury news before Week 16 waivers and cover holiday locks."
+  ],
+  "fallback": "Preserve the current roster and confirm the result after Monday.",
+  "recheck_at": "2026-12-21T19:00:00-05:00",
+  "deadline_at": "2026-12-21T20:15:00-05:00",
+  "verification": {
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "observed_at": "2026-12-21T16:58:56-05:00",
+    "result": "Signed-in roster, matchup, market, settings and activity reviewed. No ESPN transaction.",
+    "source_briefing": "../analysis/infographics/2026-week-15-monday-preflight.json"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}

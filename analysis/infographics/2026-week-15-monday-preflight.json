@@ -1,0 +1,62 @@
+{
+  "title": "Front office places a 28.56-point lead under glass",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-21T16:58:56-05:00",
+  "metrics": [
+    {
+      "label": "Jets scored",
+      "value": 135.2,
+      "kind": "actual",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "Oldies scored",
+      "value": 106.64,
+      "kind": "actual",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "Jets ESPN projection",
+      "value": 156.4,
+      "kind": "projection",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "Oldies ESPN projection",
+      "value": 116.9,
+      "kind": "projection",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    }
+  ],
+  "moves": [],
+  "notes": [
+    "Only Oldies’ Emmett Johnson remains.",
+    "Kickoff Monday at 8:15 p.m. Eastern.",
+    "Bijan Robinson and Drake London need Week 16 checks."
+  ],
+  "disclaimer": "The playoff matchup remains open. ESPN’s projection column is separate from actual points.",
+  "sources": [
+    {
+      "label": "ESPN box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "Patriots preview",
+      "url": "https://www.patriots.com/news/game-preview-patriots-at-chiefs-nfl-week-15",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    },
+    {
+      "label": "Reuters Monday injury update",
+      "url": "https://www.reuters.com/sports/falcons-bijan-robinson-day-to-day-drake-london-protocol--flm-2026-12-21/",
+      "observed_at": "2026-12-21T16:58:56-05:00"
+    }
+  ],
+  "comedic_anchors": [
+    {
+      "joke": "Front office places a 28.56-point lead under glass",
+      "fact": "The Jets led by 28.56 at preflight with no player remaining.",
+      "report": "../2026-week-15.md"
+    }
+  ]
+}
