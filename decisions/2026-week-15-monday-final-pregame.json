@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-15-monday-final-pregame",
+  "season": 2026,
+  "week": 15,
+  "observed_at": "2026-12-21T18:58:58-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Monday active list checked; no Jets slots open and no moves submitted.",
+  "responsible_automation": "monday-lineup",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "label": "ESPN roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Team 3 in 2026 Week 15. All nine starters and seven bench players are locked. Hurts remains on injured reserve.",
+      "observed_at": "2026-12-21T18:58:58-05:00"
+    },
+    {
+      "label": "ESPN matchup",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod",
+      "fact": "Actual score Jets 135.20, Oldies 106.64. Johnson, projected 6.1, is the lone remaining player. Projection column Jets 156.4, Oldies 116.9.",
+      "observed_at": "2026-12-21T18:58:58-05:00"
+    },
+    {
+      "label": "Chiefs inactive list",
+      "url": "https://thesportswire.net/nfl/inactives/kansas-city-chiefs/",
+      "fact": "Reproduced Chiefs game-day list posted at 6:53 p.m. Eastern omits Johnson.",
+      "observed_at": "2026-12-21T18:58:58-05:00"
+    },
+    {
+      "label": "Patriots game preview",
+      "url": "https://www.patriots.com/news/game-preview-patriots-at-chiefs-nfl-week-15",
+      "fact": "Monday kickoff is 8:15 p.m. Eastern.",
+      "observed_at": "2026-12-21T18:58:58-05:00"
+    },
+    {
+      "label": "ESPN market",
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Stevenson was a Monday free agent, projected 13.6, with no fit in a locked Jets lineup. Jacobs, Golden and Hall display Wednesday waivers, not current free agency.",
+      "observed_at": "2026-12-21T18:58:58-05:00"
+    },
+    {
+      "label": "ESPN settings",
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "One point per catch, 16 active slots, individual kickoff locks, one-day waivers and Dec. 2 trade deadline.",
+      "observed_at": "2026-12-21T18:58:58-05:00"
+    },
+    {
+      "label": "ESPN activity",
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Latest visible Jets transaction is processed Sanders award with Little release.",
+      "observed_at": "2026-12-21T18:58:58-05:00"
+    },
+    {
+      "label": "Monday Atlanta injury update",
+      "url": "https://www.reuters.com/sports/falcons-bijan-robinson-day-to-day-drake-london-protocol--flm-2026-12-21/",
+      "fact": "Bijan is day-to-day without structural knee damage reported, London remains in concussion protocol.",
+      "observed_at": "2026-12-21T18:58:58-05:00"
+    },
+    {
+      "label": "Week 16 NFL schedule",
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Early Christmas and Dec. 26 deadlines.",
+      "observed_at": "2026-12-21T18:58:58-05:00"
+    }
+  ],
+  "alternatives": [
+    "No Monday player can enter a locked Jets scoring spot.",
+    "For Week 16, compare rostered depth against Jacobs, Hall and Golden after verifying updated roles, availability and waiver timing."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "No legal Week 15 scoring upgrade.",
+    "confidence": "high"
+  },
+  "rationale": "All Jets have kicked off, and only Johnson remains for Oldies.",
+  "missing_evidence": [
+    "Final score and stat corrections",
+    "Exact Monday workload",
+    "Separate private offers view",
+    "Week 16 practice and actual waiver processing time"
+  ],
+  "execution_conditions": [
+    "Tuesday 9 a.m. review final score, bracket and injuries. Before any claim, verify actual waiver deadline, priority and likely replacement value.",
+    "Refresh the Christmas and Saturday kickoff handoffs before the first affected player locks."
+  ],
+  "fallback": "Retain current roster pending fresh Week 16 evidence.",
+  "recheck_at": "2026-12-22T09:00:00-05:00",
+  "deadline_at": "2026-12-21T20:15:00-05:00",
+  "verification": {
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "observed_at": "2026-12-21T18:58:58-05:00",
+    "result": "Signed-in team, matchup, settings, market and activity verified. No ESPN transaction."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": null
+  }
+}
