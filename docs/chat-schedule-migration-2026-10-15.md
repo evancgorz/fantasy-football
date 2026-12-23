@@ -1,4 +1,6 @@
-# Chat-attached schedule migration — October 15, 2026
+# Historical record — Codex chat-attached schedule migration — October 15, 2026
+
+Superseded December 23, 2026 by the agent-neutral task contracts and Hermes Cron deployment. Retained for audit history only; see [scheduled coaching](scheduled-coaching-contract.md).
 
 Owner explicitly requested moving all six schedules into the existing Head Coach chat, ID `01a09c17-7e9a-7380-9748-bda15f3dcf51`.
 

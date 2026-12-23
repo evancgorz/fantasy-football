@@ -1,4 +1,6 @@
-# Browser tooling readiness and recovery
+# ARCHIVED — Codex browser tooling readiness and recovery
+
+This file preserves platform-specific recovery history from the former Codex/ChatGPT setup. Do not treat its plugin names, thread IDs, or versioned paths as current. Use [the agent-neutral browser contract](browser-tooling-current.md) and the current agent's documented browser adapter.
 
 ## Recover local browser access for the Head Coach chat
 

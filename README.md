@@ -17,7 +17,7 @@ The [Week 15 review](analysis/2026-week-15.md) covers the playoff matchup, lineu
 
 ## How we run the team
 
-All six coaching schedules now return to the existing Head Coach chat (October 15), instead of creating a new chat per run. See [scheduling/recovery](docs/automation-recovery.md). Keep that chat on the requested 6.1 Sol/Medium setting; chat-attached jobs do not have independent model overrides.
+Six agent-neutral coaching task contracts run as Hermes Cron jobs. Each uses a fresh session, this repository as its workdir, and Inbox delivery. The portable contract and current job IDs are in [scheduled coaching](docs/scheduled-coaching-contract.md) and [automation manifest](docs/automation-manifest.json). A different agent may reuse the task contracts only after checking for duplicate schedules and supplying its own supported repository/browser/delivery adapters. Hermes jobs follow the profile's cron model or main model; no per-job model or effort override is set.
 
 This repository contains the operating design and decision records for managing the ESPN Fantasy Football team **Chet and the Jets**.
 
@@ -30,8 +30,8 @@ Start here:
 - [Weekly report template](docs/templates/weekly-analysis.md)
 - [Weekly analysis archive](analysis/)
 - [Structured decision records](decisions/README.md)
-- [Browser recovery and schedules](docs/automation-recovery.md)
-- [Browser tooling readiness](docs/browser-tooling.md)
+- [Agent-neutral schedule contract and recovery](docs/scheduled-coaching-contract.md)
+- [Agent-neutral browser tooling contract](docs/browser-tooling-current.md)
 
 The authenticated ESPN browser session is the source of truth for team state and the only intended write path. Do not commit passwords, session cookies, `espn_s2`, `SWID`, API keys, or exported private league data.
 

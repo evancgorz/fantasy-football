@@ -1,4 +1,6 @@
-# Scheduled coaching: browser access and recovery
+# ARCHIVED — Codex app schedule and browser recovery
+
+This file preserves platform-specific history from the former Codex/ChatGPT automation setup. It is not the current operating procedure. Use [the agent-neutral scheduled coaching contract](scheduled-coaching-contract.md) and [browser tooling contract](browser-tooling-current.md).
 
 Updated October 15, 2026. All times are America/New_York. The six ACTIVE app automations are authoritative; automation-config.json is their versioned snapshot, not another scheduler. All now target the existing Head Coach chat as heartbeat schedules, not standalone new-chat runs. Chat-attached schedules have no per-schedule model/effort fields; keep the requested gpt-6.1-sol / medium in the Head Coach chat settings. This migration did not independently verify or change the chat's current model selection.
 
