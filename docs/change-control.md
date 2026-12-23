@@ -4,6 +4,8 @@
 
 GitHub is the durable audit trail for this team's operational history. Every state-changing ESPN action gets its own verified log entry, Git commit, and push to the configured GitHub remote.
 
+Every completed repository change—code, documentation, reports, configuration, tests, and schedule manifests—must also be committed to `main` and pushed to `origin/main`. Do not leave finished work only in a local checkout. Related repository-only changes may share one coherent commit; each ESPN mutation remains its own commit. Do not create empty commits unless the owner explicitly requests one.
+
 This applies to:
 
 - lineup moves;
@@ -13,7 +15,7 @@ This applies to:
 - accepted or submitted trades;
 - any other ESPN transaction that changes team state.
 
-Read-only inspection, analysis, or a recommendation that does not change ESPN state does not require an empty commit. If an inspection changes a repository document, that document change is still committed and pushed.
+Read-only inspection, analysis, or a recommendation that does not change ESPN state does not require an empty commit. If it changes a repository file, commit and push that file.
 
 ## Required sequence
 
