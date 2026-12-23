@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-tuesday-waiver-login-blocked",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-23T15:57:18-05:00",
+  "status": "blocked",
+  "category": "waiver",
+  "summary": "Tuesday 7 PM pass run on Wednesday: ESPN sign-in required; Vault found no login fields; no transactions or lineup changes.",
+  "responsible_automation": "fantasy-waiver-execution",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation; authenticated access is a prerequisite, not strategic approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Loaded clubhouse displayed Log in Required.",
+      "observed_at": "2026-12-23T15:57:18-05:00"
+    },
+    {
+      "url": "https://www.espn.com/",
+      "fact": "Official ESPN account dialog rendered the Disney sign-in frame. Hermes Vault on the saved origin found no login form fields.",
+      "observed_at": "2026-12-23T15:57:18-05:00"
+    },
+    {
+      "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16",
+      "fact": "Week 16 opens Thursday December 24 at 8:15 PM Eastern, with Friday and Saturday games before the normal Sunday checks.",
+      "observed_at": "2026-12-23T15:57:18-05:00"
+    }
+  ],
+  "alternatives": ["Opened the official ESPN sign-in dialog on the saved origin and attempted the supported Vault fill once.", "Defer action until authenticated league data is available; do not reuse historical candidates, roster details or processing times."],
+  "expected_benefit": {"points": null, "basis": "No current evidence to estimate a legal upgrade or justify releasing a player.", "confidence": "unknown"},
+  "rationale": "Actual processing time, current roster and market, and transaction eligibility could not be verified. No state-changing ESPN action was attempted. This run did not perform the Wednesday outcome pass.",
+  "missing_evidence": ["Current waiver deadline and awards, private pending items, league rules and priority or budget.", "Current roster, health, individual locks, available replacements and release costs, and settled playoff result."],
+  "execution_conditions": ["Authenticate and verify identity, league, team, season, week and exact claim timing.", "If the deadline has passed, do not submit expired claims. Verify outcomes and compare legal free agents, current depth and the exact release before any new move."],
+  "fallback": "Preserved the managed browser sign-in tab; cross-run handoff is unverified. Thursday lineup check should verify holiday exposure before kickoff.",
+  "recheck_at": "2026-12-23T19:00:00-05:00",
+  "deadline_at": null,
+  "verification": {
+    "observed_at": "2026-12-23T15:57:18-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "login-required; no ESPN transaction was attempted.",
+    "report": "../analysis/2026-week-16.md"
+  },
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "No review of live acquisition options was possible and no particular missed opportunity was established."}
+}
