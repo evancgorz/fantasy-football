@@ -23,9 +23,16 @@ The live, authenticated ESPN page is the source of truth for team state. This co
 
 Before another agent takes over, verify its browser adapter, authenticated session boundary, handoff behavior, and repository/Git access. Never assume the current Hermes browser session is shared with Codex, another profile, or another scheduler. If an agent cannot verify the required live page, it must not make or claim an ESPN change.
 
-## Current Hermes session verification — December 23, 2026
+## Hermes access history — December 23, 2026
 
 - An ESPN login is saved in the local Hermes Vault; no credential or session token is stored in this repository.
 - Hermes Desktop Preview read the signed-in Chet and the Jets page for league 582597924/team 3/season 2026/Week 16. The separate managed `browser_exec` session showed `Log in Required`.
 - ESPN's login page rendered its form through an embedded Disney ID iframe. `browser_vault.fill` reported that it found no login fields in both the managed browser and the Desktop Preview login page.
-- Therefore, the current Preview session is verified, but saved-login autofill and reauthentication in a fresh Cron session are not. If a run is logged out, stop and hand off for owner sign-in; do not claim automatic recovery works until a future run verifies it. Never extract cookies or session tokens.
+- That earlier check verified Preview, not saved-login autofill or fresh Cron reauthentication.
+
+### Persistent Edge profile
+
+- The owner approved a separate persistent Edge profile for Hermes without changing the Windows default browser. Hermes uses its configured Edge executable and persistent `browser.user_data_dir`; this is **not** the owner's existing Evan Edge profile or the Desktop Preview session. Do not read, export, copy, or commit its credentials or profile files.
+- The owner signed in through the visible Hermes-managed Edge window. At approximately 4:35 p.m. Eastern, after the owner closed that browser and no managed Edge process remained, a new `browser_exec` session reopened the team page and verified Chet and the Jets, Gorczynski Family League and Week 16 without a login prompt. This was a read-only interactive test; no ESPN transaction or lineup change was made.
+- A separate scheduled Cron run has **not** yet verified access. The persistent profile can still expire or be challenged; every run must independently verify its live target. The saved-login Vault iframe limitation is not fixed or verified by this test.
+- The configured default is hidden browsing, but the current gateway cached the earlier visible-browser setting during setup: the cold restart test launched visibly. A later gateway restart may be needed for the hidden setting to take effect. Do not interrupt or restart the gateway during coaching runs merely to change visibility.
