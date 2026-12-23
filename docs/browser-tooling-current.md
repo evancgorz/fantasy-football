@@ -13,6 +13,7 @@ The live, authenticated ESPN page is the source of truth for team state. This co
 
 - If the page visibly requests sign-in, preserve the page for owner sign-in and report the affected deadline. Do not enter, request, read, save, or transmit a password, one-time code, cookie, token, `espn_s2`, `SWID`, or credential export.
 - If a tab is missing, use the supported tab-creation API. Do not treat an empty inventory as an authentication failure.
+- If `browser_vault.fill` reports that no login fields were found, treat autofill as unverified. Some identity providers render sign-in in a cross-origin iframe. Do not manipulate that frame through raw browser protocols or type the secret yourself; preserve the page and hand off for owner sign-in.
 - If the browser service is unavailable, initialization is denied, or the agent lacks a supported browser control, follow only that agent's documented recovery procedure. If recovery remains unavailable, stop ESPN actions and report the exact tool failure. Do not switch to shell-driven browsers, raw CDP/private RPC, copied browser profiles, or another unsupported control method.
 - Classify the result precisely: `tools-unavailable`, `runtime-uninitialized`, `browser-unavailable`, `login-required` (only when an actual readable ESPN page shows it), `usage-limit`, or verified access. A usage/tool failure is not an ESPN login failure.
 - After a normal page timeout, allow the documented load wait and make one fresh inspection. Avoid repeated reloads during manual sign-in. Stop immediately on a denied action or a security/permission restriction.
@@ -21,3 +22,10 @@ The live, authenticated ESPN page is the source of truth for team state. This co
 ## Cross-agent requirements
 
 Before another agent takes over, verify its browser adapter, authenticated session boundary, handoff behavior, and repository/Git access. Never assume the current Hermes browser session is shared with Codex, another profile, or another scheduler. If an agent cannot verify the required live page, it must not make or claim an ESPN change.
+
+## Current Hermes session verification — December 23, 2026
+
+- An ESPN login is saved in the local Hermes Vault; no credential or session token is stored in this repository.
+- Hermes Desktop Preview read the signed-in Chet and the Jets page for league 582597924/team 3/season 2026/Week 16. The separate managed `browser_exec` session showed `Log in Required`.
+- ESPN's login page rendered its form through an embedded Disney ID iframe. `browser_vault.fill` reported that it found no login fields in both the managed browser and the Desktop Preview login page.
+- Therefore, the current Preview session is verified, but saved-login autofill and reauthentication in a fresh Cron session are not. If a run is logged out, stop and hand off for owner sign-in; do not claim automatic recovery works until a future run verifies it. Never extract cookies or session tokens.
