@@ -17,7 +17,7 @@ The [Week 15 review](analysis/2026-week-15.md) covers the playoff matchup, lineu
 
 ## How we run the team
 
-Six agent-neutral coaching task contracts run as Hermes Cron jobs. Each uses a fresh session, this repository as its workdir, and Inbox delivery. The portable contract and current job IDs are in [scheduled coaching](docs/scheduled-coaching-contract.md) and [automation manifest](docs/automation-manifest.json). A different agent may reuse the task contracts only after checking for duplicate schedules and supplying its own supported repository/browser/delivery adapters. Hermes jobs follow the profile's cron model or main model; no per-job model or effort override is set.
+Six agent-neutral coaching duties are split across eleven Standard Weekly Hermes Cron entries, one per run window. Each uses a fresh session, this repository as its workdir, and Inbox delivery. The portable contract and current job IDs are in [scheduled coaching](docs/scheduled-coaching-contract.md) and [automation manifest](docs/automation-manifest.json). A different agent may reuse the task contracts only after checking for duplicate schedules and supplying its own supported repository/browser/delivery adapters. Hermes jobs follow the profile's cron model or main model; no per-job model or effort override is set.
 
 This repository contains the operating design and decision records for managing the ESPN Fantasy Football team **Chet and the Jets**.
 

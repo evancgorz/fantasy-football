@@ -1,28 +1,33 @@
 # Agent-neutral scheduled coaching contract
 
-Updated December 23, 2026. The six scheduled duties are portable task contracts, not instructions tied to a particular chat application. Their schedule, permission scope, task-file path, and current Hermes job binding are recorded in `automation-manifest.json`.
+Updated December 23, 2026. The six scheduled duties are portable task contracts, not instructions tied to a particular chat application. Hermes runs them as eleven Standard Weekly entries—one entry per run window—so the UI does not label multi-time cron expressions as Custom. Their schedule, permission scope, task-file path, and current Hermes job binding are recorded in `automation-manifest.json`.
 
 ## Current deployment
 
-- The current executor is Hermes Cron. Each job starts a fresh session, uses the repository as its working directory (so `AGENTS.md` is loaded), and delivers its result to the Hermes Inbox. No prior chat history is available or authoritative.
+- The current executor is Hermes Cron. Each of the eleven entries starts a fresh session, uses the repository as its working directory (so `AGENTS.md` is loaded), and delivers its result to the Hermes Inbox. No prior chat history is available or authoritative.
 - The job prompts load the relevant task file and reread the current report and unresolved decision records. Do not rely on a prior run's memory or repeat an old action.
-- All six jobs use `America/New_York` wall time and skip missed occurrences (`catch_up=false`) so an offline run does not perform stale lineup or waiver work after its deadline.
+- All eleven entries use `America/New_York` wall time and skip missed occurrences (`catch_up=false`) so an offline run does not perform stale lineup or waiver work after its deadline.
 - The jobs are unpinned. They follow Hermes' configured `cron.model`, or the main agent model at fire time when no cron model is set. No per-job model or reasoning-effort override is configured. Do not change profile model settings without the owner's direction.
 - A different agent may use the same task files only after checking that no other scheduler is already running them, binding its own repository path, and confirming that it has an approved browser, Git access, and an appropriate delivery route. Do not deploy a second copy merely because another agent is available.
 - Hermes jobs need the scheduler/gateway to be running. A configured job is not proof that a future run will dispatch or that ESPN browser access will be available.
 
 ## Weekly schedule
 
-| Task | Eastern schedule | ESPN permission |
+| Standard Weekly entry | Eastern schedule | Permission |
 | --- | --- | --- |
-| Weekly review | Tuesday 9:00 AM | Read-only |
-| Waiver execution | Tuesday and Wednesday 7:00 PM | Action-capable, limited to acquisition/IR/trade work and award verification; no lineup swaps |
-| Thursday lineup check | Thursday 5:00 PM preflight; 7:00 PM final check | 5 PM read-only; 7 PM action-capable |
-| Sunday early lineup check | Sunday 8:00 AM and noon | Action-capable; cover early locks and recheck 1 PM inactives |
-| Sunday late-game lineup check | Sunday 3:00 PM and 7:00 PM | Action-capable; cover later unlocked players |
-| Monday night lineup check | Monday 5:00 PM preflight; 7:00 PM final check | 5 PM read-only; 7 PM action-capable |
+| Weekly review | Tuesday 9:00 AM | ESPN read-only |
+| Waiver execution — Tuesday | Tuesday 7:00 PM | Acquisition/IR/trade actions; no lineup swaps |
+| Waiver execution — Wednesday | Wednesday 7:00 PM | Award/outcome verification; only timely, legal actions; no lineup swaps |
+| Thursday preflight | Thursday 5:00 PM | ESPN read-only |
+| Thursday final lineup | Thursday 7:00 PM | Action-capable |
+| Sunday early-lock check | Sunday 8:00 AM | Action-capable |
+| Sunday noon inactive check | Sunday noon | Action-capable |
+| Sunday afternoon check | Sunday 3:00 PM | Action-capable |
+| Sunday night check | Sunday 7:00 PM | Action-capable |
+| Monday preflight | Monday 5:00 PM | ESPN read-only |
+| Monday final lineup | Monday 7:00 PM | Action-capable |
 
-The authoritative cron expressions and Hermes job IDs are in `automation-manifest.json`. The schedule is a cadence, not a guarantee of kickoff coverage. At every run, inspect actual game times and individual player locks. Flag any rostered player's lock that comes before the next check. International, Saturday, holiday, rescheduled, and unusually early games may require an owner-authorized one-off check; do not silently change recurring jobs.
+The authoritative weekly schedules and Hermes job IDs are in `automation-manifest.json`. Each entry has one weekly time and a task-specific scope. The schedule is a cadence, not a guarantee of kickoff coverage. At every run, inspect actual game times and individual player locks. Flag any rostered player's lock that comes before the next check. International, Saturday, holiday, rescheduled, and unusually early games may require an owner-authorized one-off check; do not silently change recurring jobs.
 
 ## Required run sequence
 
@@ -37,7 +42,7 @@ The authoritative cron expressions and Hermes job IDs are in `automation-manifes
 ## Runtime verification
 
 - Run `python scripts/test_automation_contract.py` to validate the portable manifest and task files.
-- Read back the actual Hermes definitions with the supported `cronjob_manage` list operation. Confirm all six names, job IDs, schedules, timezone, workdir/delivery assumptions, and enabled status against the manifest. The local contract test does not query the scheduler and cannot prove that future dispatch or browser access will work.
+- Read back the actual Hermes definitions with the supported `cronjob_manage` list operation. Confirm all eleven names, job IDs, standard-weekly schedule displays, timezone, workdir/delivery assumptions, and enabled status against the manifest. The local contract test does not query the scheduler and cannot prove that future dispatch or browser access will work.
 - When porting to another agent, update the manifest with that scheduler's runtime IDs and adapter details; retain the same task scopes and permissions.
 
 ## Current-season coverage warning

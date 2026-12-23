@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "updated_on": "2026-12-23",
   "purpose": "Portable schedule contract for the Chet and the Jets coaching duties.",
   "timezone": "America/New_York",
@@ -11,61 +11,26 @@
     "skills": ["computer-use", "github"],
     "model_policy": "Unpinned. Follows the profile cron.model, or the main agent model at fire time. No per-job reasoning-effort override."
   },
-  "tasks": [
-    {
-      "id": "fantasy-weekly-review",
-      "name": "Fantasy weekly review",
-      "schedule": "0 9 * * 2",
-      "timezone": "America/New_York",
-      "task_file": "docs/automation-tasks/fantasy-weekly-review.md",
-      "runtime_job_id": "61aacabaa5bb",
-      "status": "active"
-    },
-    {
-      "id": "fantasy-waiver-execution",
-      "name": "Fantasy waiver execution",
-      "schedule": "0 19 * * 2,3",
-      "timezone": "America/New_York",
-      "task_file": "docs/automation-tasks/fantasy-waiver-execution.md",
-      "runtime_job_id": "ad68290a6b3f",
-      "status": "active"
-    },
-    {
-      "id": "thursday-lineup-check",
-      "name": "Thursday lineup check",
-      "schedule": "0 17,19 * * 4",
-      "timezone": "America/New_York",
-      "task_file": "docs/automation-tasks/thursday-lineup-check.md",
-      "runtime_job_id": "c71c98044acc",
-      "status": "active"
-    },
-    {
-      "id": "sunday-early-lineup-check",
-      "name": "Sunday early lineup check",
-      "schedule": "0 8,12 * * 0",
-      "timezone": "America/New_York",
-      "task_file": "docs/automation-tasks/sunday-early-lineup-check.md",
-      "runtime_job_id": "dfa07923baf4",
-      "status": "active"
-    },
-    {
-      "id": "sunday-late-game-lineup-check",
-      "name": "Sunday late-game lineup check",
-      "schedule": "0 15,19 * * 0",
-      "timezone": "America/New_York",
-      "task_file": "docs/automation-tasks/sunday-late-game-lineup-check.md",
-      "runtime_job_id": "ea48f48d9997",
-      "status": "active"
-    },
-    {
-      "id": "monday-night-lineup-check",
-      "name": "Monday night lineup check",
-      "schedule": "0 17,19 * * 1",
-      "timezone": "America/New_York",
-      "task_file": "docs/automation-tasks/monday-night-lineup-check.md",
-      "runtime_job_id": "6cc4e615deb2",
-      "status": "active"
-    }
+  "logical_tasks": [
+    {"id": "fantasy-weekly-review", "task_file": "docs/automation-tasks/fantasy-weekly-review.md"},
+    {"id": "fantasy-waiver-execution", "task_file": "docs/automation-tasks/fantasy-waiver-execution.md"},
+    {"id": "thursday-lineup-check", "task_file": "docs/automation-tasks/thursday-lineup-check.md"},
+    {"id": "sunday-early-lineup-check", "task_file": "docs/automation-tasks/sunday-early-lineup-check.md"},
+    {"id": "sunday-late-game-lineup-check", "task_file": "docs/automation-tasks/sunday-late-game-lineup-check.md"},
+    {"id": "monday-night-lineup-check", "task_file": "docs/automation-tasks/monday-night-lineup-check.md"}
   ],
-  "deployment_note": "Task files are agent-neutral. Before another agent deploys them, verify that no duplicate scheduler is active, then bind that agent's workdir, browser adapter, scheduler, model policy, and delivery target."
+  "triggers": [
+    {"id": "weekly-review-tuesday", "logical_task_id": "fantasy-weekly-review", "name": "Weekly review — Tuesday 9 AM", "schedule": "every tuesday 9am", "runtime_job_id": "61aacabaa5bb", "status": "active"},
+    {"id": "waiver-tuesday", "logical_task_id": "fantasy-waiver-execution", "name": "Waiver execution — Tuesday 7 PM", "schedule": "every tuesday 7pm", "runtime_job_id": "ad68290a6b3f", "status": "active"},
+    {"id": "waiver-wednesday", "logical_task_id": "fantasy-waiver-execution", "name": "Waiver execution — Wednesday 7 PM", "schedule": "every wednesday 7pm", "runtime_job_id": "1676f1f440f8", "status": "active"},
+    {"id": "thursday-preflight", "logical_task_id": "thursday-lineup-check", "name": "Thursday lineup — 5 PM preflight", "schedule": "every thursday 5pm", "runtime_job_id": "c71c98044acc", "status": "active"},
+    {"id": "thursday-final", "logical_task_id": "thursday-lineup-check", "name": "Thursday lineup — 7 PM final", "schedule": "every thursday 7pm", "runtime_job_id": "f656010f5e00", "status": "active"},
+    {"id": "sunday-early-0800", "logical_task_id": "sunday-early-lineup-check", "name": "Sunday early lineup — 8 AM", "schedule": "every sunday 8am", "runtime_job_id": "dfa07923baf4", "status": "active"},
+    {"id": "sunday-early-noon", "logical_task_id": "sunday-early-lineup-check", "name": "Sunday early lineup — noon", "schedule": "every sunday noon", "runtime_job_id": "01e4d75c8738", "status": "active"},
+    {"id": "sunday-late-1500", "logical_task_id": "sunday-late-game-lineup-check", "name": "Sunday late-game lineup — 3 PM", "schedule": "every sunday 3pm", "runtime_job_id": "ea48f48d9997", "status": "active"},
+    {"id": "sunday-late-1900", "logical_task_id": "sunday-late-game-lineup-check", "name": "Sunday late-game lineup — 7 PM", "schedule": "every sunday 7pm", "runtime_job_id": "3232f3af0221", "status": "active"},
+    {"id": "monday-preflight", "logical_task_id": "monday-night-lineup-check", "name": "Monday lineup — 5 PM preflight", "schedule": "every monday 5pm", "runtime_job_id": "6cc4e615deb2", "status": "active"},
+    {"id": "monday-final", "logical_task_id": "monday-night-lineup-check", "name": "Monday lineup — 7 PM final", "schedule": "every monday 7pm", "runtime_job_id": "27c03c6a70f7", "status": "active"}
+  ],
+  "deployment_note": "All triggers use standard weekly natural-language schedules. Before another agent deploys these tasks, check for duplicate schedulers and bind that agent's workdir, browser adapter, scheduler, model policy, and delivery target."
 }
