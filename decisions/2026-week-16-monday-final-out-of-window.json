@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-monday-final-out-of-window",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-23T16:46:32-05:00",
+  "status": "blocked",
+  "category": "lineup",
+  "summary": "Monday 7 PM final invoked on Wednesday afternoon: authenticated ESPN access verified, but final game-day check cannot yet be performed. No ESPN change.",
+  "responsible_automation": "monday-night-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation applies to timely authorized decisions; the current invocation is outside its Monday final window.",
+  "sources": [
+    {"url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "fact": "Verified Chet and the Jets, Week 16 roster. ESPN shows Bijan Robinson and Drake London questionable, Bucky Irving doubtful, and Malik Nabers on the bench with a Monday 8:15 PM game.", "observed_at": "2026-12-23T16:46:32-05:00"},
+    {"url": "https://fantasy.espn.com/football/league/scoreboard?leagueId=582597924", "fact": "Championship round covers Weeks 16-17. Week 16 Jets and PAYrents are 0.0-0.0 with nine scoring players yet to play on each team; projections 149.4 and 119.2 respectively.", "observed_at": "2026-12-23T16:46:32-05:00"},
+    {"url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924", "fact": "Individual scheduled kickoff locks, one point per reception, nine starters, seven bench slots, one injured-reserve slot; trade deadline December 2.", "observed_at": "2026-12-23T16:46:32-05:00"},
+    {"url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "fact": "Green Bay at Chicago Friday 1 PM, Rams at Seattle Friday 8:15 PM, Cincinnati at Indianapolis Saturday 4:30 PM, Washington at Minnesota Saturday 8 PM, Giants at Detroit Monday 8:15 PM Eastern.", "observed_at": "2026-12-23T16:46:32-05:00"},
+    {"url": "https://atlantafalcons.com/news/falcons-injury-report-bijan-robinson-non-participant-week-16-knee", "fact": "Atlanta's Wednesday report: Bijan Robinson did not practice due to knee; Drake London limited and in concussion protocol.", "observed_at": "2026-12-23T16:46:32-05:00"},
+    {"url": "https://buccaneers.com/news/buccaneers-falcons-injury-report-dec-23-anzalone-and-irving-did-not-participate", "fact": "Tampa Bay's Wednesday report: Bucky Irving did not practice, ankle/personal.", "observed_at": "2026-12-23T16:46:32-05:00"},
+    {"url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924", "fact": "Latest visible processed waiver report is December 16; this does not establish current private pending claims.", "observed_at": "2026-12-23T16:46:32-05:00"}
+  ],
+  "alternatives": ["Treat this as the Monday final: rejected because game-day inactives, score, remaining players, and legal choices cannot be known on Wednesday.", "Make an early roster move: rejected because this is not an authorized timely Monday final and no current game-day basis was established."],
+  "expected_benefit": {"points": null, "basis": "No game-day decision can be evaluated this early; ESPN projections are not actual points.", "confidence": "unknown"},
+  "rationale": "Preserve roster unchanged and record the wrong-day invocation, authenticated access, early locks, current injuries and handoff. This is not a substitute for a Monday 7 PM final check.",
+  "missing_evidence": ["Monday game-day active/inactive lists and fresh player statuses", "Monday actual score, opponent and Jets remaining players, legal unlocked slots", "Private pending claims/offers and the current waiver processing deadline", "Friday/Saturday final practice and injury news before rostered players lock"],
+  "execution_conditions": ["At the actual Monday December 28 final window, refresh ESPN, game-day statuses, exact remaining players, pending transactions and legal individual locks; do not alter locked players.", "Review Jordan Love and Jaxon Smith-Njigba before Friday locks and Jonathan Taylor, Justin Jefferson and Jayden Daniels before Saturday locks; the normal schedule has no Friday or Saturday run.", "Next waiver duty should independently verify private pending claims and processing; no waiver outcome inferred."],
+  "fallback": "No ESPN action; use the Thursday December 24 lineup checks to address holiday coverage and reassess Sunday injuries.",
+  "recheck_at": "2026-12-24T17:00:00-05:00",
+  "deadline_at": "2026-12-25T13:00:00-05:00",
+  "verification": {"observed_at": "2026-12-23T16:46:32-05:00", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "result": "Authenticated team page reached in fresh Cron session; no ESPN transaction attempted; Monday final not completed.", "report": "../analysis/2026-week-16.md"},
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Wrong-day invocation; game-day final remains outstanding. Current access recovery does not retroactively complete the blocked Tuesday waiver pass."}
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Front office holds Monday briefing on Wednesday",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-23T16:46:32-05:00",
+  "metrics": [
+    {"label": "Jets actual points", "value": 0.0, "kind": "actual", "observed_at": "2026-12-23T16:46:32-05:00"},
+    {"label": "PAYrents actual points", "value": 0.0, "kind": "actual", "observed_at": "2026-12-23T16:46:32-05:00"}
+  ],
+  "moves": [],
+  "notes": [
+    "Nine scoring players per team still to play; final spans Weeks 16 and 17.",
+    "Bijan Robinson missed practice. Recheck his knee before Sunday.",
+    "Love and Smith-Njigba play Friday; Taylor and Jefferson play Saturday. No regular Friday or Saturday check."
+  ],
+  "disclaimer": "Wednesday snapshot, not Monday's final check. No ESPN changes; game-day status remains unknown.",
+  "sources": [
+    {"label": "ESPN team and matchup", "url": "https://fantasy.espn.com/football/league/scoreboard?leagueId=582597924", "observed_at": "2026-12-23T16:46:32-05:00"},
+    {"label": "NFL schedule", "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "observed_at": "2026-12-23T16:46:32-05:00"},
+    {"label": "Falcons injury report", "url": "https://atlantafalcons.com/news/falcons-injury-report-bijan-robinson-non-participant-week-16-knee", "observed_at": "2026-12-23T16:46:32-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "Front office holds Monday briefing on Wednesday", "fact": "The Monday final was invoked Wednesday, five calendar days before Monday December 28; the briefing is premature.", "report": "../2026-week-16.md"}
+  ]
+}
