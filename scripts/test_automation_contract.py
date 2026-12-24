@@ -1,4 +1,5 @@
 import json
+from datetime import datetime, timedelta
 from pathlib import Path
 
 
@@ -74,7 +75,36 @@ def main() -> None:
         raise SystemExit("Runtime job IDs must be unique")
     if "unpinned" not in manifest["executor"].get("model_policy", "").lower():
         raise SystemExit("Model policy must accurately state unpinned behavior")
+
+    holiday = manifest.get("one_offs", {})
+    entries = holiday.get("entries", [])
+    expected_holiday = {
+        "2026-12-25T13:00:00-05:00", "2026-12-25T16:30:00-05:00",
+        "2026-12-25T20:15:00-05:00", "2026-12-26T16:30:00-05:00",
+        "2026-12-26T20:00:00-05:00",
+    }
+    if len(entries) != 5 or {e.get("target_kickoff") for e in entries} != expected_holiday:
+        raise SystemExit("Expected five distinct Week 16 holiday kickoff checks")
+    if holiday.get("timezone") != "America/New_York" or holiday.get("catch_up") is not False:
+        raise SystemExit("Holiday checks must use Eastern time and skip missed runs")
+    if holiday.get("delivery") != "inbox" or "action-capable" not in holiday.get("permission", ""):
+        raise SystemExit("Holiday checks require Inbox delivery and action-capable scope")
+    holiday_task = ROOT / holiday.get("task_file", "")
+    if not holiday_task.is_file() or "**Permission:** Action-capable" not in holiday_task.read_text(encoding="utf-8"):
+        raise SystemExit("Holiday task must exist and declare action-capable permission")
+    holiday_ids = [e.get("id") for e in entries]
+    holiday_runtime_ids = [e.get("runtime_job_id") for e in entries]
+    if len(set(holiday_ids)) != 5 or len(set(holiday_runtime_ids + runtime_ids)) != 16 or not all(holiday_runtime_ids):
+        raise SystemExit("Holiday IDs must be present and unique across all jobs")
+    for entry in entries:
+        start = datetime.fromisoformat(entry["run_at"])
+        kickoff = datetime.fromisoformat(entry["target_kickoff"])
+        if start.utcoffset() != timedelta(hours=-5) or kickoff.utcoffset() != timedelta(hours=-5):
+            raise SystemExit(f"{entry['id']}: expected explicit Eastern standard time")
+        if kickoff - start != timedelta(hours=1):
+            raise SystemExit(f"{entry['id']}: expected one hour of lead time")
     print("PASS: six logical tasks map to 11 active standard-weekly triggers with unique runtime IDs.")
+    print("PASS: five distinct Week 16 one-off checks precede their kickoffs by one hour.")
     print("Runtime dispatch/browser availability still requires scheduler readback and a live run.")
 
 

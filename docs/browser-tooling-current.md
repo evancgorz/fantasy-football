@@ -25,6 +25,8 @@ Before another agent takes over, verify its browser adapter, authenticated sessi
 
 ## Hermes access history — December 23, 2026
 
+**Current configuration, December 24:** The dedicated persistent Edge overrides were removed after subsequent tests could not safely establish the intended profile boundary. `browser.use_real_profile` is false; the browser executable, persistent user-data directory, and CDP override are unset. The owner subsequently requested the existing signed-in Edge profile, but an Edge-profile connection has not been verified. At approximately 12:49 p.m. Eastern a new managed browser session did display the signed-in Chet and the Jets Week 16 page; the source of that session's authentication was not established. Do not assume the historical configuration below is still active, or that this successful interactive check guarantees the next scheduled run can sign in. If access fails, report the affected kickoff promptly.
+
 - An ESPN login is saved in the local Hermes Vault; no credential or session token is stored in this repository.
 - Hermes Desktop Preview read the signed-in Chet and the Jets page for league 582597924/team 3/season 2026/Week 16. The separate managed `browser_exec` session showed `Log in Required`.
 - ESPN's login page rendered its form through an embedded Disney ID iframe. `browser_vault.fill` reported that it found no login fields in both the managed browser and the Desktop Preview login page.
@@ -32,7 +34,7 @@ Before another agent takes over, verify its browser adapter, authenticated sessi
 
 ### Persistent Edge profile
 
-- The owner approved a separate persistent Edge profile for Hermes without changing the Windows default browser. Hermes uses its configured Edge executable and persistent `browser.user_data_dir`; this is **not** the owner's existing Evan Edge profile or the Desktop Preview session. Do not read, export, copy, or commit its credentials or profile files.
+- The owner approved a separate persistent Edge profile for Hermes without changing the Windows default browser. At the time of this test Hermes had an Edge executable and persistent `browser.user_data_dir` configured; those overrides were subsequently removed as noted above. Do not read, export, copy, or commit credentials or profile files.
 - The owner signed in through the visible Hermes-managed Edge window. At approximately 4:35 p.m. Eastern, after the owner closed that browser and no managed Edge process remained, a new `browser_exec` session reopened the team page and verified Chet and the Jets, Gorczynski Family League and Week 16 without a login prompt. This was a read-only interactive test; no ESPN transaction or lineup change was made.
-- A separate scheduled Cron run has **not** yet verified access. The persistent profile can still expire or be challenged; every run must independently verify its live target. The saved-login Vault iframe limitation is not fixed or verified by this test.
-- The configured default is hidden browsing, but the current gateway cached the earlier visible-browser setting during setup: the cold restart test launched visibly. The owner is comfortable with the Edge window remaining open; automated inactivity cleanup can still close it. A later gateway restart may be needed for the hidden setting to take effect. Do not interrupt or restart the gateway during coaching runs merely to change visibility.
+- A later Wednesday scheduled Cron run verified ESPN access and an action, as recorded in `analysis/2026-week-16.md`; this does not prove a future job can authenticate after configuration changed. The saved-login Vault iframe limitation was not fixed by the earlier test.
+- The earlier setup used hidden browsing, but the gateway cached a visible-browser setting during that test. Do not interrupt or restart the gateway during coaching runs merely to change visibility.

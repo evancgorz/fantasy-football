@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-23",
+  "updated_on": "2026-12-24",
   "purpose": "Portable schedule contract for the Chet and the Jets coaching duties.",
   "timezone": "America/New_York",
   "executor": {
@@ -32,5 +32,20 @@
     {"id": "monday-preflight", "logical_task_id": "monday-night-lineup-check", "name": "Monday lineup — 5 PM preflight", "schedule": "every monday 5pm", "runtime_job_id": "6cc4e615deb2", "status": "active"},
     {"id": "monday-final", "logical_task_id": "monday-night-lineup-check", "name": "Monday lineup — 7 PM final", "schedule": "every monday 7pm", "runtime_job_id": "27c03c6a70f7", "status": "active"}
   ],
-  "deployment_note": "All triggers use standard weekly natural-language schedules. Before another agent deploys these tasks, check for duplicate schedulers and bind that agent's workdir, browser adapter, scheduler, model policy, and delivery target."
+  "one_offs": {
+    "description": "Owner-authorized Week 16 holiday coverage, recorded from Hermes readback on December 24. These are one-time jobs, not changes to the 11 weekly triggers; actual completion and access require runtime verification.",
+    "task_file": "docs/automation-tasks/2026-week-16-holiday-lineup-check.md",
+    "timezone": "America/New_York",
+    "catch_up": false,
+    "delivery": "inbox",
+    "permission": "action-capable within current coaching policy",
+    "entries": [
+      {"id": "week16-fri-1200", "run_at": "2026-12-25T12:00:00-05:00", "target_kickoff": "2026-12-25T13:00:00-05:00", "runtime_job_id": "af6ddc2f10db"},
+      {"id": "week16-fri-1530", "run_at": "2026-12-25T15:30:00-05:00", "target_kickoff": "2026-12-25T16:30:00-05:00", "runtime_job_id": "00fce4fbc5a5"},
+      {"id": "week16-fri-1915", "run_at": "2026-12-25T19:15:00-05:00", "target_kickoff": "2026-12-25T20:15:00-05:00", "runtime_job_id": "61271a41cc62"},
+      {"id": "week16-sat-1530", "run_at": "2026-12-26T15:30:00-05:00", "target_kickoff": "2026-12-26T16:30:00-05:00", "runtime_job_id": "24bcaa16b11f"},
+      {"id": "week16-sat-1900", "run_at": "2026-12-26T19:00:00-05:00", "target_kickoff": "2026-12-26T20:00:00-05:00", "runtime_job_id": "f1ee375a491f"}
+    ]
+  },
+  "deployment_note": "Recurring triggers use standard weekly natural-language schedules; explicitly authorized one-time exceptions are separately recorded. Before another agent deploys these tasks, check for duplicate schedulers and bind that agent's workdir, browser adapter, scheduler, model policy, and delivery target."
 }

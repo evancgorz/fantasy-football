@@ -1,6 +1,6 @@
 # Agent-neutral scheduled coaching contract
 
-Updated December 23, 2026. The six scheduled duties are portable task contracts, not instructions tied to a particular chat application. Hermes runs them as eleven Standard Weekly entries—one entry per run window—so the UI does not label multi-time cron expressions as Custom. Their schedule, permission scope, task-file path, and current Hermes job binding are recorded in `automation-manifest.json`.
+Updated December 24, 2026. The six scheduled duties are portable task contracts, not instructions tied to a particular chat application. Hermes runs them as eleven Standard Weekly entries—one entry per run window—so the UI does not label multi-time cron expressions as Custom. Their schedule, permission scope, task-file path, and current Hermes job binding are recorded in `automation-manifest.json`. Five owner-authorized one-time Week 16 holiday checks supplement these recurring entries.
 
 ## Current deployment
 
@@ -47,4 +47,4 @@ The authoritative weekly schedules and Hermes job IDs are in `automation-manifes
 
 ## Current-season coverage warning
 
-The latest committed analysis is Week 15 and explicitly identifies the Week 16 holiday kickoffs on December 24–26 as outside the standard cadence. The recurring jobs do not add Friday or Saturday checks. Verify whether a one-off check is needed before those games; this migration does not silently create extra routines.
+For Week 16, owner-authorized one-time action-capable checks run Friday December 25 at noon, 3:30 PM and 7:15 PM, and Saturday December 26 at 3:30 PM and 7 PM Eastern. The entries, task file and runtime IDs are in the manifest's `one_offs` section; the eleven weekly entries remain unchanged. Each exception targets the game one hour later and must recheck live locks and coverage. ESPN access and future dispatch are not guaranteed; a blocked run must report the affected deadline. Historical reports dated before these exceptions may describe the earlier uncovered schedule.
