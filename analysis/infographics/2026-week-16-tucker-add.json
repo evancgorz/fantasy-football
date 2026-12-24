@@ -1,0 +1,24 @@
+{
+  "title": "Front office files an emergency backup plan",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-23T19:04:35-05:00",
+  "metrics": [],
+  "moves": [
+    {"status": "executed", "label": "Added Sean Tucker; released Jayden Daniels", "reason": "Tucker carries the ball for Tampa Bay. He joins our bench as cover for Bucky Irving, who may miss Sunday's game."}
+  ],
+  "notes": [
+    "Only the scoring lineup earns points. Tucker is on the bench; no lineup change was made.",
+    "Jordan Love remains our starting quarterback. Other quarterbacks were available when checked.",
+    "Next: Thursday Dec. 24, 5 p.m. Eastern. Love plays Friday at 1 p.m.; no regular Friday or Saturday checks."
+  ],
+  "disclaimer": "Irving's return is uncertain. The front office has filed its backup plan under 'ball carriers, spare'.",
+  "sources": [
+    {"label": "ESPN team and activity", "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "observed_at": "2026-12-23T19:04:35-05:00"},
+    {"label": "Tampa Bay injury report", "url": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-23-anzalone-and-irving-did-not-participate", "observed_at": "2026-12-23T19:02:26-05:00"},
+    {"label": "NFL schedule", "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "observed_at": "2026-12-23T19:04:35-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "Front office files an emergency backup plan", "fact": "Tucker was added as running-back cover while Irving's availability is uncertain; no real money was spent.", "report": "../2026-week-16.md#wednesday-waiver-outcome-and-free-agent-move--december-23"},
+    {"joke": "Filed under ball carriers, spare", "fact": "Tucker is a running back on the fantasy bench, not in the scoring lineup.", "report": "../2026-week-16.md#wednesday-waiver-outcome-and-free-agent-move--december-23"}
+  ]
+}

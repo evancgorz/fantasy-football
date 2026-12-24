@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-tucker-for-daniels",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-23T19:04:35-05:00",
+  "status": "completed",
+  "category": "acquisition",
+  "summary": "Added free-agent Sean Tucker to the bench and released bench quarterback Jayden Daniels to waivers; starting lineup unchanged.",
+  "responsible_automation": "fantasy-waiver-execution",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation; ESPN transaction confirmation used.",
+  "sources": [
+    {"url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "fact": "Signed-in Week 16 team: Tucker and Irving on bench, Love at quarterback, seven bench slots and injured reserve occupied; Daniels absent after reload. ESPN shows Irving doubtful and Bijan Robinson questionable. No Pending Moves section was visible.", "observed_at": "2026-12-23T19:04:35-05:00"},
+    {"url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "fact": "ESPN posts December 23 at 7:04 p.m. Eastern: Tucker added from free agency and Daniels dropped to waivers.", "observed_at": "2026-12-23T19:04:35-05:00"},
+    {"url": "https://fantasy.espn.com/football/players/add?leagueId=582597924", "fact": "Tucker was free agent with 17.9 projected; Purdy 19.2 and Williams 19.7 are free-agent quarterback alternatives; Daniels 13.7, cleared Friday December 25 morning per tooltip, exact time not displayed; Likely 13.9 is a free-agent tight end; Seahawks defense 7.0, Texans 7.4, Little 11.4. Projections, not actual points.", "observed_at": "2026-12-23T19:04:50-05:00"},
+    {"url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924", "fact": "One starting quarterback, nine starters, seven bench slots and one separate injured reserve; one-point-per-reception scoring, one-day waiver period, individual kickoff locks; trade deadline December 2 at noon Eastern.", "observed_at": "2026-12-23T19:02:26-05:00"},
+    {"url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924", "fact": "Latest listed processed report is December 16, Sanders awarded. No December 23 report listed; this does not prove private claims were absent or processing occurred.", "observed_at": "2026-12-23T19:02:26-05:00"},
+    {"url": "https://buccaneers.com/news/sean-tucker-finds-end-zone-again-data-crunch", "fact": "In Irving's absence Tucker led Tampa Bay with 21 rushes, 93 yards and two touchdowns in Week 15.", "observed_at": "2026-12-23T19:02:26-05:00"},
+    {"url": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-23-anzalone-and-irving-did-not-participate", "fact": "Irving missed Wednesday practice, ankle/personal; Robinson missed practice with a knee issue; London limited with concussion.", "observed_at": "2026-12-23T19:02:26-05:00"},
+    {"url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/rap-theres-a-chance-bucky-returns-in-week-17", "fact": "NFL Network reported Irving could return Week 17 or 18; Week 16 return was not expected. Return remains uncertain.", "observed_at": "2026-12-23T19:02:26-05:00"},
+    {"url": "https://www.draftsharks.com/fantasy-football-news/85127/jayden-daniels-just-doesn%E2%80%99t-want-to-help-your-fantasy-team", "fact": "Daniels has had recent production and injury interruptions; his next matchups include Minnesota and Jacksonville. He retains meaningful rushing upside.", "observed_at": "2026-12-23T19:02:26-05:00"},
+    {"url": "https://support.espn.com/hc/en-us/articles/115003849911-Players-on-Injured-Reserve-IR", "fact": "ESPN says Out or IR is required for new injured-reserve placement; a player already there who changes to doubtful can remain. Irving was doubtful and the sole IR slot held Hurts.", "observed_at": "2026-12-23T19:02:26-05:00"},
+    {"url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "fact": "Love locks Friday December 25 at 1 p.m.; Tucker, Irving and Robinson play Sunday December 27 at 1 p.m. Eastern.", "observed_at": "2026-12-23T19:04:35-05:00"}
+  ],
+  "alternatives": [
+    "Keep Daniels: preserves a high-upside backup quarterback and Week 17 option, but his recent interrupted production and difficult matchups make him less essential in a one-quarterback four-team league with Purdy and Williams currently free. Availability can change and Love locks Friday.",
+    "Drop Fannin instead: rejected; elite tight-end insurance and potential flex option after 18.4 last week, though Likely currently offers a comparable replacement.",
+    "Drop Irving: rejected because his possible Week 17 return could restore premium value; Tucker protects against the absence. Irving is doubtful, not currently eligible for a new ESPN injured-reserve placement, and the slot is occupied.",
+    "Other free-agent backs Swift 15.9 and Henry 15.4 were available; Tucker's directly verified 21-carry lead role while our own Irving is absent provides specific coverage. Tucker can lose work if Irving returns and may cede receiving work.",
+    "Keep Jeanty as playable running-back depth; London for potential return after concussion protocol; Olave and Nabers as receiver/flex alternatives; Fannin as tight-end insurance; Irving for possible Week 17. Recheck championship-week schedules before future changes.",
+    "Retain Pittsburgh defense 6.3 versus Seattle 7.0 and Houston 7.4: modest uncertain projection gaps, matchup and championship-week availability do not establish a compelling full-roster upgrade. Retain Sanders 12.7 over Little 11.4; kicker forecasts are volatile."
+  ],
+  "expected_benefit": {"points": null, "basis": "Tucker provides a playable running-back contingency while Irving is unavailable and Robinson is questionable; no points are added while Tucker remains on the bench. No forecast of incremental points is asserted.", "confidence": "moderate"},
+  "rationale": "Immediate free-agent pickup rather than a stale waiver claim. The bench is full and the team starts only one quarterback. Daniels has real rushing upside, but active Love and currently available Purdy and Williams mitigate replacement cost. Both Tucker's playing time and Irving's Week 17 return remain uncertain.",
+  "missing_evidence": ["The exact Wednesday morning processing time and whether any private claims existed earlier are not established by the absence of a visible Pending Moves section or a December 23 report.", "Final Sunday injury reports and inactive designations; Tucker's future receiving share; future availability of quarterback and tight-end free agents.", "Private trade offers not separately verified; trade submission deadline passed."],
+  "execution_conditions": ["Move is completed, not a pending claim. No lineup change was made.", "Thursday December 24 lineup check should reassess Love versus available quarterbacks before his Friday 1 p.m. Eastern lock, and assess Friday/Saturday starters before their locks.", "Reassess Tucker, Irving and Robinson before Sunday December 27 1 p.m. Eastern; compare Tucker with Jeanty and existing starters under legal locks."],
+  "fallback": "Retain current scoring lineup until an authorized lineup run reassesses; do not assume free agents remain available.",
+  "recheck_at": "2026-12-24T17:00:00-05:00",
+  "deadline_at": "2026-12-25T13:00:00-05:00",
+  "verification": {"observed_at": "2026-12-23T19:04:35-05:00", "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "result": "Activity shows Tucker added from free agency and Daniels dropped to waivers at 7:04 p.m.; reloaded team page shows Tucker on bench, Daniels absent, Love still starting, and full bench; no separate lineup swap.", "report": "../analysis/2026-week-16.md#wednesday-waiver-outcome-and-free-agent-move--december-23", "source_briefing": "../analysis/infographics/2026-week-16-tucker-add.json"},
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Transaction verified; actual playing time and fantasy results remain pending."}
+}
