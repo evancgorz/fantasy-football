@@ -1,0 +1,23 @@
+{
+  "title": "Holiday Staffing: The Clipboard Is Nervous",
+  "subtitle": "Satirical briefing | factual status | no changes made",
+  "observed_at": "2026-12-24T17:02:00-05:00",
+  "metrics": [],
+  "moves": [
+    {"label": "Watch Bijan Robinson", "status": "pending", "reason": "Our starting ball carrier missed two practices with a knee issue. His Sunday availability is not final; the office has put a bandage on its calendar."},
+    {"label": "Check Jordan Love on Friday", "status": "proposed", "reason": "Our quarterback's game begins at 1 PM Eastern Friday. He is currently in the scoring lineup. Management has marked Christmas as a business day."},
+    {"label": "Keep backup runners ready", "status": "proposed", "reason": "Ashton Jeanty and Sean Tucker are on the bench if Robinson cannot play. Bench players do not score for us; the filing cabinet insists otherwise."}
+  ],
+  "notes": ["Next action-capable check: Thursday 7 PM Eastern. Holiday checks also cover Friday and Saturday starters.", "ESPN showed no Week 16 opponents in the roster view, so its individual lock times need rechecking. NFL kickoff times are known."],
+  "disclaimer": "No lineup or roster change was made. Injury status and future availability can change.",
+  "sources": [
+    {"label": "ESPN team", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-24T17:00:00-05:00"},
+    {"label": "Atlanta practice report", "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-does-not-practice-for-second-consecutive-day", "observed_at": "2026-12-24T17:01:00-05:00"},
+    {"label": "NFL schedule", "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "observed_at": "2026-12-24T17:01:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "Bandage on calendar", "fact": "Robinson missed two practices with a knee issue.", "report": "../2026-week-16.md"},
+    {"joke": "Christmas as a business day", "fact": "Love plays Friday at 1 PM Eastern.", "report": "../2026-week-16.md"},
+    {"joke": "Filing cabinet insists otherwise", "fact": "Bench players cannot contribute until moved to a scoring slot.", "report": "../2026-week-16.md"}
+  ]
+}

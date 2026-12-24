@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-thursday-1700-preflight",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-24T17:02:00-05:00",
+  "status": "proposed",
+  "category": "lineup preflight",
+  "summary": "Read-only access verified; Robinson missed a second practice, and holiday starters need checks before individual kickoffs. ESPN Week 16 opponent/lock details displayed --.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 delegation applies to action-capable runs; this preflight is read-only.",
+  "sources": [
+    {"url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-24T17:00:00-05:00", "fact": "Authenticated team and Week 16 lineup; Robinson and London questionable, Irving doubtful; Week 16 opponent fields --; no Pending Moves section visible."},
+    {"url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924", "observed_at": "2026-12-24T17:01:00-05:00", "fact": "Individual scheduled-game locks, one point per reception, nine starters, seven bench, one injured reserve, one-day waiver period, trade deadline December 2."},
+    {"url": "https://fantasy.espn.com/football/players/add?leagueId=582597924", "observed_at": "2026-12-24T17:02:00-05:00", "fact": "Purdy and Williams free agents projected 19.2 and 19.7; Love projects 17.8 on the team page. ESPN opponent columns --. Daniels on waivers Friday."},
+    {"url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "observed_at": "2026-12-24T17:01:00-05:00", "fact": "Official NFL games map Love to Friday 1 PM; Smith-Njigba Friday 8:15 PM; Taylor Saturday 4:30 PM; Jefferson Saturday 8 PM; Robinson and Tucker Sunday 1 PM; Jeanty Sunday 4:05 PM; Eastern."},
+    {"url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-does-not-practice-for-second-consecutive-day", "observed_at": "2026-12-24T17:01:00-05:00", "fact": "Robinson missed second practice with knee issue; London limited with concussion."},
+    {"url": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-24-week-16", "observed_at": "2026-12-24T17:01:00-05:00", "fact": "Irving missed Wednesday and Thursday with ankle/personal designation."},
+    {"url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report", "observed_at": "2026-12-24T17:01:00-05:00", "fact": "Love absent from Packers final report."},
+    {"url": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks", "observed_at": "2026-12-24T17:02:00-05:00", "fact": "Seattle says all players other than its listed designations are good to go; Smith-Njigba not listed."}
+  ],
+  "alternatives": [
+    "Continue Love after fresh quarterback comparison: maintains established starter and avoids a full-roster drop; Friday lock reduces later flexibility.",
+    "Evaluate Purdy or Williams only after verifying role, health, matchup, availability, acquisition legality and whole-roster drop cost. ESPN projections alone do not establish an upgrade.",
+    "If Robinson cannot play, evaluate eligible Jeanty and Tucker with current injury and workload evidence; Jeanty plays later, Tucker at the same 1 PM time. No automatic swap without fresh confirmation."
+  ],
+  "expected_benefit": {"points": null, "basis": "Protect holiday lineup deadlines and avoid a possible inactive starter; forecasts are not guaranteed points.", "confidence": "moderate"},
+  "rationale": "Current authenticated roster and official practice reports support early monitoring. Actual NFL kickoffs are mapped to player teams; ESPN opponent and individual timestamp display remained unavailable.",
+  "missing_evidence": ["ESPN Week 16 matchup and individual lock timestamps show --; verify exact locks before action.", "Final Sunday designations, inactives and player workload; standalone private trade-offer screen and historical private claims not independently verified.", "Changes in quarterback market, available drop value and legal roster eligibility before any acquisition."],
+  "execution_conditions": ["At the December 24 7 PM action-capable check refresh ESPN and confirm actual lock and roster state before making evidence-backed decisions.", "Friday noon checks Love before 1 PM; Friday 7:15 PM checks Smith-Njigba before 8:15 PM. Saturday 3:30 PM and 7 PM checks address Taylor and Jefferson respectively.", "Before Sunday 1 PM determine Robinson's official availability; compare legal Jeanty and Tucker alternatives, including matchup, health, usage and current locks."],
+  "fallback": "If ESPN individual locks remain unavailable, do not assume platform editability; protect the earlier official kickoff and disclose the platform limitation.",
+  "recheck_at": "2026-12-24T19:00:00-05:00",
+  "deadline_at": "2026-12-25T13:00:00-05:00",
+  "verification": {"observed_at": "2026-12-24T17:02:00-05:00", "result": "Authenticated ESPN roster, settings, recent activity, waiver report and player market inspected. No ESPN mutation. Individual lock display and separate offers unverified.", "report": "../analysis/2026-week-16.md#thursday-5-pm-read-only-preflight--december-24", "visual": "../analysis/infographics/2026-week-16-thursday-1700-preflight.png"},
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": null}
+}
