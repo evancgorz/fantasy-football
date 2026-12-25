@@ -1,0 +1,30 @@
+{
+  "title": "The Scoreboard Has Opened a Small Door",
+  "subtitle": "Satirical briefing | factual score and status",
+  "observed_at": "2026-12-25T12:02:38-05:00",
+  "metrics": [
+    {"label": "Chet and the Jets actual points", "value": 10.0, "kind": "actual", "observed_at": "2026-12-25T12:02:00-05:00"},
+    {"label": "PAYrents actual points", "value": 0.0, "kind": "actual", "observed_at": "2026-12-25T12:02:00-05:00"},
+    {"label": "Jordan Love ESPN forecast", "value": 17.8, "kind": "projection", "observed_at": "2026-12-25T12:02:00-05:00"}
+  ],
+  "moves": [
+    {"label": "Keep Jordan Love in the scoring lineup", "status": "retained", "reason": "Our quarterback, who throws the passes, is not on Green Bay's official inactive list, has no ESPN injury marker, and today's matchup advice supports keeping him in the lineup that earns points. Higher forecasts for available quarterbacks do not by themselves justify dropping Sunday or next-week depth."}
+  ],
+  "notes": [
+    "Houston's defense has already supplied 10 actual points; actual points are not forecasts.",
+    "Love's game is scheduled for 1:00 p.m. Eastern. ESPN shows -- for individual lock time; league rules say players lock at scheduled kickoff.",
+    "Next holiday check: 3:30 p.m. Eastern, before the 4:30 p.m. game."
+  ],
+  "disclaimer": "No lineup or roster change was made. ESPN projections are forecasts, health and game outcomes can change, and no precise win probability is claimed.",
+  "sources": [
+    {"label": "ESPN team and live matchup", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-25T12:02:00-05:00"},
+    {"label": "ESPN league rules", "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924", "observed_at": "2026-12-25T12:01:00-05:00"},
+    {"label": "Packers inactives", "url": "https://packers.com/news/packers-bears-week-16-inactives-dec-25-2026", "observed_at": "2026-12-25T12:02:00-05:00"},
+    {"label": "NFL Week 16 schedule", "url": "https://www.nfl.com/schedules/2026/by-week/week-16", "observed_at": "2026-12-25T12:02:00-05:00"},
+    {"label": "Christmas Day lineup analysis", "url": "https://www.rotoballer.com/fantasy-football-start-em-sit-em-christmas-friday-week-16-2026/2028498", "observed_at": "2026-12-25T12:02:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "The scoreboard has opened a small door", "fact": "ESPN shows Chet and the Jets ahead 10.0 to 0.0 actual points at observation time.", "report": "../2026-week-16.md#friday-noon-holiday-lineup-check--december-25"},
+    {"joke": "The office is protecting a door", "fact": "Jordan Love remains the starting quarterback, with a 1:00 p.m. Eastern kickoff deadline and no change made.", "report": "../2026-week-16.md#friday-noon-holiday-lineup-check--december-25"}
+  ]
+}

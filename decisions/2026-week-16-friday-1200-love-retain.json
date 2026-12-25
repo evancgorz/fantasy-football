@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-friday-1200-love-retain",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-25T12:02:38-05:00",
+  "status": "monitoring",
+  "category": "lineup review",
+  "summary": "Kept Jordan Love in the quarterback slot for the 1:00 p.m. Eastern Packers-Bears game; no ESPN move.",
+  "responsible_automation": "2026-week-16-holiday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation; current policy authorizes timely lineup choices without routine approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated page identifies Chet and the Jets in Gorczynski Family League, team 3, season 2026, NFL Week 16. Jordan Love is in the starting quarterback slot without an ESPN injury marker; ESPN projects 17.8. The active matchup displays 10.0 actual points for Chet and 0.0 for PAYrents, with Houston defense as the 10.0-point performer. Team and opponent columns still show -- for player kickoff information.",
+      "observed_at": "2026-12-25T12:02:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Current league rules: four teams, point-per-reception scoring, nine starters, seven bench positions plus one injured-reserve position; lineup players lock individually at scheduled game time. The page does not show a player-specific countdown.",
+      "observed_at": "2026-12-25T12:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "ESPN player market currently lists quarterbacks Brock Purdy (free agent, 19.2 projection), Caleb Williams (free agent, 19.7), and Trevor Lawrence (free agent, 19.4); forecasts, not actual points. Any addition requires a roster spot and drop.",
+      "observed_at": "2026-12-25T12:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Recent activity lists the team's last completed moves on December 24. No pending-moves section was visible on the team page; this does not prove that inaccessible or private pending items are absent.",
+      "observed_at": "2026-12-25T12:01:00-05:00"
+    },
+    {
+      "url": "https://packers.com/news/packers-bears-week-16-inactives-dec-25-2026",
+      "fact": "The Packers' official December 25 inactive list names six players and does not name Jordan Love; he is not listed as inactive. The article's injury report page also does not list Love among players with a game status.",
+      "observed_at": "2026-12-25T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "Official NFL schedule lists Packers at Bears Friday, December 25 at 1:00 p.m. Eastern. Under this league's individual kickoff-lock rule, this is the conservative lineup deadline.",
+      "observed_at": "2026-12-25T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.rotoballer.com/fantasy-football-start-em-sit-em-christmas-friday-week-16-2026/2028498",
+      "fact": "December 25 matchup advice calls both Love and Caleb Williams must-start quarterbacks; it cites Love's eight touchdown passes over the prior three weeks and recent Bears passing defense. It also notes no current injuries for this game. This is expert opinion, not a guarantee.",
+      "observed_at": "2026-12-25T12:02:00-05:00"
+    },
+    {
+      "url": "https://www.packers.com/news/mike-s-mid-week-chat-will-the-weather-affect-packers-bears-on-christmas-dec-23-2026",
+      "fact": "Packers editor discussed forecast wind gusts at Soldier Field and said wind could make deep passing tricky; this was a December 23 forecast discussion, not a live weather observation.",
+      "observed_at": "2026-12-25T12:02:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Acquire and start Caleb Williams: ESPN forecasts 19.7 versus Love's 17.8, but both play in the same game and the same wind conditions; the cited matchup advice rates both as must-starts. The 1.9-point forecast gap alone does not justify dropping a player with later-week value.",
+    "Acquire Brock Purdy: ESPN forecasts 19.2, a 1.4-point forecast edge, but that alone does not establish a better evidence-adjusted choice or offset the cost of an occupied roster spot.",
+    "Acquire Trevor Lawrence: ESPN forecasts 19.4; health, matchup-specific expected value, and the whole-roster drop cost were not established as a compelling upgrade for this imminent decision.",
+    "Keep Love: selected. He is in ESPN's starting slot, has no ESPN injury marker, is not on the Packers' inactive list, and current expert advice supports starting him. Avoid a roster move based solely on small differences between uncertain forecasts."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Retaining a healthy, active, evidence-supported starter avoids a roster transaction and preserves bench depth. ESPN forecasts differ by 1.4–1.9 points for available quarterbacks, but are not validated expected-point differences; no precise benefit is claimed.",
+    "confidence": "moderate"
+  },
+  "rationale": "Love is confirmed in the live ESPN lineup, the official Packers inactive report does not list him, and a same-day expert matchup review supports him. ESPN projections for several free-agent quarterbacks are higher, but those are forecasts and acquiring one requires releasing a player; Caleb shares Love's wind-affected game, and the current evidence does not establish a material, risk-adjusted upgrade. Preserve the current roster and make no change before the 1:00 p.m. Eastern deadline.",
+  "missing_evidence": [
+    "ESPN continues to show -- rather than individual Week 16 opponent or lock timestamps; the league rule and official NFL schedule establish the conservative 1:00 p.m. deadline.",
+    "The team page has no visible Pending Moves section; recent activity does not rule out inaccessible or private pending items.",
+    "No validated, league-specific projection distribution or complete current workload comparison for every available quarterback was available; ESPN forecasts and external rankings do not prove realized points."
+  ],
+  "execution_conditions": [
+    "No transaction was warranted or attempted. Love remained the only rostered player on Chet's active roster scheduled for the 1:00 p.m. game.",
+    "Do not make a retroactive change after kickoff. The next authorized holiday check is Friday December 25 at 3:30 p.m. Eastern, before the 4:30 p.m. game."
+  ],
+  "fallback": "If a new official inactive or injury notice appears before kickoff, reassess only while ESPN still permits a legal move. ESPN's displayed opponent/lock field remains unavailable; do not infer editability after scheduled kickoff.",
+  "recheck_at": "2026-12-25T15:30:00-05:00",
+  "deadline_at": "2026-12-25T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-25T12:02:38-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Live signed-in page verified team, league, season, Week 16 roster and Jordan Love starting at quarterback; league settings specify individual scheduled-game locks. NFL schedule confirms a 1:00 p.m. Eastern kickoff. No lineup or roster change was made. ESPN's team page showed the ongoing matchup 10.0–0.0; scoreboard points are actual, not projections.",
+    "report": "../analysis/2026-week-16.md#friday-noon-holiday-lineup-check--december-25",
+    "source_briefing": "../analysis/infographics/2026-week-16-friday-1200-lineup-check.json",
+    "visual": "../analysis/infographics/2026-week-16-friday-1200-lineup-check.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "Retained Love before the individual kickoff deadline. No ESPN mutation occurred; compare actual results and legal alternatives after the game settles without assuming hindsight makes a different choice knowable."
+  }
+}
