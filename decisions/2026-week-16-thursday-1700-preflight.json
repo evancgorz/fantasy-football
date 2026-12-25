@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 16,
   "observed_at": "2026-12-24T17:02:00-05:00",
-  "status": "proposed",
+  "status": "superseded",
   "category": "lineup preflight",
   "summary": "Read-only access verified; Robinson missed a second practice, and holiday starters need checks before individual kickoffs. ESPN Week 16 opponent/lock details displayed --.",
   "responsible_automation": "thursday-lineup-check",
@@ -33,5 +33,5 @@
   "recheck_at": "2026-12-24T19:00:00-05:00",
   "deadline_at": "2026-12-25T13:00:00-05:00",
   "verification": {"observed_at": "2026-12-24T17:02:00-05:00", "result": "Authenticated ESPN roster, settings, recent activity, waiver report and player market inspected. No ESPN mutation. Individual lock display and separate offers unverified.", "report": "../analysis/2026-week-16.md#thursday-5-pm-read-only-preflight--december-24", "visual": "../analysis/infographics/2026-week-16-thursday-1700-preflight.png"},
-  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": null}
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "The 7 PM action-capable run refreshed the handoff, retained Love and Pollard for now, and separately acquired and started Houston. Sunday injury and Friday/Saturday checks remain open; ESPN's lock fields remained unavailable."}
 }

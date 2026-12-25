@@ -25,6 +25,6 @@
   "fallback": "If a later ESPN page contradicts this verification, inspect without blindly repeating any action.",
   "recheck_at": "2026-12-25T12:00:00-05:00",
   "deadline_at": "2026-12-24T20:15:00-05:00",
-  "verification": {"observed_at": "2026-12-24T19:06:43-05:00", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "result": "ESPN displayed Moves Saved; subsequent fresh team-page load confirms Houston starting at defense and Pittsburgh on bench. Team forecast 150.3, actual 0.0.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24"},
+  "verification": {"observed_at": "2026-12-24T19:06:43-05:00", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "result": "ESPN displayed Moves Saved; subsequent fresh team-page load confirms Houston starting at defense and Pittsburgh on bench. Team forecast 150.3, actual 0.0.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24", "visual": "../analysis/infographics/2026-week-16-texans-start.png"},
   "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Lineup change verified before scheduled kickoff; compare actual results after games settle."}
 }

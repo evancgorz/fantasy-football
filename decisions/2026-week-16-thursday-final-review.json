@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-thursday-final-review",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-24T19:08:26-05:00",
+  "status": "monitoring",
+  "category": "lineup review",
+  "summary": "Retained Jordan Love and Tony Pollard; monitor Bijan Robinson and holiday individual deadlines. ESPN opponent fields remain unavailable.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation applies; future checks must refresh live ESPN and eligibility.",
+  "sources": [
+    {"url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-24T19:08:00-05:00", "fact": "Authenticated current Week 16 lineup; Robinson and London questionable, Irving doubtful. Opponent fields --. No pending moves section visible."},
+    {"url": "https://fantasy.espn.com/football/players/add?leagueId=582597924", "observed_at": "2026-12-24T19:01:00-05:00", "fact": "Purdy and Williams free agent QBs projected 19.2 and 19.7; Likely free agent tight end 13.9; Seattle defense 7.0; Cam Little kicker 11.4. Forecasts are not actual results."},
+    {"url": "https://www.sharpfootballanalysis.com/fantasy/packers-bears-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026", "observed_at": "2026-12-24T19:01:00-05:00", "fact": "Love has three consecutive top-six fantasy quarterback performances and an aggressive passing matchup; Chicago wind remains a consideration."},
+    {"url": "https://statchasers.com/nfl/game-preview/titans-vs-raiders-week-16-2026", "observed_at": "2026-12-24T19:02:00-05:00", "fact": "Pollard carried 25 times for 143 yards last week, with a 92 percent snap share over his last three games; Jeanty caught four passes for 86 yards and a touchdown last week."},
+    {"url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-does-not-practice-for-second-consecutive-day", "observed_at": "2026-12-24T19:01:00-05:00", "fact": "Bijan Robinson missed his second practice with a knee injury; London limited with concussion."},
+    {"url": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-24-week-16", "observed_at": "2026-12-24T19:01:00-05:00", "fact": "Irving missed Wednesday and Thursday with ankle/personal designation."},
+    {"url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "observed_at": "2026-12-24T19:01:00-05:00", "fact": "Official Week 16 game times: Houston Thursday 8:15 PM; Love Friday 1 PM; Smith-Njigba Friday 8:15 PM; Taylor Saturday 4:30 PM; Jefferson Saturday 8 PM; Eastern."}
+  ],
+  "alternatives": ["Purdy and Williams offer credible quarterback upside and higher ESPN forecasts, but Love's strong recent role and matchup plus no need to sacrifice depth favor retaining him; wind and free-agent availability require Friday refresh.", "Jeanty's pass-catching gives him strong upside, but Pollard's sustained workload and matchup favor Pollard at flex for now; if Bijan sits evaluate both Jeanty and Tucker, not a fixed automatic substitute.", "Seattle defense and Little kicker were available, but Houston and Sanders were preferred this week; availability changes.", "Keep London, Olave, Nabers and Jeanty as usable alternatives; Irving for possible Week 17 return and Tucker as Irving/Robinson coverage; Pittsburgh as a Week 17 defense option. Fannin was released in the separately verified acquisition."],
+  "expected_benefit": {"points": null, "basis": "Protect early kickoffs and preserve injury replacements while retaining evidence-supported starters; no precise points or win probability assumed.", "confidence": "moderate"},
+  "rationale": "Love's high-volume passing role and current matchup support retaining him without a full-roster acquisition; Pollard's workload and matchup favor his flex role, with Jeanty's receiving work a viable upside alternative. Robinson remains questionable, not ruled out. Holiday check windows cover currently mapped early starters.",
+  "missing_evidence": ["ESPN Week 16 opponent/individual-lock fields show --, so displayed platform lock timestamps could not be verified; official schedule provides conservative game deadlines.", "No visible pending moves section does not establish historical or private claims; separate trade-offer screen unverified and trade deadline has passed.", "Sunday inactives, latest game-day conditions, and comprehensive snaps/routes/goal-line usage for every player remain unverified."],
+  "execution_conditions": ["Friday noon refresh Love and weather before 1 PM; Friday 7:15 PM refresh Smith-Njigba before 8:15 PM.", "Saturday 3:30 PM refresh Taylor before 4:30 PM and 7 PM refresh Jefferson before 8 PM.", "Before Sunday 1 PM refresh Robinson and Irving; compare Tucker and Jeanty using live status and legal eligibility. Do not assume a player is inactive based on missed practice alone."],
+  "fallback": "If a future ESPN page does not show locks, protect official kickoff and verify platform eligibility before any move.",
+  "recheck_at": "2026-12-25T12:00:00-05:00",
+  "deadline_at": "2026-12-25T13:00:00-05:00",
+  "verification": {"observed_at": "2026-12-24T19:08:26-05:00", "result": "Fresh roster confirmed Houston starting and Pittsburgh benched; Love, Pollard and other listed starters retained. ESPN individual lock fields unavailable.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24"},
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Houston acquisition and lineup change archived separately; pending game results and future checks."}
+}

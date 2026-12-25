@@ -32,6 +32,6 @@
   "fallback": "If the lineup change cannot be completed before kickoff, Pittsburgh remains the scoring defense; Houston's bench points do not count.",
   "recheck_at": "2026-12-24T19:05:00-05:00",
   "deadline_at": "2026-12-24T20:15:00-05:00",
-  "verification": {"observed_at": "2026-12-24T19:03:09-05:00", "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "result": "ESPN shows the 7:02 p.m. free-agent addition and release to waivers; reloaded team page confirms Houston bench, Pittsburgh starting, Fannin absent and McBride starting.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24"},
-  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Acquisition verified; separate lineup action and eventual results pending."}
+  "verification": {"observed_at": "2026-12-24T19:03:09-05:00", "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "result": "ESPN shows the 7:02 p.m. free-agent addition and release to waivers; reloaded team page confirms Houston bench, Pittsburgh starting, Fannin absent and McBride starting.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24", "visual": "../analysis/infographics/2026-week-16-texans-add.png"},
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Acquisition verified; Houston was subsequently started in a separately verified action. Actual results remain pending."}
 }
