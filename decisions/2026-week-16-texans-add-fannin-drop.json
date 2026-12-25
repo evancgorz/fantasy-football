@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-texans-add-fannin-drop",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-24T19:03:09-05:00",
+  "status": "completed",
+  "category": "acquisition",
+  "summary": "Added Houston defense from free agency and released bench tight end Harold Fannin Jr.; Houston is on the bench and Pittsburgh remains in the scoring lineup.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation; ESPN transaction confirmation used.",
+  "sources": [
+    {"url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "observed_at": "2026-12-24T19:03:09-05:00", "fact": "ESPN activity records Fannin dropped to waivers and Texans defense added from free agency at 7:02 p.m. Eastern December 24."},
+    {"url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-24T19:03:09-05:00", "fact": "Fresh Week 16 roster shows Houston on bench, Pittsburgh starting, Fannin absent, McBride starting. ESPN projected Houston 7.3 and Pittsburgh 6.3; starting team 149.3. Opponent fields show --."},
+    {"url": "https://fantasy.espn.com/football/players/add?leagueId=582597924", "observed_at": "2026-12-24T19:01:00-05:00", "fact": "Houston was free agent; Isaiah Likely also free agent, projected 13.9, versus Fannin 11.6. Seattle defense was free, projected 7.0; Pittsburgh 6.3."},
+    {"url": "https://www.fantasypros.com/nfl/rankings/dst.php", "observed_at": "2026-12-24T19:02:00-05:00", "fact": "Week 16 consensus ranks Houston first, Seattle fourth and Pittsburgh 15th; rankings and scoring settings differ from this league."},
+    {"url": "https://www.rotoballer.com/fantasy-football-start-em-sit-em-thursday-texans-vs-eagles-week-16-2026/2028188", "observed_at": "2026-12-24T19:02:00-05:00", "fact": "Houston faces an Eagles offense missing top quarterbacks and key running backs; Tanner McKee is in line to start. Rain forecast adds uncertainty."},
+    {"url": "https://fantasy-www.nfl.com/news/week-17-schedule-change", "observed_at": "2026-12-24T19:02:00-05:00", "fact": "Week 17 Pittsburgh plays Tennessee; Houston plays Green Bay. Retaining Pittsburgh preserves a Week 17 alternative."},
+    {"url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "observed_at": "2026-12-24T19:01:00-05:00", "fact": "Houston at Philadelphia starts Thursday December 24 at 8:15 p.m. Eastern."}
+  ],
+  "alternatives": [
+    "Release Pittsburgh instead: preserves Fannin but risks losing a strong Week 17 defensive alternative; Houston faces Green Bay in Week 17.",
+    "Retain Fannin and Pittsburgh: preserves elite McBride insurance but forgoes the materially stronger Houston matchup against an injury-depleted Philadelphia offense. Fannin has standalone value and could be claimed by a rival.",
+    "Release London, Olave, Nabers, Jeanty, Irving, or Tucker: rejected because they provide more immediate injury or lineup flexibility, including Robinson and Irving contingencies.",
+    "Add Seattle instead: quality defense but Houston is ranked higher by current consensus and faces an injury-depleted Eagles offense. Retain McBride; available Likely is a potential tight-end fallback but availability is not guaranteed."
+  ],
+  "expected_benefit": {"points": null, "basis": "Acquisition adds no scoring points while Houston remains on the bench. If legally started, Houston's favorable matchup may improve expected output; forecasts are uncertain.", "confidence": "moderate"},
+  "rationale": "Preserve Pittsburgh for Week 17 and strengthen the Week 16 defensive matchup. Fannin is a valuable tight-end backup, but a strong free-agent replacement, Likely, was available and McBride starts. Free-agent add did not consume waiver priority; Fannin was released to waivers.",
+  "missing_evidence": ["ESPN Week 16 opponent/individual-lock fields display --; official NFL kickoff used as conservative deadline.", "Exact Fannin waiver processing minute and future availability of Likely are unknown.", "Current league-specific score distributions are unavailable; no probability or actual points gained claimed."],
+  "execution_conditions": ["Acquisition completed. Separately start Houston only after this action is logged, committed and pushed; verify the lineup before 8:15 p.m. Eastern."],
+  "fallback": "If the lineup change cannot be completed before kickoff, Pittsburgh remains the scoring defense; Houston's bench points do not count.",
+  "recheck_at": "2026-12-24T19:05:00-05:00",
+  "deadline_at": "2026-12-24T20:15:00-05:00",
+  "verification": {"observed_at": "2026-12-24T19:03:09-05:00", "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "result": "ESPN shows the 7:02 p.m. free-agent addition and release to waivers; reloaded team page confirms Houston bench, Pittsburgh starting, Fannin absent and McBride starting.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24"},
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Acquisition verified; separate lineup action and eventual results pending."}
+}

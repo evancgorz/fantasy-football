@@ -1,0 +1,22 @@
+{
+  "title": "The front office acquires a defense",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-24T19:03:09-05:00",
+  "metrics": [],
+  "moves": [
+    {"status": "executed", "label": "Added Houston; released Harold Fannin Jr.", "reason": "Houston's defense stops the other team. We added it for a favorable matchup; Fannin was a backup pass-catcher."}
+  ],
+  "notes": [
+    "Houston is on the bench. Its points will not count unless it enters the scoring lineup.",
+    "Pittsburgh remains the scoring defense for now and stays on our team for next week.",
+    "Houston plays tonight at 8:15 p.m. Eastern. Its lineup change is not yet completed."
+  ],
+  "disclaimer": "The front office has purchased an extra filing cabinet for defense. Actual football results remain unknown.",
+  "sources": [
+    {"label": "ESPN activity and team", "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "observed_at": "2026-12-24T19:03:09-05:00"},
+    {"label": "NFL schedule", "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "observed_at": "2026-12-24T19:01:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "An extra filing cabinet for defense", "fact": "Houston was added while Pittsburgh was retained, so the roster temporarily contains two defenses.", "report": "../2026-week-16.md#thursday-final-lineup--december-24"}
+  ]
+}
