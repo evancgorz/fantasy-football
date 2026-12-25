@@ -1,0 +1,25 @@
+{
+  "title": "The defense has been let out of the filing cabinet",
+  "subtitle": "Satirical briefing | factual scores and status",
+  "observed_at": "2026-12-24T19:06:43-05:00",
+  "metrics": [
+    {"label": "Team forecast before", "value": 149.3, "kind": "projection", "observed_at": "2026-12-24T19:03:09-05:00"},
+    {"label": "Team forecast after", "value": 150.3, "kind": "projection", "observed_at": "2026-12-24T19:06:43-05:00"}
+  ],
+  "moves": [
+    {"status": "executed", "label": "Houston defense now in scoring lineup", "reason": "Houston's defenders face a team missing important offensive players. Pittsburgh's defenders move to our bench."}
+  ],
+  "notes": [
+    "The forecasts above are not points earned; game results are still unknown.",
+    "Houston plays tonight at 8:15 p.m. Eastern. Pittsburgh remains on our team for a possible later use.",
+    "Next check: Friday at noon Eastern, before quarterback Jordan Love plays at 1 p.m."
+  ],
+  "disclaimer": "The front office has discovered that bench players do not score. An investigation is underway.",
+  "sources": [
+    {"label": "ESPN team lineup", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-24T19:06:43-05:00"},
+    {"label": "NFL schedule", "url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "observed_at": "2026-12-24T19:01:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "Defense let out of the filing cabinet", "fact": "Houston was moved from bench to the scoring lineup after acquisition.", "report": "../2026-week-16.md#thursday-final-lineup--december-24"}
+  ]
+}

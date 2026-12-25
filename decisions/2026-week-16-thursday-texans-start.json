@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-thursday-texans-start",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-24T19:06:43-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Started Houston defense over Pittsburgh; retained Pittsburgh on the bench.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation; the prior acquisition was separately verified, committed and pushed before this lineup change.",
+  "sources": [
+    {"url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-24T19:06:43-05:00", "fact": "Fresh roster reload shows Houston in defense slot, Pittsburgh on bench, team forecast 150.3, actual 0.0. Before the swap team forecast was 149.3, Houston 7.3, Pittsburgh 6.3. Opponent fields remained --."},
+    {"url": "https://www.fantasypros.com/nfl/rankings/dst.php", "observed_at": "2026-12-24T19:02:00-05:00", "fact": "Week 16 expert consensus ranked Houston first, Seattle fourth and Pittsburgh 15th; different scoring settings from league."},
+    {"url": "https://www.rotoballer.com/fantasy-football-start-em-sit-em-thursday-texans-vs-eagles-week-16-2026/2028188", "observed_at": "2026-12-24T19:02:00-05:00", "fact": "Houston faces Eagles offense missing top quarterbacks and key running backs; McKee expected to start and rain forecast."},
+    {"url": "https://www.fantasylife.com/articles/fantasy/pittsburgh-steelers-vs-carolina-panthers-fantasy-football", "observed_at": "2026-12-24T19:02:00-05:00", "fact": "Carolina enters with a productive offense, while Pittsburgh has been strong defensively; either outcome remains plausible."},
+    {"url": "https://media.nfl.com/news-and-releases/nfl-finalizes-network-assignments-for-week-16", "observed_at": "2026-12-24T19:01:00-05:00", "fact": "Houston at Philadelphia Thursday 8:15 p.m. Eastern; Pittsburgh versus Carolina Sunday 1 p.m."}
+  ],
+  "alternatives": ["Retain Pittsburgh this week: strong defense but faces productive Carolina; Houston's more favorable opponent and independent rankings support switching, subject to game variance.", "Seattle was available earlier and highly ranked but faces the Rams Friday, while Houston faces a more injury-depleted offense tonight.", "The already completed acquisition retained Pittsburgh for a possible Week 17 start; no second add/drop was performed."],
+  "expected_benefit": {"points": null, "basis": "ESPN's displayed team forecast moved from 149.3 to 150.3, a one-point forecast difference, not actual points or a reliable estimate of realized gain.", "confidence": "moderate"},
+  "rationale": "Houston's matchup against an injury-depleted offense provides sack and turnover potential; Pittsburgh is a strong unit but meets a productive opponent. Downside: Philadelphia can protect its quarterback or Houston can fail to generate turnovers. Upside: limited Eagles offense yields sacks, turnovers and few yards. Both remain uncertain.",
+  "missing_evidence": ["ESPN did not display individual Week 16 opponent or kickoff timestamps; official NFL game times were independently checked before the move.", "Exact future scoring and prior private claims/offers are unknown."],
+  "execution_conditions": ["Completed and reloaded; do not repeat. Houston is scheduled to play 8:15 p.m. Eastern December 24."],
+  "fallback": "If a later ESPN page contradicts this verification, inspect without blindly repeating any action.",
+  "recheck_at": "2026-12-25T12:00:00-05:00",
+  "deadline_at": "2026-12-24T20:15:00-05:00",
+  "verification": {"observed_at": "2026-12-24T19:06:43-05:00", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "result": "ESPN displayed Moves Saved; subsequent fresh team-page load confirms Houston starting at defense and Pittsburgh on bench. Team forecast 150.3, actual 0.0.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24"},
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Lineup change verified before scheduled kickoff; compare actual results after games settle."}
+}
