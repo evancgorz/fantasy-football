@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-friday-1530-no-exposure",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-25T15:32:44-05:00",
+  "status": "monitoring",
+  "category": "lineup review",
+  "summary": "Live ESPN identity and Week 16 roster verified. No Chet and the Jets player is scheduled for the imminent 4:30 p.m. Bills–Broncos game; no move was justified. The next rostered kickoff is Jaxon Smith-Njigba at 8:15 p.m., ahead of the 7:15 p.m. check.",
+  "responsible_automation": "2026-week-16-holiday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation; current policy authorizes timely lineup choices without routine approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated page title and content identify Chet and the Jets in Gorczynski Family League, league 582597924, team 3, season 2026, NFL Week 16. Record 10-4 and first of four. Current starters: Jordan Love (GB), Bijan Robinson (ATL, ESPN Q), Jonathan Taylor (IND), Jaxon Smith-Njigba (SEA), Justin Jefferson (MIN), Trey McBride (ARI), Tony Pollard (TEN), Houston defense, Jason Sanders (NYJ). Bench: Ashton Jeanty (LV), Drake London (ATL, ESPN Q), Chris Olave (NO), Bucky Irving (TB, ESPN D), Malik Nabers (NYG), Pittsburgh defense, Sean Tucker (TB). Jalen Hurts (PHI) is on IR. No player from Buffalo or Denver is on this roster. ESPN's opponent/player-lock column still displays --. Current matchup card shows Chet 17.08 actual and PAYrents 0.0 actual, not a final result.",
+      "observed_at": "2026-12-25T15:30:21-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live league settings: four-team head-to-head points with one point per reception; nine starting slots (QB, two RB, two WR, TE, FLEX, team defense and kicker), seven bench slots and one IR slot; lineup changes lock individually at scheduled gametime; lineup protection is off. One-day waiver period. Trade deadline was Dec. 2, 2026 at noon Eastern.",
+      "observed_at": "2026-12-25T15:31:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "Official Week 16 schedule lists Buffalo at Denver Friday Dec. 25 at 4:30 p.m. Eastern; Rams at Seattle at 8:15 p.m. Friday; Cincinnati at Indianapolis Saturday at 4:30 p.m.; Washington at Minnesota Saturday at 8 p.m. Thus no Chet roster player is exposed to the imminent 4:30 game; the next rostered kickoff is Smith-Njigba's Seahawks game at 8:15 p.m. Eastern.",
+      "observed_at": "2026-12-25T15:32:00-05:00"
+    },
+    {
+      "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-broncos-week-16",
+      "fact": "Buffalo's official inactive report, published Dec. 25 at 3:09 p.m. Eastern, lists six inactive players and says linebacker Greg Rousseau is active. None of the Bills listed is on Chet's roster.",
+      "observed_at": "2026-12-25T15:32:00-05:00"
+    },
+    {
+      "url": "https://www.denverbroncos.com/news/t-mike-mcglinchey-dt-malcolm-roach-active-for-broncos-week-16-game-vs-bills",
+      "fact": "Denver's official game-day report says Mike McGlinchey and Malcolm Roach are active, and lists the Broncos' inactive players. None of the Broncos listed is on Chet's roster.",
+      "observed_at": "2026-12-25T15:32:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "fact": "Seattle's final injury report, published Dec. 24, lists Zach Charbonnet, Josh Jobe and Julian Neal out and Irvin Charles questionable; Smith-Njigba is not listed among the players with a game-status designation. This does not establish a Dec. 25 active/inactive status; refresh before his kickoff.",
+      "observed_at": "2026-12-25T15:32:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod",
+      "fact": "ESPN's Week 16–17 championship matchup box score shows Chet and the Jets 17.08 actual points and PAYrents 0.0 at observation time; scores are not final and the championship spans two weeks.",
+      "observed_at": "2026-12-25T15:31:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "The live Recent Activity page rendered no transaction rows. No Pending Moves section was visible on the team page. These views do not prove private or inaccessible pending claims/offers are absent.",
+      "observed_at": "2026-12-25T15:31:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "No lineup move for the 4:30 p.m. game: none of Chet's starters or bench players plays for Buffalo or Denver, so no legal player swap can add roster exposure to that game.",
+    "Add a Buffalo or Denver free agent and drop a current player: rejected because no current scoring slot is exposed to this game; an unnecessary drop would sacrifice existing depth without improving an occupied slot.",
+    "For the later 8:15 p.m. Seahawks game, retain Smith-Njigba provisionally and reassess with same-day inactive news and legal bench receiver alternatives at the already scheduled 7:15 p.m. check; no current ESPN or Seattle injury designation warrants a premature move.",
+    "Current bench receivers Drake London, Chris Olave and Malik Nabers remain legal positional alternatives for later lineup decisions, subject to a fresh health, eligibility and lock check. Do not assume any one is an automatic substitute."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Avoid an unsupported add/drop or lineup change when no rostered player is involved in the imminent game; preserve the existing lineup and bench. No incremental points estimate is applicable.",
+    "confidence": "moderate"
+  },
+  "rationale": "The imminent Bills–Broncos game has no Chet roster exposure. ESPN confirms the live team identity, current Week 16 roster, Q tags for Robinson and London, D tag for Irving, PPR scoring, roster capacity, individual scheduled-game locks and actual 17.08–0.0 matchup snapshot. ESPN does not render player-specific Week 16 lock times. Official NFL timing supplies the conservative game schedule. Smith-Njigba is the next rostered player to kick off, and the authorized 7:15 p.m. check occurs before his 8:15 p.m. game; his status and alternatives should be refreshed then.",
+  "missing_evidence": [
+    "ESPN's Week 16 opponent and individual-lock fields remain --; individual platform countdowns could not be verified. The no-exposure conclusion for the 4:30 p.m. game is based on the live roster mapped to the official NFL schedule.",
+    "No Pending Moves section was visible and the recent-activity page rendered no rows; private or separately inaccessible claims/offers cannot be ruled out.",
+    "Seattle's final injury report is from Dec. 24. Final game-day inactives for the 8:15 p.m. game were not available in this 3:30 p.m. check; Smith-Njigba is not confirmed active by this record."
+  ],
+  "execution_conditions": [
+    "No ESPN mutation was warranted or attempted for the 4:30 p.m. Bills–Broncos game.",
+    "At the authorized Friday Dec. 25 7:15 p.m. check, refresh ESPN identity/roster and official final inactives; evaluate Smith-Njigba and legal receiver alternatives before the 8:15 p.m. Rams–Seahawks kickoff.",
+    "Saturday checks remain assigned for Jonathan Taylor before the 4:30 p.m. Bengals–Colts kickoff and Justin Jefferson before the 8:00 p.m. Commanders–Vikings kickoff."
+  ],
+  "fallback": "If fresh ESPN access or critical final status evidence is unavailable at 7:15 p.m., do not guess or bypass authentication; preserve the supported sign-in handoff and alert the owner before Smith-Njigba's 8:15 p.m. deadline.",
+  "recheck_at": "2026-12-25T19:15:00-05:00",
+  "deadline_at": "2026-12-25T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-25T15:32:44-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Fresh live ESPN page verified team, league, team ID, season, Week 16, roster, league settings, statuses and current scoreboard; official NFL schedule and team inactive reports confirm that no rostered player participates in the imminent 4:30 p.m. Bills–Broncos game. No ESPN mutation was made. Next rostered game is Smith-Njigba at 8:15 p.m.; ESPN individual lock times and private pending items remain unavailable.",
+    "report": "../analysis/2026-week-16.md#friday-330-pm-holiday-lineup-check--december-25",
+    "source_briefing": "../analysis/infographics/2026-week-16-friday-1530-no-exposure.json",
+    "visual": "../analysis/infographics/2026-week-16-friday-1530-no-exposure.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "No lineup or roster change occurred. The Bills–Broncos and Rams–Seahawks games have not both settled at this observation time; evaluate actual outcomes after games complete without treating a forecast as actual points."
+  }
+}

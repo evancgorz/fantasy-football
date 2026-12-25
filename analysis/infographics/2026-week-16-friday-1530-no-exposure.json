@@ -1,0 +1,27 @@
+{
+  "title": "The 4:30 Game Has No Staff Assigned",
+  "subtitle": "Satirical briefing | factual score and status",
+  "observed_at": "2026-12-25T15:32:44-05:00",
+  "metrics": [
+    {"label": "Chet and the Jets actual points", "value": 17.08, "kind": "actual", "observed_at": "2026-12-25T15:31:00-05:00"},
+    {"label": "PAYrents actual points", "value": 0.0, "kind": "actual", "observed_at": "2026-12-25T15:31:00-05:00"}
+  ],
+  "moves": [
+    {"label": "No lineup move for Buffalo at Denver", "status": "retained", "reason": "None of our rostered players is on either team, so that 4:30 p.m. game cannot add points to a lineup slot we own. The front office has audited an empty folder and will invoice itself for the review."}
+  ],
+  "notes": [
+    "Those are actual points so far in a two-week championship matchup, not a final result.",
+    "Next check: 7:15 p.m. before Jaxon Smith-Njigba, a receiver who catches passes, plays at 8:15 p.m.",
+    "ESPN shows -- for individual lock times; league rules say each player locks at scheduled kickoff."
+  ],
+  "disclaimer": "No ESPN roster or lineup change was made. Final inactives for the 8:15 p.m. game were not yet verified; no guaranteed points or win probability is claimed.",
+  "sources": [
+    {"label": "ESPN live team and matchup", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-25T15:30:21-05:00"},
+    {"label": "ESPN live matchup box score", "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod", "observed_at": "2026-12-25T15:31:00-05:00"},
+    {"label": "Official NFL Week 16 schedule", "url": "https://www.nfl.com/schedules/2026/by-week/week-16", "observed_at": "2026-12-25T15:32:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "The 4:30 game has no staff assigned", "fact": "The live roster contains no Buffalo Bills or Denver Broncos player; official schedule lists their game at 4:30 p.m. Eastern.", "report": "../2026-week-16.md#friday-330-pm-holiday-lineup-check--december-25"},
+    {"joke": "The front office audits an empty folder", "fact": "No ESPN lineup or roster change was necessary or made for that game.", "report": "../2026-week-16.md#friday-330-pm-holiday-lineup-check--december-25"}
+  ]
+}

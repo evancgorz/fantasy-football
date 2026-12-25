@@ -1,5 +1,23 @@
 # Fantasy Football Decision Log
 
+### 2026-12-25 — Week 16 — Friday 3:30 PM holiday lineup check
+
+- **Observed at:** 3:30–3:33 p.m. Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **League/team/season:** `582597924` / `3` / `2026`; live ESPN verified Chet and the Jets, Week 16, 10–4 and first of four.
+- **Matchup state:** ESPN showed 17.08 actual points for Chet and the Jets versus PAYrents at 0.0 actual in the two-week championship; live, not final.
+- **Relevant roster state:** Current nine starters and seven bench players verified. ESPN marks Bijan Robinson and Drake London questionable, Bucky Irving doubtful; Jalen Hurts remains on IR. No Buffalo or Denver player is on our roster. ESPN's opponent/individual-lock fields still show `--`; league settings confirm individual scheduled-kickoff locks, nine starters, seven bench slots and one IR slot.
+- **Decision:** No lineup or roster move for the 4:30 p.m. Bills-at-Broncos game because there is no rostered player in that game. A free-agent add would require a drop without improving an occupied slot. Jaxon Smith-Njigba is the next rostered player scheduled, 8:15 p.m.; retain provisionally pending the scheduled 7:15 p.m. final-inactives check.
+- **Alternatives considered:** No legal existing-player swap adds Bills/Broncos exposure. Do not add/drop solely to chase a game with no rostered player; reassess Smith-Njigba and bench receivers with fresh evidence before his kickoff.
+- **Reasoning:** Official NFL schedule and team inactive reports confirm the 4:30 p.m. game; ESPN's live roster shows no BUF/DEN player. Seattle's Dec. 24 final report does not list Smith-Njigba with a designation, but this is not game-day active confirmation. Actual score is literal and not a final result.
+- **Rule or timing constraint:** Players lock individually at scheduled kickoff; ESPN player-specific lock fields are unavailable. Next authorized check 7:15 p.m. precedes Smith-Njigba's 8:15 p.m. kickoff. Saturday's 3:30 p.m. Taylor and 7 p.m. Jefferson checks precede their respective games.
+- **Action executed:** Read-only ESPN roster, score, settings, recent activity; checked official NFL schedule and Buffalo/Denver inactive lists. No ESPN mutation.
+- **Verification:** Live identity, Week 16, roster, scoring and lock rule verified. Recent Activity rendered no rows and no Pending Moves section was visible; private or inaccessible pending claims/offers are not confirmed absent. Structured record and sourced infographic: [decision](../decisions/2026-week-16-friday-1530-no-exposure.json) · [visual](../analysis/infographics/2026-week-16-friday-1530-no-exposure.png).
+- **Result:** No ESPN change; next action remains the authorized 7:15 p.m. refresh. No owner action required now.
+- **Git commit:** This entry is archived with the linked report, decision record and visual; commit hash is listed in the run result.
+- **GitHub push:** `origin/main` is verified against the final commit hash listed in the run result.
+- **Follow-up:** At 7:15 p.m. refresh ESPN and official inactives before 8:15 p.m.; Saturday runs cover Taylor and Jefferson.
+
 ### 2026-10-30 — Week8 — Thursday heartbeat arrived Friday; partial audit/access blocker
 
 Trigger10:45:47Z/Friday06:45EDTafterLoveThu20:15deadline;reponosavedThursdayaction. FreshESPNbrieflyverifiedLoveQB21.52complete/locked,Danielsbench22.8forecast,NabersbyeFLEX,actual21.52–11.80/livefinal131.5–108.8. NoquantifiedactualQBcostbeforeDanielsplays;noexpiredordersreplayed/noESPNmutation. getTabbrowser.usererrorresolvedtemporarilywithsupportedfreshiabtab2;laterhealthcardcallaborted/CUAremoved. NodefallbackwhenreturnedusedverifiedinstalledBrowser26.1027.30824trustedsetupandreportedlocalbrowserusedisabledinWorksettings. No securityworkaround/credentialaccess/login-requiredclaim;enablebrowserusebeforeSunday08AM/noonEST/13ESTdeadline. Newtabhandoffmarkunconfirmedafterwithdrawal,originaltabnotclosed. [Audit](../decisions/2026-week-08-delayed-thursday-audit.json) · [Sundayhandoff](../decisions/2026-week-08-sunday-lineup-recovery.json) · [visual](../analysis/infographics/2026-week-08-delayed-thursday.png). SourcesESPNteam/Week8boxscoreapprox06:48andtoolfailure06:50;causeoflatewakeunverified. Notifyownermeaningfulmissedcoverage/accessfailure;notroutineapprovalrequest. Archive/pushrepoonly.
