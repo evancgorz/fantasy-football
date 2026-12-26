@@ -1,5 +1,22 @@
 # Fantasy Football Decision Log
 
+### 2026-12-26 — Week 16 — Saturday 3:30 PM Jeanty over Taylor
+
+- **Observed:** Approximately 3:38 p.m. Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **Identity:** Live page verified Chet and the Jets, league 582597924, team 3, season 2026, Week 16.
+- **Matchup:** ESPN showed 52.4 actual points for Chet and the Jets and 34.34 for PAYrents in the live two-week championship; not final. The post-swap Week 16 box score projected 133.1 for Chet and the Jets and 135.9 for PAYrents; those forecasts are not points left or a win probability.
+- **Before the move:** Jonathan Taylor was the starting running back (17.6 forecast, 17.0 season average, no ESPN injury marker). Ashton Jeanty was benched (19.0 forecast, 16.2 season average, no ESPN injury marker). Sean Tucker was benched (17.9 forecast, 3.8 season average, last game 21.3); Bucky Irving was marked out.
+- **Decision:** Start Jeanty in the RB scoring slot and move Taylor to the bench before Bengals-Colts at 4:30 p.m. Eastern. No player was dropped.
+- **Reasoning:** Full point-per-reception scoring, Jeanty's modest ESPN forecast edge (19.0 vs 17.6), receiving role and higher Week 16 expert PPR ranking favored him. Taylor remains a strong alternative with a higher season average and support from current start advice. Tucker's replacement workload was considered, but it is a short sample despite Irving's absence. Forecasts are not guaranteed points; no win probability is claimed.
+- **Alternatives:** Keep Taylor (credible; higher season average, 17.0 vs 16.2); start Tucker (credible because of Irving's absence and 21 carries/93 yards/two touchdowns last week, but season average 3.8); acquire a free-agent back (no demonstrated upgrade sufficient to justify dropping roster depth). No acquisition, waiver, drop, injured-reserve or trade action.
+- **Rule and deadline:** Live settings confirm one point per reception and individual scheduled-kickoff locks. ESPN's player lock field showed `--`; official NFL schedule sets the conservative 4:30 p.m. deadline.
+- **Action executed:** Selected Jonathan Taylor to move, selected Ashton Jeanty as the eligible RB replacement, and ESPN displayed “Moves Saved - Jonathan Taylor to Bench, Ashton Jeanty to RB.”
+- **Verification:** Fresh authenticated reload verified Jeanty in the starting RB slot and Taylor on the bench. Current roster, actual matchup score and Week 16 were reread. No Pending Moves section was visible; inaccessible private items cannot be ruled out. [Decision](../decisions/2026-week-16-saturday-1530-jeanty-for-taylor.json) · [report](../analysis/2026-week-16.md#saturday-330-pm-holiday-lineup-check--december-26) · [visual](../analysis/infographics/2026-week-16-saturday-1530-jeanty-start.png).
+- **Result:** Lineup swap completed. The Week 16 matchup remains live; actual player outcomes are not yet known.
+- **Git commit/push:** The linked report, structured record, curated visual and this log entry are archived together; commit hash and remote verification are in the run result.
+- **Follow-up:** Saturday 7:00 p.m. Eastern check must refresh Justin Jefferson and legal receiver alternatives before the Vikings-Commanders 8:00 p.m. kickoff. ESPN's player-specific lock countdown remains unavailable.
+
 ### 2026-12-25 — Week 16 — Friday 7:15 PM Jaxon Smith-Njigba retain
 
 - **Observed at:** Approximately 7:16 p.m. Eastern (UTC-05:00).

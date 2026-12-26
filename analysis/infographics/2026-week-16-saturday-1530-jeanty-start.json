@@ -1,0 +1,33 @@
+{
+  "title": "The Front Office Reassigns Leg Department",
+  "subtitle": "Satirical briefing | forecast and status factual",
+  "observed_at": "2026-12-26T15:42:32-05:00",
+  "metrics": [
+    {"label": "Ashton Jeanty · Raiders runner/catcher", "value": 19.0, "kind": "projection", "observed_at": "2026-12-26T15:38:25-05:00"},
+    {"label": "Jonathan Taylor · Colts running back", "value": 17.6, "kind": "projection", "observed_at": "2026-12-26T15:38:25-05:00"},
+    {"label": "Sean Tucker · Buccaneers running back", "value": 17.9, "kind": "projection", "observed_at": "2026-12-26T15:38:25-05:00"}
+  ],
+  "moves": [
+    {
+      "label": "Start Jeanty; Taylor moves to the bench",
+      "status": "executed",
+      "reason": "Jeanty catches passes for Las Vegas and ESPN forecasts 19.0 points versus Taylor's 17.6 in our one-point-per-catch league. Taylor has the stronger season average, so this is a close, uncertain choice; the office has moved one player between folders and scheduled a memo about the folders."
+    }
+  ],
+  "notes": [
+    "Live actual score: Chet and the Jets 52.4, PAYrents 34.34; this two-week matchup is not final. ESPN full-Week 16 forecasts are 133.1 for Chet and the Jets and 135.9 for PAYrents; projections are not points already earned.",
+    "Jonathan Taylor is not on the Colts' inactive list. The matchup turns on projected role, not an injury panic.",
+    "Next check: 7:00 p.m. Eastern before Justin Jefferson, a Vikings pass-catcher, plays at 8:00 p.m."
+  ],
+  "disclaimer": "Forecasts are not actual points or guarantees. ESPN saved and reloaded Jeanty at RB and Taylor on the bench. No win probability is claimed.",
+  "sources": [
+    {"label": "ESPN live team, lineup and forecasts", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-26T15:38:25-05:00"},
+    {"label": "FantasyPros Week 16 PPR RB rankings", "url": "https://www.fantasypros.com/nfl/rankings/ppr-rb.php", "observed_at": "2026-12-26T15:36:00-05:00"},
+    {"label": "ESPN live matchup and opponent box score", "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod", "observed_at": "2026-12-26T15:42:32-05:00"},
+    {"label": "NFL Week 16 official schedule", "url": "https://www.nfl.com/schedules/2026/by-week/week-16", "observed_at": "2026-12-26T15:32:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "The front office reassigns the leg department and schedules a memo about the folders.", "fact": "ESPN saved the legal RB swap: Ashton Jeanty entered the scoring lineup and Jonathan Taylor moved to the bench; the decision was a close comparison rather than an injury emergency.", "report": "../2026-week-16.md#saturday-330-pm-holiday-lineup-check--december-26"},
+    {"joke": "The office moved one player between folders.", "fact": "The live ESPN team page confirmed Jeanty at RB and Taylor on the bench after reload; no player was added or dropped.", "report": "../2026-week-16.md#saturday-330-pm-holiday-lineup-check--december-26"}
+  ]
+}

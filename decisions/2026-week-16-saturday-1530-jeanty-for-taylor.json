@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-saturday-1530-jeanty-for-taylor",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-26T15:38:25-05:00",
+  "status": "executed",
+  "category": "lineup",
+  "summary": "Moved Ashton Jeanty from the bench into an RB scoring slot and Jonathan Taylor to the bench before the Bengals-Colts kickoff; ESPN saved the change and a fresh reload verified it.",
+  "responsible_automation": "2026-week-16-holiday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation authorizes timely, evidence-based lineup decisions without routine approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Live signed-in ESPN page identifies Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026 and Week 16. Before the move, Jonathan Taylor was a starting RB with no ESPN health marker, a 17.6 Week 16 forecast, a 17.0 season average and a 9.6 last-game score. Ashton Jeanty was a bench RB with no ESPN health marker, a 19.0 forecast, a 16.2 season average and a 22.5 last-game score. Sean Tucker was a bench RB with a 17.9 forecast, 3.8 season average and 21.3 last-game score; Bucky Irving was marked out. After the move ESPN displayed 'Moves Saved - Jonathan Taylor to Bench, Ashton Jeanty to RB'; a fresh team-page reload confirmed Jeanty in RB and Taylor on the bench. The live Week 16 matchup showed 52.4 actual points for Chet and the Jets and 34.34 for PAYrents; this two-week championship is not final. ESPN's Week 16 opponent and player-lock fields show --.",
+      "observed_at": "2026-12-26T15:38:25-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod",
+      "fact": "The live playoff box score shows PAYrents' Week 16 projected total at 135.9 and Chet and the Jets' post-swap Week 16 projected total at 133.1; the actual score remains 52.4-34.34. PAYrents' starters include Josh Allen, Jahmyr Gibbs, Jonah Coleman and Kenneth Walker III. These are lineup forecasts, not points left, actual results or a win probability.",
+      "observed_at": "2026-12-26T15:42:32-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live league settings confirm four-team head-to-head points, one point per reception, nine starting slots, seven bench slots plus one injured-reserve slot, and lineup changes that lock individually at scheduled kickoff. Lineup protection is off. ESPN did not display individual Week 16 lock countdowns.",
+      "observed_at": "2026-12-26T15:31:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "The live market showed relevant free-agent RB alternatives including Rhamondre Stevenson (questionable, 17.0 projection), Derrick Henry (15.4), Jaylen Warren (14.0), and Omarion Hampton (15.4). These forecasts are uncertain, a rostered player would have to be dropped, and none was acquired.",
+      "observed_at": "2026-12-26T15:32:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Recent Activity showed the team's prior completed roster transactions from Dec. 24 (Houston defense for Harold Fannin Jr.) and Dec. 23 (Sean Tucker for Jayden Daniels). No Pending Moves section was visible on the team page; this does not establish that private or separately inaccessible pending items are absent.",
+      "observed_at": "2026-12-26T15:33:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "The official schedule lists Bengals at Colts Saturday Dec. 26 at 4:30 p.m. Eastern, Commanders at Vikings at 8:00 p.m. Saturday, and Titans at Raiders Sunday at 4:05 p.m. Because ESPN's player-lock display is --, scheduled kickoff is the conservative deadline under the live league rule.",
+      "observed_at": "2026-12-26T15:32:00-05:00"
+    },
+    {
+      "url": "https://fantasy-www.nfl.com/news/week-16-saturday-inactives-cincinnati-bengals-at-indianapolis-colts-washington-commanders-at-minnesota-vikings",
+      "fact": "NFL.com published its Saturday inactives at 3:07 p.m. Eastern. The Bengals-Colts inactive list does not include Jonathan Taylor; it lists the Colts' five inactives and the Bengals' seven inactives, including RB Chase Brown. This is inactive-list evidence, not a guarantee of fantasy points.",
+      "observed_at": "2026-12-26T15:37:00-05:00"
+    },
+    {
+      "url": "https://www.colts.com/news/colts-announce-5-inactive-players-for-week-16-v-bengals",
+      "fact": "The Colts' official 3:02 p.m. announcement lists Shane Buechele, Easton Kilty, Wanya Morris, C.J. Ravenell and Justin Walley as inactive; Taylor is not among those five. The team had not assigned Taylor a game-status designation in the official Week 16 injury report.",
+      "observed_at": "2026-12-26T15:37:00-05:00"
+    },
+    {
+      "url": "https://www.raiders.com/news/raiders-titans-week-16-injury-report",
+      "fact": "The Raiders' official Friday Week 16 injury table lists player designations but not Ashton Jeanty; he has no listed game designation. ESPN also displayed no health marker for Jeanty.",
+      "observed_at": "2026-12-26T15:36:00-05:00"
+    },
+    {
+      "url": "https://www.fantasypros.com/nfl/rankings/ppr-rb.php",
+      "fact": "FantasyPros' Week 16 full-PPR expert rankings checked Dec. 26 placed Jeanty at RB6 (17.8 ranking-page projection), Taylor at RB9 (16.3) and Tucker at RB10 (16.1). These are independent forecasts/ranks, not actual or validated expected points for this league.",
+      "observed_at": "2026-12-26T15:36:00-05:00"
+    },
+    {
+      "url": "https://www.rotoballer.com/player-news/ashton-jeanty-a-strong-starting-candidate-in-week-16-vs-titans/2030762",
+      "fact": "RotoBaller's Dec. 25 Week 16 analysis reports Jeanty's prior game as 14 carries for 39 rushing yards plus four catches on five targets for 86 receiving yards and a touchdown; it describes his receiving work as a reason he is a strong PPR starting candidate. This is a one-game sample and expert analysis, not a guarantee.",
+      "observed_at": "2026-12-26T15:35:00-05:00"
+    },
+    {
+      "url": "https://www.rotoballer.com/player-news/jonathan-taylor-still-an-elite-rb1-for-week-16-despite-low-floor/2030735",
+      "fact": "RotoBaller's Dec. 25 analysis says Taylor has had six games above 90 rushing yards, received 13 targets across three games with Anthony Richardson at quarterback, and should remain in fantasy lineups; it also notes the Bengals are a solid run defense and Taylor struggled the prior week. This supports Taylor as a strong, close alternative, not an automatic sit.",
+      "observed_at": "2026-12-26T15:35:00-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/news/interception-totals-and-tight-end-production-by-the-numbers-week-16",
+      "fact": "Tampa Bay's Dec. 22 official preview says Tucker ran 21 times for 93 yards and two touchdowns in Week 15 and could again lead the backfield if Bucky Irving's absence continued. ESPN currently marked Irving out. Tucker's higher 21.3 last-game score and 17.9 forecast make him a credible alternative, but his ESPN season average was 3.8 and he was below Jeanty in the cited Week 16 PPR expert ranking.",
+      "observed_at": "2026-12-26T15:34:00-05:00"
+    },
+    {
+      "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season",
+      "fact": "Minnesota's final Week 16 injury report lists other players and gives Justin Jefferson no game designation. ESPN's live roster also showed no injury marker for Jefferson. The official 8:00 p.m. game-day inactive list was not available at this 3:38 p.m. observation; the authorized 7:00 p.m. check precedes kickoff.",
+      "observed_at": "2026-12-26T15:35:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Start Ashton Jeanty (selected): ESPN projected 19.0 versus Taylor's 17.6; FantasyPros' Week 16 full-PPR ranking-page projection and expert rank also placed Jeanty slightly above Taylor. Jeanty's recent receiving work and the PPR scoring rule support the choice. The 1.4 ESPN forecast gap is not a guaranteed or validated point gain.",
+    "Keep Jonathan Taylor in the starting RB slot: credible countercase. Taylor was healthy by available ESPN/team status, absent from the official inactive list, averaged 17.0 ESPN points this season versus Jeanty's 16.2, and RotoBaller still recommended starting him. Rejected only as this close Week 16 choice because Jeanty's current forecast, expert consensus rank and receiving role were modestly stronger for full PPR; this is not a claim Taylor is a poor player.",
+    "Start Sean Tucker: credible alternative because Bucky Irving is out, Tampa Bay reported Tucker's Week 15 lead workload (21 carries, 93 yards, two touchdowns), and ESPN projected Tucker at 17.9. Not chosen because the one-game replacement role and 3.8 ESPN season average leave greater uncertainty; FantasyPros ranked him below Jeanty for this week.",
+    "Acquire a free-agent RB such as Rhamondre Stevenson, Derrick Henry or Jaylen Warren: rejected because their ESPN forecasts were not a demonstrated upgrade over the available rostered options, Stevenson was questionable, and the full roster would require dropping useful depth. No add/drop or waiver request was made.",
+    "Keep the existing Taylor lineup unchanged: rejected after considering legal RB eligibility, full-PPR role, current health/inactives, ESPN forecasts, season averages, recent receiving usage and independent weekly rankings."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "ESPN's displayed 19.0 versus 17.6 forecast and an independent PPR ranking modestly favor Jeanty, while Taylor's higher season average and established role make this a close judgment. No precise expected-point gain, distribution or win probability is validated.",
+    "confidence": "moderate"
+  },
+  "rationale": "The team is in full point-per-reception scoring. Both RBs were legally available and showed no ESPN injury marker; Taylor was not among the Colts' official inactive players. The choice is close: Taylor has the higher season average and established workhorse credentials, while Jeanty has the higher live ESPN forecast, a higher Week 16 PPR expert rank, and a recent pass-catching profile that fits the scoring format. Tucker was also reviewed as a real alternative because Irving is out and Tucker had a large Week 15 workload; that single replacement start does not outweigh Jeanty's slightly stronger consensus and season-long scoring profile. With no validated distribution, the forecast gap is a tiebreaker rather than a promised gain. Starting Jeanty protects the PPR reception floor while preserving Taylor on the bench; the score is a live two-week championship snapshot, not a reason to claim a win probability.",
+  "missing_evidence": [
+    "ESPN did not display player-specific Week 16 opponent or lock countdowns; individual scheduled-kickoff locks were confirmed in league settings and official NFL times were used as conservative deadlines.",
+    "No validated, scoring-calibrated projection distribution was available; ESPN and FantasyPros forecasts/rankings are uncertain estimates.",
+    "ESPN showed no Pending Moves section and Recent Activity only exposed completed transactions; private or separately inaccessible pending items cannot be ruled out.",
+    "The official game-day inactive list for Justin Jefferson's 8:00 p.m. game was not yet available; recheck at the authorized 7:00 p.m. run.",
+    "A full routes/snaps/goal-line usage comparison was not rebuilt during this near-kickoff check; the decision used live ESPN season averages/projections plus directly sourced recent-role evidence."
+  ],
+  "execution_conditions": [
+    "The move was made before the Bengals-Colts scheduled 4:30 p.m. Eastern kickoff. ESPN confirmed the exact swap, and a fresh reload showed Jeanty in RB and Taylor on the bench.",
+    "No add/drop, waiver, injured-reserve, trade, budget or league-setting transaction was made.",
+    "At the authorized Saturday 7:00 p.m. run, refresh Jefferson's health/inactives and legal receiver alternatives before the 8:00 p.m. Vikings-Commanders kickoff; ESPN currently shows no Jefferson injury marker and the official final report gives no designation."
+  ],
+  "fallback": "Do not alter a player after his scheduled kickoff. If Jefferson is newly inactive or otherwise unavailable before 8:00 p.m., use fresh ESPN eligibility and official status evidence at the 7:00 p.m. run to select between legal receiver alternatives; do not assume Olave or Nabers is an automatic replacement.",
+  "recheck_at": "2026-12-26T19:00:00-05:00",
+  "deadline_at": "2026-12-26T16:30:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-26T15:38:25-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "ESPN displayed 'Moves Saved - Jonathan Taylor to Bench, Ashton Jeanty to RB'. A fresh authenticated reload verified team identity and Week 16, Ashton Jeanty in a starting RB slot, Jonathan Taylor on the bench, and the live actual matchup score 52.4-34.34. No player was dropped and no other transaction was made.",
+    "report": "../analysis/2026-week-16.md#saturday-330-pm-holiday-lineup-check--december-26",
+    "source_briefing": "../analysis/infographics/2026-week-16-saturday-1530-jeanty-start.json",
+    "visual": "../analysis/infographics/2026-week-16-saturday-1530-jeanty-start.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "The Week 16 games have not settled. Compare actual scoring and legal alternatives after the matchup finishes; do not treat projections or the current live score as final and do not rewrite the decision using hindsight."
+  }
+}
