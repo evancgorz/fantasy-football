@@ -1,5 +1,23 @@
 # Fantasy Football Decision Log
 
+### 2026-12-25 — Week 16 — Friday 7:15 PM Jaxon Smith-Njigba retain
+
+- **Observed at:** Approximately 7:16 p.m. Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **League/team/season:** `582597924` / `3` / `2026`; live ESPN verified Chet and the Jets, Week 16.
+- **Matchup state:** ESPN showed 25.2 actual points for Chet and the Jets and 23.24 for PAYrents; live two-week championship, not final.
+- **Relevant roster state:** Smith-Njigba was in a starting receiver slot, had no ESPN injury marker and a 20.0 forecast. Official Seahawks/Rams inactives did not list him. Rostered receiver alternatives were Olave (15.5), Nabers (15.0) and London (out, 0.0). Other ESPN-marked outs: Robinson and Irving. ESPN displayed `--` for player-specific lock fields; live league settings confirm individual scheduled-kickoff locks.
+- **Decision:** Retain Smith-Njigba before the Rams–Seahawks 8:15 p.m. kickoff. No lineup or roster change.
+- **Alternatives considered:** Olave and Nabers are legal receiver alternatives but have lower ESPN forecasts. London is marked out. Market receivers Tee Higgins (14.0) and Jameson Williams (13.1) were lower forecasts and would require a roster drop; neither justified a move.
+- **Reasoning:** Smith-Njigba had no game-status designation on Seattle's final report, was not on the official inactive list, had no ESPN injury marker, and led the evaluated receiver forecasts. Forecasts are not actual points or guaranteed gains.
+- **Rule or timing constraint:** Official NFL schedule supplies the conservative 8:15 p.m. deadline because ESPN's player-specific lock fields show `--`. Next authorized checks are Saturday 3:30 p.m. before Taylor's 4:30 game and 7:00 p.m. before Jefferson's 8:00 game.
+- **Action executed:** Read-only roster, matchup, league settings, player market and Recent Activity review; checked Seattle's final injury report, official inactives and NFL schedule. No ESPN mutation.
+- **Verification:** Fresh authenticated ESPN page verified identity, league, team, season, week, roster, statuses, projections and live matchup. Recent Activity showed no rows; no Pending Moves section was visible, so private/inaccessible pending state is not ruled out. [Decision](../decisions/2026-week-16-friday-1915-jsn-retain.json) · [report](../analysis/2026-week-16.md#friday-715-pm-holiday-lineup-check--december-25).
+- **Result:** Smith-Njigba remains in the starting receiver slot; no owner action required now.
+- **Git commit:** Archived with this run's report and structured record; hash is reported in the run result.
+- **GitHub push:** `origin/main` is verified against the final commit hash reported in the run result.
+- **Follow-up:** Saturday 3:30 p.m. and 7:00 p.m. Eastern checks refresh Taylor, Jefferson, current health, legal alternatives and locks.
+
 ### 2026-12-25 — Week 16 — Friday 3:30 PM holiday lineup check
 
 - **Observed at:** 3:30–3:33 p.m. Eastern (UTC-05:00).

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-friday-1915-jsn-retain",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-25T19:16:45-05:00",
+  "status": "monitoring",
+  "category": "lineup review",
+  "summary": "Retained Jaxon Smith-Njigba in a starting receiver slot before Seattle's 8:15 p.m. Eastern kickoff; no ESPN change.",
+  "responsible_automation": "2026-week-16-holiday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation; current policy authorizes timely lineup choices without routine approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Fresh authenticated ESPN page identifies Chet and the Jets in Gorczynski Family League, league 582597924, team 3, season 2026, Week 16, 10-4 and first of four. The live matchup shows Chet 25.2 actual points and PAYrents 23.24 actual points; this two-week championship is not final. Jaxon Smith-Njigba is in a starting WR slot, has no ESPN injury marker, and ESPN projects 20.0. Current bench receivers are Drake London (O, 0.0 projection), Chris Olave (15.5) and Malik Nabers (15.0). Other current starters are Jordan Love, Bijan Robinson (O), Jonathan Taylor, Justin Jefferson, Trey McBride, Tony Pollard, Houston D/ST and Jason Sanders; bench also has Ashton Jeanty, Bucky Irving (O), Pittsburgh D/ST and Sean Tucker; Jalen Hurts remains on IR. ESPN's Week 16 opponent/individual-lock fields show --.",
+      "observed_at": "2026-12-25T19:16:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live league settings confirm head-to-head points with one point per reception; nine starters, seven bench slots plus one IR slot; lineup changes lock individually at scheduled game time; lineup protection is off.",
+      "observed_at": "2026-12-25T19:16:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Live ESPN player market lists free-agent receiver Tee Higgins with a 14.0 projection; other receiver listings include free-agent Jameson Williams at 13.1. These are uncertain forecasts. A roster add requires a drop and does not improve on the current 20.0 Smith-Njigba projection.",
+      "observed_at": "2026-12-25T19:16:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "The authenticated Recent Activity page rendered no transaction rows. The team page displayed no Pending Moves section; inaccessible or private pending items cannot be ruled out.",
+      "observed_at": "2026-12-25T19:16:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader",
+      "fact": "Official NFL schedule lists Rams at Seahawks Friday December 25 at 8:15 p.m. Eastern, Bengals at Colts Saturday December 26 at 4:30 p.m., and Commanders at Vikings Saturday at 8:00 p.m. ESPN's individual player-lock field is unavailable, so these official kickoff times are the conservative deadlines. Taylor and Jefferson are the next rostered players to lock, before the next Saturday checks at 3:30 p.m. and 7:00 p.m. respectively.",
+      "observed_at": "2026-12-25T19:16:00-05:00"
+    },
+    {
+      "url": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "fact": "Seattle's final practice report says all players other than the listed designations are good to go; Smith-Njigba is not listed with a game-status designation. It lists Zach Charbonnet, Josh Jobe and Julian Neal out and Irvin Charles questionable.",
+      "observed_at": "2026-12-25T19:16:00-05:00"
+    },
+    {
+      "url": "https://fantasy-www.nfl.com/news/week-16-christmas-inactives-green-bay-packers-at-chicago-bears-buffalo-bills-at-denver-broncos-los-angeles-rams-at-seattle-seahawks",
+      "fact": "The official Friday game-day inactive list names the Rams' and Seahawks' inactives; Jaxon Smith-Njigba is not listed as inactive. The Seahawks list includes Irvin Charles, Zach Charbonnet, Joshua Jobe and others, but not Smith-Njigba.",
+      "observed_at": "2026-12-25T19:16:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Retain Smith-Njigba in the starting receiver slot (selected): ESPN shows no injury marker and projects 20.0; Seattle's final report has no designation for him and the official inactive list does not include him.",
+    "Use Chris Olave, already rostered and receiver-eligible: ESPN projects 15.5. He is a legal alternative but the current evidence does not support replacing the active, unlisted-as-inactive Smith-Njigba with the lower ESPN forecast.",
+    "Use Malik Nabers, already rostered and receiver-eligible: ESPN projects 15.0 and his Giants game is Monday, not tonight. He remains a later legal alternative, subject to a fresh check before his individual lock.",
+    "Use Drake London: ESPN currently marks him O and projects 0.0; not a viable replacement for tonight.",
+    "Acquire free-agent Tee Higgins (14.0 projection) or Jameson Williams (13.1): neither provides a demonstrated upgrade over Smith-Njigba, and either acquisition would require a roster drop. Rejected."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Retaining the confirmed available starter preserves the strongest live ESPN forecast among the evaluated receiver alternatives and avoids an unsupported roster or lineup change. Forecasts are not validated expected-point differences; no precise benefit is claimed.",
+    "confidence": "moderate"
+  },
+  "rationale": "The current signed-in ESPN roster confirms Smith-Njigba in a starting receiver slot with no injury marker and a 20.0 forecast. Seattle's final report lists no game-status designation for him, and the official game-day inactive list does not name him. The nearest rostered receiver alternatives, Olave and Nabers, have lower ESPN forecasts (15.5 and 15.0); London is marked out. Available free-agent receiver forecasts reviewed are also lower and would require a drop. Keep Smith-Njigba for the imminent game; do not confuse a forecast with actual points or claim a guaranteed gain.",
+  "missing_evidence": [
+    "ESPN does not display Week 16 player-specific opponent or countdown/lock fields; official NFL scheduled kickoff times are used as conservative deadlines.",
+    "Recent Activity rendered no rows and no Pending Moves section was visible; private or inaccessible pending items cannot be ruled out.",
+    "No exact workload or league-specific projection distribution was validated during this near-kickoff check; ESPN projections are uncertain forecasts."
+  ],
+  "execution_conditions": [
+    "No ESPN lineup or roster mutation was justified or attempted; Smith-Njigba remained in the starting receiver slot.",
+    "Do not make a retroactive change after the 8:15 p.m. Eastern kickoff.",
+    "The next authorized checks are Saturday December 26 at 3:30 p.m. Eastern before Jonathan Taylor's 4:30 p.m. game and 7:00 p.m. before Justin Jefferson's 8:00 p.m. game."
+  ],
+  "fallback": "If a new official status change appears before kickoff, reassess while ESPN still permits a legal lineup change; do not assume editability after scheduled kickoff. No login bypass or credential handling is permitted.",
+  "recheck_at": "2026-12-26T15:30:00-05:00",
+  "deadline_at": "2026-12-25T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-25T19:16:45-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Fresh live authenticated ESPN page verified Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026, Week 16, current roster, ESPN statuses/projections and the 25.2–23.24 live matchup snapshot. League settings verified individual scheduled-game locks. The official Seahawks/Rams inactive list does not include Smith-Njigba. The existing starting receiver lineup was retained; no ESPN mutation occurred.",
+    "report": "../analysis/2026-week-16.md#friday-715-pm-holiday-lineup-check--december-25"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "Retained Smith-Njigba before his scheduled kickoff based on live roster, active status and legal alternatives. Review actual scoring and alternatives after the game settles; do not treat the forecast as actual points or use hindsight to rewrite the decision-time rationale."
+  }
+}
