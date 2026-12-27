@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-sunday-1200-retain",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-27T12:01:15-05:00",
+  "status": "retained",
+  "category": "lineup review",
+  "summary": "Refreshed the 1:00 p.m. Eastern starters and legal alternatives before kickoff. Retained Sean Tucker, Trey McBride and Jason Sanders; no further lineup or roster move was justified.",
+  "responsible_automation": "sunday-early-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation authorizes timely, evidence-based lineup decisions without routine approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Fresh authenticated ESPN team page verified Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026 and Week 16. Live matchup: 64.3 actual points for Chet and the Jets to 34.34 for PAYrents, not final. Starting lineup: Jordan Love, Ashton Jeanty, Sean Tucker, Jaxon Smith-Njigba, Justin Jefferson, Trey McBride, Tony Pollard, Houston D/ST and Jason Sanders. Bench: Bijan Robinson (O, 0.0), Jonathan Taylor, Drake London (O, 0.0), Chris Olave, Bucky Irving (O, 0.0), Malik Nabers and Pittsburgh D/ST; Jalen Hurts is on IR. Relevant ESPN forecasts: Tucker 17.9, McBride 14.6, Pollard 22.1, Olave 15.4 and Sanders 12.7. ESPN's player-specific opponent/lock fields show --; live league settings confirm individual scheduled-kickoff locks.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live rules confirm four-team head-to-head points with one point per reception, nine starters, seven bench positions plus one injured-reserve position, and lineup changes locking individually at scheduled game time. Lineup protection is off.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "The live ESPN market showed Derrick Henry available as a free agent at 15.4, Jaylen Warren at 14.1, Omarion Hampton at 14.1, Isaiah Likely at 13.9, and kicker Cam Little at 11.4. Each forecast is uncertain; adding a player requires releasing a rostered player. Other listed players marked WA (Wed) were not treated as immediate free agents.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Recent Activity showed the team's latest completed transactions on Dec. 23 and Dec. 24 and no newer team transaction. The team page displayed no Pending Moves section. This does not rule out private or otherwise inaccessible pending items.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://fantasy-www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+      "fact": "NFL.com's official Sunday inactive list, published Dec. 27 at 11:41 a.m. Eastern, lists Bucky Irving, Bijan Robinson and Drake London among the inactive players. It does not list Sean Tucker, Trey McBride, Chris Olave, Jason Sanders or the Steelers D/ST's team. Tucker, McBride, Olave and Sanders therefore had no reported game-day inactive designation at observation time; absence from the list is not a guarantee of workload or fantasy points.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/news/bucs-falcons-inactives-alex-anzalone-overcomes-ankle-injury-again",
+      "fact": "Tampa Bay's official game-day report confirms Bucky Irving inactive for a second straight week and lists the Buccaneers' inactives; Sean Tucker is not among them. Tucker is available for the 1:00 p.m. game as of the team's published list.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/news/injury-report-week-16-vs-saints",
+      "fact": "Arizona's official final Week 16 injury report lists other players with game designations and does not assign Trey McBride an injury status. The official NFL game-day inactive list also does not list McBride.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-16-vs-patriots-friday-12-25-2026",
+      "fact": "The Jets' final injury report does not list kicker Jason Sanders as injured, and the official NFL inactive list does not list him. These sources show no reported game-day availability problem at observation time.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
+      "fact": "ESPN fantasy analyst Mike Clay's Dec. 26 Week 16 update projected Sean Tucker at 17.9, Trey McBride at 14.6, Chris Olave at 15.5 and Tony Pollard at 22.1. It reported Tucker's Week 15 use as 39 snaps, 21 carries, 13 routes and two targets; he had 93 rushing yards and two touchdowns, all on the ground. McBride had 11 targets in the prior game. Olave and McBride were listed as Week 16 lineup locks. Forecasts and recent workload are evidence, not guarantees.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://www.fantasylife.com/articles/fantasy/week-16-fantasy-football-weather-injuries-coachspeak-news",
+      "fact": "Fantasy Life's Dec. 26 update reports Chris Olave had 250 receiving yards on 10 catches over the prior two games with Spencer Rattler and recommends him as a high-end WR2. It describes Tony Pollard as a high-end RB1 after 37, 18 and 25 carries over the prior three games, including 143 rushing yards in Week 15. Its forecasters expected a strong Sean Tucker role while Irving remained out and a continuing heavy Pollard workload. This is expert analysis, not an official guarantee.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/news/bucs-release-week-16-depth-chart-keionte-scott-role-continues-to-grow",
+      "fact": "Tampa Bay's official Week 16 depth-chart article says Tucker played 59% of offensive snaps and led the team with 21 carries for 93 yards and two touchdowns in Week 15 while Irving was absent. This is a one-game replacement-role sample, not proof of Sunday's exact workload.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "ESPN's live team page shows Bijan Robinson, Drake London and Bucky Irving on the bench with O status and 0.0 forecasts; they were also on the official inactive list. Taylor and the two starting receivers had already played in earlier Week 16 games. Houston D/ST already played Thursday and is locked under the league's individual scheduled-game rule; the Pittsburgh D/ST on the bench cannot replace it in the already-locked scoring slot.",
+      "observed_at": "2026-12-27T12:01:15-05:00"
+    }
+  ],
+  "alternatives": [
+    "Retain Sean Tucker at RB for the already-benched, officially inactive Bijan Robinson (selected). Tucker is not listed inactive, has a 17.9 ESPN forecast, and Tampa Bay's and ESPN's reports document a large Week 15 workload with Bucky Irving again out. His 3.8 ESPN season average and one-game lead-back sample are substantial uncertainty.",
+    "Replace Tucker with an available free-agent running back: rejected. ESPN listed Henry at 15.4, Warren at 14.1 and Hampton at 14.1; all forecasts are lower than Tucker's 17.9, and an acquisition would require dropping rostered depth without better current-role evidence.",
+    "Retain Trey McBride at tight end (selected). He is not on the official inactive list, has no game designation on Arizona's final report and had 11 targets in the prior game. Available free-agent Likely was forecast at 13.9 versus McBride at 14.6; no evidence supports a drop or swap.",
+    "Retain Jason Sanders at kicker (selected). The official Jets injury report and NFL inactive list show no reported availability issue; ESPN projects 12.7 versus available free-agent Cam Little at 11.4. No kicker move is justified.",
+    "Move Chris Olave from the bench to FLEX for Tony Pollard before Olave's 1:00 p.m. kickoff: considered and rejected. Olave is active by omission from the official inactive list, has strong recent receiving results (250 yards on 10 catches in two games) and expert support; Pollard's 22.1 ESPN forecast is materially above Olave's 15.4, and current independent analysis supports Pollard's heavy workload and high-end RB1 role (37, 18 and 25 carries over three games, 143 yards last game). Keep Pollard in FLEX; do not mistake Olave's good outlook for a proven upgrade.",
+    "Use Olave instead of Tucker or Jeanty in a running-back slot: illegal, because receiver Olave is not eligible at RB. To put Olave in FLEX would require benching one of the three active running backs; the resulting lineup is not supported by the current forecasts or role evidence.",
+    "Replace Houston D/ST with bench Pittsburgh D/ST: not legally available because Houston already played Thursday and the individual player lock has passed. The slot cannot be changed retroactively.",
+    "No further change (selected): all relevant 1:00 p.m. starters remained listed in the scoring lineup and were not on the official inactive list; the only rostered inactive players were safely on the bench. ESPN showed no visible pending moves, although inaccessible pending items cannot be ruled out."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "The review protects the lineup from an inactive zero while keeping the verified, role-supported starters. Pollard has the stronger forecast and workload case than the legal Olave FLEX alternative. ESPN projections and recent-game workload are uncertain; no precise gain or win probability is validated.",
+    "confidence": "moderate"
+  },
+  "rationale": "The 8:00 a.m. action had already replaced official-out Bijan Robinson with Sean Tucker. At the noon refresh, NFL.com and Tampa Bay's official list showed Tucker available; Arizona's Trey McBride and the Jets' Jason Sanders had no reported game-day inactive status. The remaining official outs—Robinson, London and Irving—were on the bench. McBride's 11 recent targets and ESPN's 14.6 forecast support retaining him over free-agent Isaiah Likely (13.9); Sanders' 12.7 forecast exceeds available Cam Little (11.4). Chris Olave is a meaningful early-game alternative for the flexible slot, with excellent recent receiving production, but Pollard's 22.1 forecast, sustained carries and 143-yard prior game provide the stronger evidence-adjusted case. Houston D/ST is already locked after its Thursday game, so Pittsburgh cannot replace it. No lineup or roster mutation was warranted.",
+  "missing_evidence": [
+    "ESPN's Week 16 player-specific opponent and lock fields display --. Live league rules confirm individual scheduled-game locks; official 1:00 p.m. Eastern kickoff is the conservative deadline.",
+    "No Pending Moves section was visible on the team page and Recent Activity showed no newer transaction than Dec. 24; private or otherwise inaccessible pending items cannot be ruled out.",
+    "Official inactive lists were checked at approximately 12:01 p.m.; they establish no listed inactive for Tucker, McBride, Olave or Sanders at observation time, not guaranteed role, health for the entire game, or fantasy score.",
+    "Tucker's recent workload is one replacement start; his 3.8 ESPN season average warns against treating that workload as permanent. Full current snap/route data for every bench option was not independently re-audited near kickoff.",
+    "Olave and Pollard projections are uncertain estimates; no scoring-calibrated distribution or matchup win probability is available."
+  ],
+  "execution_conditions": [
+    "No ESPN transaction or lineup change was made. Live ESPN confirmed the current team, Week 16, lineup, matchup and forecasts; official inactive lists and team reports were refreshed before the 1:00 p.m. Eastern kickoff.",
+    "Retain Tucker, McBride and Sanders in their current starting slots through their individual deadlines absent new official information while a legal change is still possible.",
+    "Do not attempt a retroactive change to any player after scheduled kickoff. Houston D/ST's Thursday lock has passed.",
+    "The next scheduled lineup check is Sunday Dec. 27 at 3:00 p.m. Eastern, before the 4:05 p.m. Titans-Raiders game; refresh Pollard, Jeanty, other late players and live ESPN locks then."
+  ],
+  "fallback": "If a new official inactive designation appears before the 1:00 p.m. game, refresh ESPN eligibility and choose the strongest legal replacement before that player's scheduled kickoff. No change should be attempted after a player's individual lock.",
+  "recheck_at": "2026-12-27T15:00:00-05:00",
+  "deadline_at": "2026-12-27T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-27T12:01:15-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Authenticated live ESPN verified Chet and the Jets, league 582597924, team 3, season 2026, Week 16, current 64.3-34.34 live championship score, lineup, market and scoring/lock rules. Tucker, McBride and Sanders remained starters; Olave remained on the bench; the prior Tucker-for-Robinson swap persisted. Official 11:41 a.m. NFL inactives and team reports showed Robinson, London and Irving out on the bench and did not list Tucker, McBride, Olave or Sanders. ESPN Recent Activity showed no newer team transaction after Dec. 24 and no Pending Moves section was visible. No ESPN mutation occurred.",
+    "report": "../analysis/2026-week-16.md#sunday-noon-inactive-check--december-27"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "The 1:00 p.m. games had not started at the decision time. Compare actual scoring and legal alternatives only after games settle; do not treat projections or the live matchup snapshot as final or rewrite the decision using hindsight."
+  }
+}

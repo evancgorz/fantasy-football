@@ -1,5 +1,20 @@
 # Fantasy Football Decision Log
 
+### 2026-12-27 — Week 16 — Sunday noon inactive check and retain
+
+- **Observed at:** Approximately 12:01 p.m. Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **League/team/season:** `582597924` / `3` / `2026`; authenticated ESPN verified Chet and the Jets, Week 16.
+- **Matchup state:** 64.3 actual points for Chet and the Jets to 34.34 for PAYrents in the live two-week championship; not final.
+- **Relevant roster:** Starters include Tucker at running back, McBride at tight end, Pollard in the flexible slot and Sanders at kicker; Olave is a bench receiver. Robinson, London and Irving are benched and officially inactive. Houston defense already played Thursday and is locked. League uses one point per reception and individual scheduled-kickoff locks.
+- **Decision:** Retain Tucker, McBride, Pollard and Sanders; no ESPN lineup or roster mutation. Do not move Olave into the flexible slot for Pollard.
+- **Alternatives considered:** Tucker over officially inactive Robinson; free-agent Henry (15.4), Warren (14.1) and Hampton (14.1) over Tucker (17.9); Likely (13.9) over McBride (14.6); Little (11.4) over Sanders (12.7); Olave (15.4) over Pollard (22.1). The free-agent options either forecast lower or require a drop. Olave had strong recent receiving results, but Pollard's forecast and workload evidence support keeping him in the flexible spot. Pittsburgh defense cannot replace Houston after Houston's Thursday lock.
+- **Reasoning:** The 11:41 a.m. NFL inactive list and team reports show Tucker, McBride, Olave and Sanders are not listed inactive; Robinson, London and Irving are out but safely benched. ESPN's current lineups and projections, recent workload and PPR role evidence favor keeping the current starters. Forecasts are uncertain, and no exact point gain or win probability is claimed.
+- **Action executed:** Read-only live ESPN roster, market, settings and Recent Activity review; checked official Week 16 inactives, team injury reports and current workload analysis. No ESPN mutation.
+- **Verification:** Fresh ESPN team/settings pages confirmed identity, Week 16, 64.3–34.34 live score, lineup, scoring and individual locks. Recent Activity showed no newer team transaction after Dec. 24 and no Pending Moves section was visible; inaccessible pending items cannot be ruled out. [Decision](../decisions/2026-week-16-sunday-1200-retain.json) · [report](../analysis/2026-week-16.md#sunday-noon-inactive-check--december-27).
+- **Result:** All 1:00 p.m. starters reviewed before their deadline; no change justified. Next check Sunday 3:00 p.m. Eastern before the 4:05 p.m. games. No owner action needed now.
+- **Git commit/push:** This decision log, structured record and report are committed to `main` and pushed to `origin/main`; hash and remote verification are reported in the run result.
+
 ### 2026-12-27 — Week 16 — Sunday 8 AM Sean Tucker for Bijan Robinson
 
 - **Observed at:** Approximately 8:03 a.m. Eastern (UTC-05:00).
