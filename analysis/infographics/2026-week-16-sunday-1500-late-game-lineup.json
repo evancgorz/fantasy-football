@@ -1,0 +1,31 @@
+{
+  "title": "The Front Office Keeps Its Hands to Itself",
+  "subtitle": "Satirical briefing | live scores and status factual",
+  "observed_at": "2026-12-27T15:04:36-05:00",
+  "metrics": [
+    {"label": "Chet and the Jets · live Week 16 actual", "value": 90.7, "kind": "actual", "observed_at": "2026-12-27T15:04:36-05:00"},
+    {"label": "PAYrents · live Week 16 actual", "value": 49.24, "kind": "actual", "observed_at": "2026-12-27T15:04:36-05:00"}
+  ],
+  "moves": [
+    {
+      "label": "Keep Jeanty at running back and Pollard in FLEX",
+      "status": "retained",
+      "reason": "Neither appears on the official inactive lists; both are running backs with 4:05 p.m. games. ESPN forecasts Pollard at 22.1 and Monday receiver Malik Nabers at 15.0; projections are forecasts, not points. The office declines to pay a roster spot for a worse forecast, then congratulates itself for not touching anything."
+    }
+  ],
+  "notes": [
+    "Jeanty and Pollard carry the ball for Las Vegas and Tennessee. Their scheduled 4:05 p.m. kickoff is the lineup-change deadline.",
+    "Current actual score: 90.7 to 49.24. The two-week championship continues; this is not a final result.",
+    "No rostered Sunday-night player; next check Sunday 7 p.m. Eastern. Recheck Monday receiver Nabers before his 8:15 p.m. Eastern kickoff."
+  ],
+  "disclaimer": "ESPN's box-score counters conflict with the future NFL schedule; individual ESPN lock fields are blank. Use scheduled kickoff, not projections, as the lock deadline.",
+  "sources": [
+    {"label": "ESPN live Week 16 roster, score and projections", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-27T15:04:36-05:00"},
+    {"label": "NFL official Week 16 schedule", "url": "https://www.nfl.com/schedules/2026/by-week/week-16", "observed_at": "2026-12-27T15:03:00-05:00"},
+    {"label": "Titans and Raiders official inactives", "url": "https://www.tennesseetitans.com/news/game-inactives-week-16-titans-at-raiders", "observed_at": "2026-12-27T15:04:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "The office declines to pay a roster spot for a worse forecast, then congratulates itself for not touching anything.", "fact": "ESPN forecasts Pollard at 22.1, Nabers at 15.0; no roster addition or lineup change was justified.", "report": "../2026-week-16.md#sunday-3-pm-afternoon-lineup-check--december-27"},
+    {"joke": "The Front Office Keeps Its Hands to Itself.", "fact": "The starting lineup is retained before the 4:05 p.m. lock; Jeanty and Pollard are listed active by omission from official inactive lists.", "report": "../2026-week-16.md#sunday-3-pm-afternoon-lineup-check--december-27"}
+  ]
+}

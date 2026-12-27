@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-sunday-1500-late-game-lineup",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-27T15:04:36-05:00",
+  "status": "retained",
+  "category": "lineup review",
+  "summary": "Retained Ashton Jeanty at running back and Tony Pollard in FLEX before the 4:05 p.m. Titans-Raiders kickoff. No lineup or roster move was justified.",
+  "responsible_automation": "sunday-late-game-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation authorizes timely, evidence-based lineup decisions without routine approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Fresh authenticated ESPN page verified Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026 and NFL Week 16. The current matchup showed 90.7 actual points for Chet and the Jets and 49.24 for PAYrents at 3:04 p.m. Eastern; the two-week championship spans Weeks 16-17 and is not final. The current starters remain Jordan Love, Ashton Jeanty, Sean Tucker, Jaxon Smith-Njigba, Justin Jefferson, Trey McBride, Tony Pollard, Houston D/ST and Jason Sanders. ESPN showed no injury marker for Jeanty or Pollard. ESPN projections: Jeanty 19.0, Pollard 22.1, bench Malik Nabers 15.0. ESPN's player opponent and lock fields show --; move controls are visible for Jeanty, Pollard and Nabers.",
+      "observed_at": "2026-12-27T15:04:36-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod",
+      "fact": "Fresh Week 16 box-score header showed Chet and the Jets 90.7 and PAYrents 49.24 actual points. It also displayed zero players currently playing and zero yet to play, which conflicts with the official future Titans-Raiders kickoff and rostered Monday Giants-Lions game. The box-score player FPTS cells did not provide individual current fantasy totals in the rendered view; use the live matchup score as a snapshot and the official schedule for future locks.",
+      "observed_at": "2026-12-27T15:04:30-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live ESPN rules confirm four-team head-to-head points, one point per reception, nine starters, seven bench slots plus one injured-reserve slot, and lineup changes lock individually at scheduled game time. Lineup protection is off.",
+      "observed_at": "2026-12-27T15:04:30-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "Official NFL schedule lists Titans at Raiders Sunday December 27 at 4:05 p.m. Eastern, Jaguars at Cowboys Sunday at 8:20 p.m. Eastern, and Giants at Lions Monday December 28 at 8:15 p.m. Eastern. Jeanty and Pollard are in the 4:05 p.m. game; Nabers is on the bench for Monday's game, and no player from Chet's roster is on the Sunday-night teams. ESPN's per-player lock timestamps are blank, so scheduled kickoff is the conservative lock deadline.",
+      "observed_at": "2026-12-27T15:03:00-05:00"
+    },
+    {
+      "url": "https://www.raiders.com/news/las-vegas-raiders-week-16-inactives-vs-tennessee-titans",
+      "fact": "The Raiders' official Week 16 inactive list does not include Ashton Jeanty. It lists Dont'e Thornton Jr., Jeremy Chinn, Darrell Luter, Michael Mayer, JJ Pegues, Maxx Crosby and Thomas Booker IV as inactive.",
+      "observed_at": "2026-12-27T15:04:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/news/game-inactives-week-16-titans-at-raiders",
+      "fact": "Tennessee's official Week 16 inactive list does not include Tony Pollard. The Titans list Carnell Tate, Corey Thornton, Truman Jones, Chandler Zavala, Brandon Crenshaw-Dickson, John Franklin-Myers and DeMonte Capehart as inactive.",
+      "observed_at": "2026-12-27T15:04:00-05:00"
+    },
+    {
+      "url": "https://www.tennesseetitans.com/news/week-16-injury-report-titans-at-raiders",
+      "fact": "Tennessee's final Week 16 practice report lists Pollard as full participation Friday after a Thursday non-injury-related rest absence; he has no game-status designation. This is the team's final practice-report evidence, not a guarantee of workload.",
+      "observed_at": "2026-12-27T15:04:00-05:00"
+    },
+    {
+      "url": "https://www.fantasylife.com/articles/fantasy/week-16-fantasy-football-rankings-upgrades-downgrades",
+      "fact": "Fantasy Life's Week 16 analysis upgrades both players. It describes Pollard's season role as 14.5 fantasy points per game, 1,309 yards and nine touchdowns on 263 carries plus 47 targets, with a 74% snap rate. Since Week 10, it describes Jeanty at 15.4 fantasy points per game, 549 yards and two touchdowns on 65 carries plus 29 targets, with a 72% snap rate. These are sourced season/recent-role summaries, not a live Sunday workload or guaranteed output.",
+      "observed_at": "2026-12-27T15:03:00-05:00"
+    },
+    {
+      "url": "https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-16-2026/2029640",
+      "fact": "Week 16 matchup advice calls Pollard a high-end running back against Las Vegas and describes Nabers as a high-end receiver for Monday night. This supports comparing them as a legal flexible-slot choice; it is expert opinion, not a guarantee.",
+      "observed_at": "2026-12-27T15:03:00-05:00"
+    },
+    {
+      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-lions",
+      "fact": "The Giants' official Week 16 injury report from December 26 does not list Malik Nabers with an injury designation. Monday game-day inactives were not yet available at this observation; ESPN showed Nabers without an injury marker.",
+      "observed_at": "2026-12-27T15:03:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "ESPN's live market displayed free-agent receiver examples Jameson Williams (14.4 forecast), Jakobi Meyers (11.5) and Josh Downs (8.5). Each was below the current Pollard forecast of 22.1; an addition would require releasing a rostered player. Forecasts are not actual points and no market add was attempted.",
+      "observed_at": "2026-12-27T15:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Recent Activity showed the team's last listed completed transactions on December 23-24. No Pending Moves section was visible on the team page; private or separately inaccessible pending items cannot be ruled out.",
+      "observed_at": "2026-12-27T15:00:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Retain Jeanty at running back and Pollard in FLEX (selected). Both have 4:05 p.m. games, are absent from their clubs' official inactive lists, and have well-supported roles. ESPN forecasts Jeanty at 19.0 and Pollard at 22.1; forecasts are uncertain.",
+    "Replace Pollard in FLEX with Malik Nabers: legal before Pollard's scheduled kickoff, since Nabers is an eligible receiver who plays Monday at 8:15 p.m. ESPN forecasts Nabers at 15.0 versus Pollard at 22.1. Nabers has no ESPN injury marker and no designation on the Giants' final report, but Monday inactives are pending. The evidence does not support benching Pollard for the lower forecast.",
+    "Move Pollard and Jeanty between the running-back and FLEX slots: both are running backs and both already start; this would not improve the selected players or points expectation.",
+    "Use Jonathan Taylor or Sean Tucker for Jeanty: Taylor's Saturday game has locked, and Tucker's Sunday 1:00 p.m. game has started; neither is a legal replacement now. Bijan Robinson and Bucky Irving are officially out and on the bench.",
+    "Add a free-agent receiver instead of Pollard: ESPN listed Jameson Williams at 14.4, Jakobi Meyers at 11.5 and Josh Downs at 8.5. These forecasts are below Pollard's 22.1; an add requires dropping a rostered player and is not a demonstrated improvement.",
+    "No lineup or roster change (selected). Do not chase volatility because of the score; Pollard's forecast and role evidence support retaining the current lineup.",
+    "No defense or kicker alternative is relevant to the remaining unlocked player decision; Houston's defense and Sanders' earlier Sunday game are already at or past their scheduled kickoff."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Retaining the two active, role-supported running backs preserves the current lineup; the only later legal rostered FLEX alternative shown is Nabers at a lower ESPN forecast. ESPN forecasts and external role analysis are uncertain; no precise expected-point gain, distribution or win probability is validated.",
+    "confidence": "moderate"
+  },
+  "rationale": "The live ESPN roster shows Jeanty at RB and Pollard in FLEX, with Week 16 forecasts of 19.0 and 22.1. Their 4:05 p.m. games have not reached the official kickoff deadline. Neither appears on his team's official inactive list; the Titans' final injury report lists Pollard full Friday and without a game designation. Independent Week 16 analysis supports both players' substantial roles. Nabers is the only useful rostered later FLEX option identified: his Monday 8:15 p.m. game is unlocked, but ESPN forecasts him at 15.0, below Pollard, and there is no evidence-based reason to sacrifice the stronger current lineup. The team currently leads the live Week 16 score; that score is not the final two-week championship result and was not used to chase risk. No lineup or roster mutation was made.",
+  "missing_evidence": [
+    "ESPN's player-specific opponent and lock fields display --. The live league rule confirms individual scheduled-kickoff locks, so official NFL kickoff times are used as conservative deadlines.",
+    "The ESPN box-score summary displayed zero currently playing and zero yet to play despite future Jeanty/Pollard and Nabers games; its individual player score cells were --. Current Week 16 player-level live points could not be read from that view.",
+    "Monday's official Giants-Lions game-day inactive list was not yet available. ESPN and the Giants' final report showed no Nabers injury designation at this observation, which is not a guarantee of Monday availability.",
+    "No Pending Moves section was visible and Recent Activity showed no newer Chet transaction than Dec. 24; private or separately inaccessible pending items cannot be ruled out.",
+    "The Week 16 usage comparison is a sourced external analysis, not a complete fresh snap/route/goal-line audit for every bench or free-agent candidate."
+  ],
+  "execution_conditions": [
+    "No ESPN lineup or roster mutation was justified or attempted. ESPN confirmed Jeanty at RB and Pollard at FLEX at the observation time.",
+    "Do not attempt to edit Jeanty or Pollard after the official 4:05 p.m. Eastern Titans-Raiders kickoff; ESPN's displayed individual countdowns are blank.",
+    "Sunday night Jaguars-Cowboys (8:20 p.m. Eastern) does not include a player on Chet's current roster, so no lineup action targets that game.",
+    "The next scheduled check is Sunday 7:00 p.m. Eastern. The next relevant rostered-player deadline after the 4:05 p.m. game is Malik Nabers at 8:15 p.m. Monday; the Monday 5:00 p.m. preflight and 7:00 p.m. lineup check should refresh his status and legal options."
+  ],
+  "fallback": "If an official inactive or new injury status appears before the 4:05 p.m. kickoff, reassess only while the affected player remains unlocked and ESPN confirms a legal replacement. Do not edit a locked player or acquire/drop someone without fresh eligibility and replacement-value evidence.",
+  "recheck_at": "2026-12-27T19:00:00-05:00",
+  "deadline_at": "2026-12-27T16:05:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-27T15:04:36-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Fresh authenticated ESPN confirmed Chet and the Jets, league 582597924, team 3, season 2026, Week 16, current 90.7-49.24 live actual score, current roster and lineup, and current projections. Live settings confirmed PPR, nine starters and individual scheduled-game locks. Official Raiders and Titans inactives do not list Jeanty or Pollard; Pollard's final report shows Friday full participation. Jeanty and Pollard remain in the starting lineup before 4:05 p.m. Eastern. No ESPN mutation occurred.",
+    "report": "../analysis/2026-week-16.md#sunday-3-pm-afternoon-lineup-check--december-27",
+    "source_briefing": "../analysis/infographics/2026-week-16-sunday-1500-late-game-lineup.json",
+    "visual": "../analysis/infographics/2026-week-16-sunday-1500-late-game-lineup.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "Week 16 games and the Week 16-17 championship are not settled. Compare actual results and legal alternatives only after the relevant games settle; do not treat forecasts or the current live score as final or rewrite this rationale with hindsight."
+  }
+}
