@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-sunday-0800-tucker-for-bijan",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-27T08:03:43-05:00",
+  "status": "executed",
+  "category": "lineup",
+  "summary": "Started Tampa Bay running back Sean Tucker for Atlanta running back Bijan Robinson, who is officially out, before the 1:00 p.m. Eastern kickoff. A fresh ESPN reload verified Tucker at RB and Robinson on the bench.",
+  "responsible_automation": "sunday-early-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation authorizes timely, evidence-based lineup decisions without routine approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "A fresh live ESPN page verified Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026 and Week 16. Before the move, Robinson was a starting RB marked O with a 0.0 projection; Tucker was a bench RB with no ESPN health marker, a 17.9 projection, 3.8 season average and 21.3 last-game score. Jeanty was already starting at RB (19.0 projection), Pollard was in FLEX (22.1), McBride was at TE (14.6), Sanders at K (12.7), and Olave was a bench WR (15.4). After a fresh reload, Tucker was in the starting RB slot and Robinson was on the bench. The projected lineup total moved from 133.1 to 151.1; these are forecasts, not guaranteed points. The live two-week championship snapshot was 64.3 actual points for Chet and the Jets versus 34.34 for PAYrents, not a final result. ESPN's Week 16 player-opponent/lock fields displayed --.",
+      "observed_at": "2026-12-27T08:03:43-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live league settings confirm four-team head-to-head points, one point per reception, nine starters, seven bench positions plus one injured-reserve position, and lineup changes locking individually at scheduled game time. No lineup-protection exception applies.",
+      "observed_at": "2026-12-27T08:03:43-05:00"
+    },
+    {
+      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers",
+      "fact": "Atlanta's official Dec. 25 report rules running back Bijan Robinson (knee) and receiver Drake London (concussion) out for Tampa Bay. Robinson did not practice during the week. ESPN also marked Robinson O at 0.0.",
+      "observed_at": "2026-12-27T08:03:43-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/team/injury-report/week/reg-16",
+      "fact": "Tampa Bay's official final injury report lists Bucky Irving (ankle/personal) out after DNP on Wednesday, Thursday and Friday. Sean Tucker is not listed with an injury designation; the game-day inactive list was not yet published at this observation.",
+      "observed_at": "2026-12-27T08:03:43-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/news/5-bucs-to-watch-against-falcons-in-week-16-2026",
+      "fact": "Tampa Bay's official preview reports Tucker led the team against New Orleans in Week 15 with 21 carries for 93 yards and two rushing touchdowns; the team expected a heavier role if Irving remained absent. This is recent workload evidence, not a guarantee of Sunday's exact role.",
+      "observed_at": "2026-12-27T08:03:43-05:00"
+    },
+    {
+      "url": "https://www.fantasypros.com/nfl/rankings/ppr-rb.php",
+      "fact": "FantasyPros' Week 16 consensus of 35 experts, updated Dec. 27, ranks Tucker RB10 at 16.1 PPR forecast; Jeanty is RB6 at 18.1 and Pollard RB4 at 19.0. Forecasts/ranks are uncertain estimates, not expected-point guarantees.",
+      "observed_at": "2026-12-27T08:03:43-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "The official Week 16 schedule lists the first Sunday games at 1:00 p.m. Eastern, including Tampa Bay at Atlanta, Arizona at New Orleans and New England at the Jets. No rostered player's game starts before the next noon check, and no international game appears on the Sunday slate. Scheduled kickoff is the conservative deadline because ESPN's individual lock field is blank.",
+      "observed_at": "2026-12-27T08:03:43-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "The live ESPN market showed available RB examples Derrick Henry (15.4 forecast), Jaylen Warren (14.1), Omarion Hampton (15.4), and Rhamondre Stevenson (17.0, questionable). These forecasts are uncertain. A free-agent addition would require dropping a rostered player; none had stronger combined role evidence than the rostered Tucker for this imminent replacement.",
+      "observed_at": "2026-12-27T08:03:43-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Recent Activity rendered no transaction rows and the team page showed no Pending Moves section. This does not establish that private or separately inaccessible pending items are absent.",
+      "observed_at": "2026-12-27T08:03:43-05:00"
+    }
+  ],
+  "alternatives": [
+    "Start Sean Tucker (selected): ESPN projected 17.9 versus Robinson's 0.0; the Buccaneers officially reported Tucker's Week 15 lead-back workload (21 carries, 93 yards, two touchdowns) and expected increased work with Bucky Irving out. FantasyPros' current Week 16 PPR consensus ranks Tucker RB10 (16.1). ESPN's 3.8 season average and the single-game lead workload are meaningful uncertainty; the role could differ Sunday.",
+    "Keep Bijan Robinson in the starting RB slot: rejected because Atlanta officially ruled him out, ESPN marked him O and projected 0.0, and the slot would otherwise return no usable scoring contribution.",
+    "Use Ashton Jeanty in Robinson's slot: rejected because Jeanty was already starting at RB, ESPN projected 19.0 and the Week 16 PPR expert rank favored him (RB6, 18.1); no swap away from him was justified.",
+    "Move Tony Pollard from FLEX to the RB slot: not selected because Pollard was already in the scoring lineup, ESPN projected 22.1, and the Week 16 PPR consensus ranked him RB4 (19.0); keep the stronger existing later-game option in FLEX.",
+    "Use Jonathan Taylor: unavailable for this scoring period because Indianapolis played Saturday and his individual kickoff lock passed.",
+    "Add a free-agent RB: rejected. The live market showed Derrick Henry (15.4), Jaylen Warren (14.1), Omarion Hampton (15.4), and questionable Rhamondre Stevenson (17.0); none offered a clearly superior evidence-adjusted option to rostered Tucker, and an add would require dropping useful depth.",
+    "No change: rejected because Robinson is officially out and the lineup would retain a zero-projection starter despite a legal, rostered replacement."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "The change replaces an officially inactive player with a legal running back who has an ESPN 17.9 forecast and documented recent lead workload. ESPN's forecast and a one-game workload sample are uncertain; no precise gain, scoring distribution or win probability is validated.",
+    "confidence": "moderate"
+  },
+  "rationale": "Atlanta ruled Robinson out, and ESPN marked him out with a 0.0 forecast. Tampa Bay ruled Bucky Irving out, and its official preview documents Tucker's 21 carries, 93 yards and two touchdowns in Week 15, with a heavier role expected if Irving stayed out. ESPN forecast Tucker at 17.9 and FantasyPros ranked him RB10 in current PPR consensus. Tucker's low season average, one-game workload sample and not-yet-published game-day inactive list leave uncertainty, but retaining an official out in the scoring slot has no upside. Jeanty and Pollard were already active in the lineup with stronger current expert ranks; Taylor's Saturday lock had passed. No roster transaction was needed.",
+  "missing_evidence": [
+    "Tampa Bay's and Atlanta's Sunday game-day inactive lists were not yet available at 8:03 a.m.; ESPN showed Tucker without a health marker, and his next check is before kickoff.",
+    "ESPN displayed -- for Week 16 player-specific opponent/lock fields. Live league settings confirm individual scheduled-game locks, so the official 1:00 p.m. Eastern kickoff is the conservative deadline.",
+    "The current decision uses official prior-game carries/yards/touchdowns and published expert rankings, not a full fresh snaps/routes/goal-line workload audit; Tucker's exact role remains uncertain.",
+    "No Pending Moves section was visible and Recent Activity rendered no rows; private or separately inaccessible pending items cannot be ruled out."
+  ],
+  "execution_conditions": [
+    "The change was made before Tampa Bay at Atlanta's official 1:00 p.m. Eastern kickoff and while the scoring slot remained unlocked.",
+    "ESPN displayed the exact resulting lineup after reload: Sean Tucker at RB, Ashton Jeanty at RB, and Bijan Robinson on the bench. No player was added or dropped.",
+    "At the Sunday noon check, refresh official inactives and ESPN eligibility for Tucker, McBride, Sanders and other 1:00 p.m. players before kickoff; do not alter any player after his scheduled game lock."
+  ],
+  "fallback": "If official inactives or ESPN status change before 1:00 p.m., reassess the still-unlocked eligible RB alternatives at noon. Do not treat the forecast as actual points, and do not make a retroactive change after kickoff.",
+  "recheck_at": "2026-12-27T12:00:00-05:00",
+  "deadline_at": "2026-12-27T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-27T08:03:43-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "After ESPN accepted the lineup change, the authenticated team page was reloaded. It verified Sean Tucker in a starting RB slot, Ashton Jeanty in the other RB slot, Bijan Robinson on the bench marked O with a 0.0 projection, and Tony Pollard still in FLEX. The Week 16 team forecast total is 151.1 versus 133.1 before the move; forecasts are not actual points. The live actual matchup snapshot is 64.3–34.34, not final. No player was added or dropped.",
+    "report": "../analysis/2026-week-16.md#sunday-8-am-early-lock-lineup-check--december-27",
+    "source_briefing": "../analysis/infographics/2026-week-16-sunday-0800-tucker-for-bijan.json",
+    "visual": "../analysis/infographics/2026-week-16-sunday-0800-tucker-for-bijan.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "The Sunday games have not started at decision time. Compare actual scoring and legal alternatives after Week 16 settles, using information available before kickoff; do not rewrite the rationale with hindsight."
+  }
+}

@@ -1,5 +1,21 @@
 # Fantasy Football Decision Log
 
+### 2026-12-27 — Week 16 — Sunday 8 AM Sean Tucker for Bijan Robinson
+
+- **Observed at:** Approximately 8:03 a.m. Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **Identity:** Fresh authenticated ESPN verified Chet and the Jets, league 582597924, team 3, season 2026, Week 16. Live rules confirm one point per reception and individual scheduled-game locks.
+- **Matchup:** ESPN showed 64.3 actual points for Chet and the Jets and 34.34 for PAYrents in the live two-week championship; not final. Forecasted team total changed from 133.1 to 151.1 after the move; projections are not actual points.
+- **Before the move:** Bijan Robinson was the starting running back, officially out and marked O/0.0 by ESPN. Sean Tucker was a legal bench running back with no ESPN injury marker, a 17.9 forecast, 3.8 season average and 21.3 last-game score. ESPN also showed Bucky Irving out. Tampa Bay's official preview reports Tucker had 21 carries, 93 yards and two touchdowns in Week 15, and could have a heavier role while Irving was out. Current FantasyPros PPR consensus ranked Tucker RB10 at 16.1; the estimate and workload remain uncertain.
+- **Decision:** Start Tucker in Robinson's RB slot; move Robinson to the bench before Tampa Bay–Atlanta at 1:00 p.m. Eastern. Jeanty remains in the other RB slot and Pollard stays in FLEX. Taylor already locked Saturday.
+- **Alternatives:** Keep Robinson (rejected: officially out, ESPN 0.0); move Jeanty (rejected: already starting; ESPN 19.0, expert RB6); use Pollard instead (rejected: already starting in FLEX, ESPN 22.1, expert RB4); acquire a free agent (rejected: Henry 15.4, Warren 14.1, Hampton 15.4, or questionable Stevenson 17.0 do not justify a depth drop). No add/drop, waiver, IR or trade action.
+- **Early locks:** Official NFL Week 16 schedule lists the first Sunday games at 1:00 p.m.; no rostered game starts before the noon check and no international game appears on the slate. ESPN's individual lock fields show `--`, so the live league rule and official kickoff establish the deadline. Official game-day inactives were not yet available at 8:03 a.m.
+- **Action executed:** Selected Sean Tucker and the starting RB slot occupied by Robinson. ESPN displayed Tucker in RB and Robinson on the bench.
+- **Verification:** Reloaded the live ESPN team page. It confirmed Tucker at RB, Jeanty at RB, Pollard at FLEX, Robinson on the bench marked O/0.0, and the forecast total at 151.1. The live actual matchup remained 64.3–34.34. No player was added or dropped. No Pending Moves section was visible; private or inaccessible items cannot be ruled out. [Decision](../decisions/2026-week-16-sunday-0800-tucker-for-bijan.json) · [report](../analysis/2026-week-16.md#sunday-8-am-early-lock-lineup-check--december-27) · [briefing](../analysis/infographics/2026-week-16-sunday-0800-tucker-for-bijan.json) · [visual](../analysis/infographics/2026-week-16-sunday-0800-tucker-for-bijan.png).
+- **Result:** Lineup replacement completed. Player points and final matchup result are not yet known.
+- **Git commit/push:** This entry, the linked report, structured record and visual are archived together; commit hash and remote verification are recorded in the run result.
+- **Follow-up:** Sunday noon check: refresh official inactives and ESPN eligibility for all 1:00 p.m. starters before their individual kickoff locks.
+
 ### 2026-12-26 — Week 16 — Saturday 7 PM Justin Jefferson retain
 
 - **Observed at:** Approximately 7:01 p.m. Eastern (UTC-05:00).

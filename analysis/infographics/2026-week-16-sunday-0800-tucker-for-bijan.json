@@ -1,0 +1,34 @@
+{
+  "title": "Robinson Out; Tucker Gets the Spare Key",
+  "subtitle": "Satirical briefing | forecasts and status factual",
+  "observed_at": "2026-12-27T08:03:43-05:00",
+  "metrics": [
+    {"label": "Sean Tucker · Tampa Bay running back", "value": 17.9, "kind": "projection", "observed_at": "2026-12-27T08:03:43-05:00"},
+    {"label": "Bijan Robinson · Atlanta running back (out)", "value": 0.0, "kind": "projection", "observed_at": "2026-12-27T08:03:43-05:00"},
+    {"label": "Ashton Jeanty · Las Vegas running back", "value": 19.0, "kind": "projection", "observed_at": "2026-12-27T08:03:43-05:00"},
+    {"label": "Tony Pollard · Tennessee running back", "value": 22.1, "kind": "projection", "observed_at": "2026-12-27T08:03:43-05:00"}
+  ],
+  "moves": [
+    {
+      "label": "Tucker into the scoring lineup; Robinson to the bench",
+      "status": "executed",
+      "reason": "Atlanta ruled Robinson out. Tampa Bay's official report described Tucker's recent 21-carry, 93-yard, two-touchdown game and expected more work with Bucky Irving out. The forecast is not a promise; the front office has issued Tucker one temporary key and scheduled a follow-up inspection."
+    }
+  ],
+  "notes": [
+    "Live actual score: Chet and the Jets 64.3, PAYrents 34.34; the two-week championship is not final.",
+    "Tucker had 21 carries, 93 yards and two touchdowns last week; ESPN forecasts 17.9. His workload and score today are uncertain.",
+    "Next check: noon Eastern, before the first 1:00 p.m. games. Game-day inactive lists were not yet posted at 8:03 a.m."
+  ],
+  "disclaimer": "ESPN's 151.1 lineup total is a forecast, not points earned or a guaranteed gain. Current status and scheduled kickoff govern; no win probability is claimed.",
+  "sources": [
+    {"label": "ESPN live lineup, roster and forecasts", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-27T08:03:43-05:00"},
+    {"label": "Atlanta official Robinson/London injury report", "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers", "observed_at": "2026-12-27T08:03:43-05:00"},
+    {"label": "Tampa Bay official Tucker workload preview", "url": "https://www.buccaneers.com/news/5-bucs-to-watch-against-falcons-in-week-16-2026", "observed_at": "2026-12-27T08:03:43-05:00"},
+    {"label": "NFL official Week 16 schedule", "url": "https://www.nfl.com/schedules/2026/by-week/week-16", "observed_at": "2026-12-27T08:03:43-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "Tucker gets one temporary key and the front office schedules a follow-up inspection.", "fact": "ESPN verified Tucker at RB after Atlanta officially ruled Robinson out; Tucker's recent lead workload is sourced, but Sunday workload remains uncertain.", "report": "../2026-week-16.md#sunday-8-am-early-lock-lineup-check--december-27"},
+    {"joke": "The office issued a spare key and scheduled an inspection.", "fact": "The lineup change moves a rostered running back into an open scoring slot and the noon check will refresh game-day inactives before kickoff.", "report": "../2026-week-16.md#sunday-8-am-early-lock-lineup-check--december-27"}
+  ]
+}
