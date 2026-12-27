@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-saturday-1900-jefferson-retain",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-26T19:01:47-05:00",
+  "status": "monitoring",
+  "category": "lineup review",
+  "summary": "Retained Justin Jefferson in a starting receiver slot before the Vikings-Commanders 8:00 p.m. Eastern kickoff; no ESPN change.",
+  "responsible_automation": "2026-week-16-holiday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation authorizes timely, evidence-based lineup decisions without routine approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "A fresh authenticated ESPN page verified Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026 and Week 16. Jefferson is in a starting WR slot with no ESPN injury marker and a 19.7 Week 16 projection. Other starters are Jordan Love, Bijan Robinson (O, 0.0), Ashton Jeanty, Jaxon Smith-Njigba, Trey McBride, Tony Pollard, Houston defense and Jason Sanders. Bench: Jonathan Taylor, Drake London (O, 0.0), Chris Olave (15.4), Bucky Irving (O, 0.0), Malik Nabers (15.0), Pittsburgh defense and Sean Tucker. Jalen Hurts remains on IR. The matchup card showed 52.4 actual points for Chet and the Jets and 34.34 for PAYrents; this is a snapshot, not a final result. ESPN player-opponent and individual lock fields display --.",
+      "observed_at": "2026-12-26T19:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live rules confirm four-team head-to-head points with one point per reception, nine starters, seven bench positions plus one injured-reserve slot, and individual lineup locks at scheduled kickoff. ESPN does not show player-specific Week 16 lock countdowns.",
+      "observed_at": "2026-12-26T19:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod",
+      "fact": "The fresh championship box score showed Week 16 actual points of 52.4 for Chet and the Jets and 34.34 for PAYrents, with displayed Week 16 projections of 133.1 and 135.9 respectively. These are current ESPN values, not a final result, guaranteed points or a win probability.",
+      "observed_at": "2026-12-26T19:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "The live market showed receiver examples Jameson Williams (free agent, 13.1 projection) and DK Metcalf (free agent, 10.7). These are uncertain forecasts; an add requires a roster drop. The legal rostered receiver alternatives are Olave (15.4) and Nabers (15.0); London is marked out at 0.0. Neither a free-agent acquisition nor replacing the active, higher-projection Jefferson is supported.",
+      "observed_at": "2026-12-26T19:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "The authenticated Recent Activity page rendered no transaction rows, and the team page displayed no Pending Moves section. Private or separately inaccessible pending items cannot be ruled out.",
+      "observed_at": "2026-12-26T19:01:00-05:00"
+    },
+    {
+      "url": "https://www.vikings.com/news/inactives-commanders-week-16-2026",
+      "fact": "Minnesota's official game-day inactive notice, published at 5:40 p.m. Eastern, lists its inactive players and does not list Justin Jefferson. This is game-day availability evidence, not a guarantee of fantasy points.",
+      "observed_at": "2026-12-26T19:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy-www.nfl.com/news/week-16-saturday-inactives-cincinnati-bengals-at-indianapolis-colts-washington-commanders-at-minnesota-vikings",
+      "fact": "NFL.com's official Saturday inactives article was updated at 6:44 p.m. Eastern and lists the Vikings' and Commanders' inactives; Jefferson is not on the Vikings list.",
+      "observed_at": "2026-12-26T19:01:00-05:00"
+    },
+    {
+      "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season",
+      "fact": "Minnesota's final Week 16 injury report from Dec. 24 gives Jefferson no game-status designation; it lists other Vikings players and designations.",
+      "observed_at": "2026-12-26T19:01:00-05:00"
+    },
+    {
+      "url": "https://fantasy-www.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader",
+      "fact": "The official NFL schedule lists Washington at Minnesota on Saturday Dec. 26 at 8:00 p.m. Eastern. Because ESPN's player-lock fields are blank, this scheduled kickoff is the conservative lineup deadline.",
+      "observed_at": "2026-12-26T19:01:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Retain Justin Jefferson in the starting receiver slot (selected): ESPN shows no injury marker and a 19.7 projection; he is absent from both the Vikings' official game-day inactive list and the updated NFL.com inactives list. The scheduled kickoff is 8:00 p.m. Eastern.",
+    "Use Chris Olave, already rostered and receiver-eligible: ESPN shows a 15.4 forecast and a move control. He is a legal alternative, but the available evidence does not support replacing Jefferson, who is not listed inactive and has the stronger forecast.",
+    "Use Malik Nabers, already rostered and receiver-eligible: ESPN shows a 15.0 forecast and a move control. His later game keeps him a possible alternative, subject to a fresh health and lock check; current evidence does not support replacing Jefferson.",
+    "Use Drake London: rejected because ESPN marks him out with a 0.0 forecast.",
+    "Acquire a free-agent receiver such as Jameson Williams (13.1) or DK Metcalf (10.7): rejected because the uncertain forecasts are below Jefferson's and the move requires dropping a rostered player.",
+    "No change (selected): preserve the confirmed available starter; do not churn the roster to pursue a lower forecast."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "Keeping the official-inactives-cleared, unflagged starter avoids an unsupported swap or drop. ESPN forecasts are uncertain estimates and do not establish a guaranteed point difference; no precise benefit is claimed.",
+    "confidence": "moderate"
+  },
+  "rationale": "ESPN verifies Jefferson in a legal starting receiver slot, with no injury marker and a 19.7 Week 16 forecast. Minnesota's final injury report gave him no designation, and the team's 5:40 p.m. game-day inactive list plus NFL.com's 6:44 p.m. updated list do not include him. Rostered alternatives Olave (15.4) and Nabers (15.0) are lower-projection options; London is marked out. The free-agent receivers checked are also lower and would cost a roster spot. Retain Jefferson for the imminent game. This is a sourced availability/forecast decision, not a claim of certain performance or a win probability.",
+  "missing_evidence": [
+    "ESPN's Week 16 player-opponent and individual lock fields display --; live league settings confirm individual scheduled-kickoff locks, so the official 8:00 p.m. NFL kickoff is the conservative deadline.",
+    "Recent Activity rendered no rows and no Pending Moves section was visible; private or separately inaccessible pending items cannot be ruled out.",
+    "No scoring-calibrated distribution or complete fresh routes/snaps/targets workload comparison was available for this near-kickoff review; displayed ESPN projections are uncertain forecasts.",
+    "Official inactives confirm Jefferson was not listed inactive at observation time; they do not guarantee his future in-game workload or fantasy score."
+  ],
+  "execution_conditions": [
+    "No ESPN lineup or roster mutation was warranted or attempted. The current starting lineup and Jefferson's 8:00 p.m. game deadline were verified before kickoff.",
+    "Do not attempt a retroactive change after the scheduled kickoff.",
+    "The next scheduled lineup check is Sunday Dec. 27 at 8:00 a.m. Eastern; use fresh ESPN status and official information for remaining Sunday players before their individual kickoffs."
+  ],
+  "fallback": "If a new status issue appears before kickoff, use fresh ESPN eligibility and official active/inactive evidence while a legal change remains possible. Do not treat lower projections as guaranteed lost points or bypass authentication. After kickoff, do not alter Jefferson's locked slot.",
+  "recheck_at": "2026-12-27T08:00:00-05:00",
+  "deadline_at": "2026-12-26T20:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-26T19:01:47-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Fresh authenticated ESPN page verified Chet and the Jets, league 582597924, team 3, season 2026, Week 16, current roster and Jefferson in a starting WR slot with no injury marker. Live settings verified point-per-reception scoring and individual scheduled-game locks. Minnesota's official inactive notice and NFL.com's 6:44 p.m. updated inactives list do not include Jefferson. ESPN showed Olave and Nabers as receiver-eligible roster alternatives with lower forecasts and London out. No lineup or roster change was made.",
+    "report": "../analysis/2026-week-16.md#saturday-7-pm-holiday-lineup-check--december-26"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "The Vikings-Commanders game has not settled at decision time. Review the actual score and legal alternatives after the matchup settles; do not treat the projection or the live championship snapshot as final or rewrite the decision with hindsight."
+  }
+}

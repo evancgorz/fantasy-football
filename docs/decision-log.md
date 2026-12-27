@@ -1,5 +1,22 @@
 # Fantasy Football Decision Log
 
+### 2026-12-26 — Week 16 — Saturday 7 PM Justin Jefferson retain
+
+- **Observed at:** Approximately 7:01 p.m. Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **League/team/season:** `582597924` / `3` / `2026`; fresh live ESPN verified Chet and the Jets, Week 16.
+- **Matchup state:** ESPN showed 52.4 actual points for Chet and the Jets and 34.34 for PAYrents. The box score displayed Week 16 forecasts of 133.1 and 135.9; actual and projected values are distinct, and neither is a final result or win probability.
+- **Relevant roster state:** Jefferson was in the starting receiver slot, no ESPN injury marker, 19.7 forecast. Rostered receiver alternatives were Olave (15.4), Nabers (15.0), and London (out, 0.0). Current live rules confirm one point per reception and individual scheduled-kickoff locks; ESPN's player-specific opponent/lock fields remain `--`.
+- **Decision:** Retain Jefferson before Washington–Minnesota at 8:00 p.m. Eastern. No lineup or roster mutation.
+- **Alternatives considered:** Olave and Nabers are legal receiver alternatives with lower ESPN forecasts; London is marked out. Free-agent examples Jameson Williams (13.1) and DK Metcalf (10.7) are lower and require dropping a rostered player. No acquisition or receiver swap justified.
+- **Reasoning:** Jefferson has no ESPN injury marker, was not listed among Minnesota's official 5:40 p.m. inactives or NFL.com's 6:44 p.m. updated inactives, and had no designation on Minnesota's final injury report. Forecasts are uncertain, not actual points.
+- **Rule or timing constraint:** Live league settings confirm individual kickoff locks. ESPN's player-specific lock display is blank, so the official 8:00 p.m. Eastern kickoff is the conservative deadline. Sunday 8:00 a.m. Eastern is the next check; no rostered player or viable alternative locks between these checks.
+- **Action executed:** Read-only ESPN identity, roster, scoring rules, receiver alternatives, matchup and activity review; checked official team/NFL injury and inactive reports and the schedule. No ESPN transaction.
+- **Verification:** Fresh live ESPN team and settings pages verified identity, roster, scoring and lock rule. The official Minnesota and NFL inactives lists did not include Jefferson. Recent Activity showed no rows and no Pending Moves section was visible; this does not establish that private or inaccessible pending items are absent. [Decision](../decisions/2026-week-16-saturday-1900-jefferson-retain.json) · [report](../analysis/2026-week-16.md#saturday-7-pm-holiday-lineup-check--december-26).
+- **Result:** Jefferson remains in the starting receiver slot; no owner action is required now.
+- **Git commit/push:** This entry, the report section and structured record are archived in the repository; commit hash and remote verification are reported in the run result.
+- **Follow-up:** Sunday December 27 at 8:00 a.m. Eastern, before remaining Sunday afternoon kickoffs.
+
 ### 2026-12-26 — Week 16 — Saturday 3:30 PM Jeanty over Taylor
 
 - **Observed:** Approximately 3:38 p.m. Eastern (UTC-05:00).
