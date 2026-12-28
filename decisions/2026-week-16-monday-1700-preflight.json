@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-monday-1700-preflight",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-28T17:00:00-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Read-only Monday preflight verified Chet and the Jets at 146.6 actual points to PAYrents' 130.44 in Week 16; ESPN shows zero starters playing or yet to play. Malik Nabers remains on the bench for the 8:15 p.m. Giants game, but no Week 16 scoring slot remains legally open.",
+  "responsible_automation": "monday-night-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": null,
+  "sources": [
+    {
+      "label": "ESPN live team and roster",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Signed-in Chet and the Jets, league 582597924, team 3, season 2026, Week 16; starters and bench verified. Malik Nabers is on the bench with a 15.0 projection and no ESPN status marker. No Pending Moves section is visible.",
+      "observed_at": "2026-12-28T17:00:00-05:00"
+    },
+    {
+      "label": "ESPN Week 16 box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod",
+      "fact": "Playoff Round 2 spans NFL Weeks 16-17. Week 16 actual score is Chet and the Jets 146.6, PAYrents 130.44; ESPN shows 0 currently playing and 0 yet to play for both teams.",
+      "observed_at": "2026-12-28T17:00:00-05:00"
+    },
+    {
+      "label": "ESPN league settings",
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Nine starters, seven bench slots plus one injured-reserve slot, one point per reception, lineup changes lock individually at scheduled game time, and lineup protection is off.",
+      "observed_at": "2026-12-28T17:00:00-05:00"
+    },
+    {
+      "label": "ESPN Recent Activity",
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Visible Chet transactions are Dec. 24 Houston defense added/Fannin dropped and Dec. 23 Tucker added/Daniels dropped; no pending transaction is visible. Separate private or inaccessible offers cannot be ruled out.",
+      "observed_at": "2026-12-28T17:00:00-05:00"
+    },
+    {
+      "label": "Official NFL Week 16 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "fact": "Giants at Lions is Monday, Dec. 28 at 8:15 p.m. Eastern; this is the conservative kickoff/lock deadline for Nabers.",
+      "observed_at": "2026-12-28T17:00:00-05:00"
+    },
+    {
+      "label": "Official NFL Week 16 injury report",
+      "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
+      "fact": "The Giants list Mooney, Runyan, Adebo and Banks as out; Nabers is not listed with a game-status designation. This is not a game-day inactive confirmation.",
+      "observed_at": "2026-12-28T17:00:00-05:00"
+    },
+    {
+      "label": "Giants Week 16 tracker",
+      "url": "https://www.giants.com/news/detroit-lions-nfl-playoff-picture-scenarios-nfc-east-standings-injury-report-roster-transactions",
+      "fact": "The official Monday tracker reports the Giants' Saturday final injury report had no game designation for players other than those listed; Nabers was not listed. Recheck official inactives before kickoff.",
+      "observed_at": "2026-12-28T17:00:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep the Week 16 scoring lineup unchanged (selected): ESPN reports 0 starters playing and 0 yet to play, and league settings have lineup protection off. No legal open scoring slot is available for a bench player.",
+    "Move Malik Nabers, a Giants receiver, from the bench into a scoring slot for the 8:15 p.m. game: not currently legal because every scoring slot has locked. Do not attempt this unless the 7 p.m. live ESPN check establishes an unlocked eligible slot.",
+    "Make a roster add/drop: rejected for this read-only preflight and no demonstrated Week 16 scoring benefit; a roster transaction cannot reopen a locked scoring slot."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "No lineup change is legal based on the live Week 16 box score; no points gain is claimed.",
+    "confidence": "high"
+  },
+  "rationale": "The live ESPN matchup and league settings show that all Week 16 scoring starters have finished and no scoring player remains to play. Nabers is a bench receiver with an 8:15 p.m. game, but only scoring-lineup players earn points and lineup protection is off. The official injury report does not designate Nabers but is not a game-day active confirmation. This 5 p.m. preflight is read-only.",
+  "missing_evidence": [
+    "ESPN player-level opponent and lock fields display '--'; the league rule confirms individual locks at scheduled game time, and the official schedule supplies Nabers' 8:15 p.m. kickoff.",
+    "Official game-day inactive list is not yet available at this preflight; refresh at the 7 p.m. final check.",
+    "ESPN shows no visible pending move; separately inaccessible private offers cannot be ruled out."
+  ],
+  "execution_conditions": [
+    "At 7 p.m. refresh the authenticated ESPN team, Week 16 box score, Nabers status, and lineup legality, and check the official inactive report.",
+    "Do not change any Week 16 slot unless ESPN confirms a legally unlocked scoring position; with the current 0-yet-to-play state and lineup protection off, expect no lineup move.",
+    "Use 8:15 p.m. Eastern as the conservative individual kickoff deadline."
+  ],
+  "fallback": "If ESPN access fails at 7 p.m., preserve the current lineup, report the browser failure and 8:15 p.m. deadline, and do not infer current status or locks from this preflight.",
+  "recheck_at": "2026-12-28T19:00:00-05:00",
+  "deadline_at": "2026-12-28T20:15:00-05:00",
+  "verification": {
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "observed_at": "2026-12-28T17:00:00-05:00",
+    "result": "Fresh authenticated ESPN pages verified team, league, team ID, season, Week 16 roster, 146.6-130.44 live score, zero currently playing/zero yet to play, league settings and visible recent activity. Official NFL schedule gives Giants-Lions at 8:15 p.m.; the official report does not list Nabers with a game-status designation. No ESPN mutation was attempted.",
+    "report": "../analysis/2026-week-16.md#monday-5-pm-read-only-preflight--december-28",
+    "source_briefing": "../analysis/infographics/2026-week-16-monday-1700-preflight.json",
+    "visual": "../analysis/infographics/2026-week-16-monday-1700-preflight.png"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "Preflight completed with a 7 p.m. status/legality handoff. The Monday final run must refresh current ESPN and official inactives; this preflight made no ESPN change."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "The Bench Has a Calendar Invite",
+  "subtitle": "Satirical briefing | score and status are factual",
+  "observed_at": "2026-12-28T17:00:00-05:00",
+  "metrics": [
+    {"label": "Chet and the Jets · actual Week 16 points", "value": 146.6, "kind": "actual", "observed_at": "2026-12-28T17:00:00-05:00"},
+    {"label": "PAYrents · actual Week 16 points", "value": 130.44, "kind": "actual", "observed_at": "2026-12-28T17:00:00-05:00"}
+  ],
+  "moves": [
+    {
+      "label": "No lineup change in this read-only preflight",
+      "status": "retained",
+      "reason": "Malik Nabers catches passes for the New York Giants and is on our bench for the 8:15 p.m. game. ESPN shows no Week 16 starter playing or yet to play, so all scoring slots are locked. The front office has invited a bench player to a meeting about doors that no longer open."
+    }
+  ],
+  "notes": [
+    "ESPN's live Week 16 score is 146.6–130.44; this two-week championship is not final.",
+    "The official Giants report does not give Nabers a game-status designation; final inactives still need the 7 p.m. check.",
+    "ESPN player-specific lock fields show '--'; the league rule is lock at scheduled kickoff. NFL lists Giants-Lions at 8:15 p.m. Eastern."
+  ],
+  "disclaimer": "ESPN reports zero Week 16 starters currently playing or yet to play. No lineup move is legal unless the 7 p.m. live check establishes an open scoring slot.",
+  "sources": [
+    {"label": "ESPN Week 16 box score", "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod", "observed_at": "2026-12-28T17:00:00-05:00"},
+    {"label": "NFL schedule and injury report", "url": "https://www.nfl.com/schedules/2026/by-week/week-16", "observed_at": "2026-12-28T17:00:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "The front office has invited a bench player to a meeting about doors that no longer open.", "fact": "Malik Nabers is a bench receiver with an 8:15 p.m. game, while ESPN shows zero Week 16 starters yet to play and lineup protection is off.", "report": "../2026-week-16.md#monday-5-pm-read-only-preflight--december-28"}
+  ]
+}

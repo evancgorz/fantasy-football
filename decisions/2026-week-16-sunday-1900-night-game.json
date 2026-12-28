@@ -41,11 +41,18 @@
     "No ESPN mutation was justified or attempted; the score, roster, rules, activity and market were read from live authenticated ESPN pages.",
     "Do not edit any starter after that player's scheduled kickoff lock. There is no lineup-protection exception.",
     "The Sunday 8:20 p.m. Jaguars–Cowboys game has no player on Chet's roster.",
-    "Next scheduled review is Monday Dec. 28 at 5:00 p.m. Eastern read-only preflight, followed by the 7:00 p.m. action-capable check before Nabers' 8:15 p.m. kickoff. Refresh his health, official inactives, current lineup and ESPN locks; only act if a legal scoring slot is available."
+    "Monday 5 p.m. read-only preflight completed and is recorded in preflight_followup. The next check is Monday Dec. 28 at 7:00 p.m. Eastern before Nabers' 8:15 p.m. kickoff; refresh health, official inactives, current lineup and ESPN locks, and only act if a legal scoring slot is available."
   ],
   "fallback": "If all starting slots remain locked at Monday's check, make no lineup change. If ESPN exposes a genuinely unlocked, eligible slot before its scheduled deadline, reassess using live official status and legal alternatives; do not act on projection alone.",
-  "recheck_at": "2026-12-28T17:00:00-05:00",
+  "recheck_at": "2026-12-28T19:00:00-05:00",
   "deadline_at": "2026-12-28T20:15:00-05:00",
+  "preflight_followup": {
+    "observed_at": "2026-12-28T17:00:00-05:00",
+    "result": "Monday read-only preflight completed. Fresh ESPN verified the Week 16 score at 146.6-130.44, zero starters currently playing and zero yet to play, Nabers on the bench, and lineup protection off. Official NFL schedule lists Giants-Lions at 8:15 p.m.; Nabers has no game-status designation on the latest report, not a game-day inactive confirmation. No ESPN change was made.",
+    "next_check": "2026-12-28T19:00:00-05:00",
+    "handoff_record": "2026-week-16-monday-1700-preflight.json",
+    "report": "../analysis/2026-week-16.md#monday-5-pm-read-only-preflight--december-28"
+  },
   "verification": {
     "observed_at": "2026-12-27T19:01:35-05:00",
     "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
