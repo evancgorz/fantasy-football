@@ -1,5 +1,17 @@
 # Fantasy Football Decision Log
 
+### 2026-12-27 — Week 16 — Sunday 7 PM night-game lineup check
+
+- **Observed at:** Approximately 7:01 p.m. Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **Identity and rules:** Fresh authenticated ESPN verified Chet and the Jets, league `582597924`, team `3`, season `2026`, Week 16, point-per-reception scoring, nine starters and individual scheduled-kickoff locks; lineup protection is off.
+- **Matchup:** ESPN showed 146.6 actual points for Chet and the Jets to 95.14 for PAYrents in the live championship spanning Weeks 16–17; this is not a final result.
+- **Remaining lineup:** ESPN showed zero current and zero yet-to-play starters. Jeanty and Pollard's 4:05 p.m. game had begun; every scoring slot was locked. Malik Nabers is a bench receiver scheduled Monday at 8:15 p.m. ESPN projects him at 15.0 and the Giants' final report has no game designation, but he cannot replace a locked starter. Monday inactives are not yet available.
+- **Sunday-night game:** Jacksonville–Dallas at 8:20 p.m. has no player from our roster. The Jaguars' official inactives were checked; no lineup impact. ESPN Recent Activity showed our latest listed moves on Dec. 23–24 and no Pending Moves section was visible; inaccessible pending items cannot be ruled out.
+- **Decision:** Retain the current lineup. No legal lineup or market move can affect a locked Week 16 scoring slot; do not chase variance or edit a locked player.
+- **Action/verification:** Read-only authenticated ESPN review of team, box score, rules, market and Recent Activity; checked the official NFL schedule, Jaguars inactives and Giants final injury report. No ESPN mutation occurred. [Decision](../decisions/2026-week-16-sunday-1900-night-game.json) · [report](../analysis/2026-week-16.md#sunday-7-pm-night-game-lineup-check--december-27) · [briefing](../analysis/infographics/2026-week-16-sunday-1900-lineup-check.json) · [visual](../analysis/infographics/2026-week-16-sunday-1900-lineup-check.png).
+- **Next check:** Monday 5 p.m. Eastern read-only preflight, then 7 p.m. action-capable check before Nabers' 8:15 p.m. kickoff; refresh official status and ESPN locks, acting only if a legal scoring slot exists.
+
 ### 2026-12-27 — Week 16 — Sunday noon inactive check and retain
 
 - **Observed at:** Approximately 12:01 p.m. Eastern (UTC-05:00).

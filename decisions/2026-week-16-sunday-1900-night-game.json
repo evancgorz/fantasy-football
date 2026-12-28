@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-sunday-1900-night-game",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-27T19:01:35-05:00",
+  "status": "retained",
+  "category": "lineup review",
+  "summary": "Verified the live championship score, locks, remaining rostered players, official night-game inactives, market and activity. Every scoring slot had locked; no legal lineup or roster move remained.",
+  "responsible_automation": "sunday-late-game-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation authorizes timely, evidence-based lineup decisions without routine approval.",
+  "sources": [
+    {"url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "fact": "Fresh authenticated ESPN verified Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026 and Week 16. The current matchup showed 146.6 actual points for Chet and the Jets and 95.14 for PAYrents. Starters were Jordan Love, Ashton Jeanty, Sean Tucker, Jaxon Smith-Njigba, Justin Jefferson, Trey McBride, Tony Pollard, Houston D/ST and Jason Sanders. Bench included Malik Nabers (NYG WR, 15.0 projection); no player-specific opponent or lock values displayed. This is a live matchup snapshot, not a final two-week playoff result.", "observed_at": "2026-12-27T19:01:00-05:00"},
+    {"url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod", "fact": "ESPN labels the matchup Playoff Round 2 (NFL Week 16–NFL Week 17) and shows 146.6–95.14. Its current scoring-lineup counter shows zero currently playing and zero yet to play. The matchup is ongoing across two weeks; the live number is not a final result.", "observed_at": "2026-12-27T19:01:00-05:00"},
+    {"url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924", "fact": "Live rules confirm point-per-reception scoring, nine starters, seven bench positions plus one injured-reserve position, and lineup changes locking individually at scheduled game time; lineup protection is off.", "observed_at": "2026-12-27T19:00:00-05:00"},
+    {"url": "https://fantasy.espn.com/football/players/add?leagueId=582597924", "fact": "The live ESPN market loaded and displayed free-agent/waiver statuses and projections. No market add can improve a scoring slot after every starter's individual kickoff lock; no acquisition or drop was attempted.", "observed_at": "2026-12-27T19:00:00-05:00"},
+    {"url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "fact": "Recent Activity lists the latest Chet and the Jets moves on December 23–24. No Pending Moves section was visible on the team page. This cannot rule out a private or separately inaccessible pending item.", "observed_at": "2026-12-27T19:00:00-05:00"},
+    {"url": "https://www.nfl.com/schedules/2026/by-week/week-16", "fact": "Official schedule lists Titans–Raiders at 4:05 p.m. Sunday, Jaguars–Cowboys at 8:20 p.m. Sunday, and Giants–Lions at 8:15 p.m. Monday. Jeanty and Pollard's scheduled kickoff has passed; no player from Chet's roster is on Jacksonville or Dallas. Malik Nabers is on the bench for the Monday game.", "observed_at": "2026-12-27T19:01:00-05:00"},
+    {"url": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys", "fact": "Jacksonville's official 6:50 p.m. game-day report confirms its Week 16 inactive list for the 8:20 p.m. Jaguars–Cowboys game. None of Chet and the Jets' rostered players is on Jacksonville or Dallas, so the night-game inactives do not change lineup eligibility.", "observed_at": "2026-12-27T18:50:00-05:00"},
+    {"url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-lions", "fact": "The Giants' official final Week 16 injury report, published December 26, lists no game-status designation for Malik Nabers. Monday game-day inactives were not available at this Sunday observation; this report is not confirmation of Monday active status.", "observed_at": "2026-12-26T16:00:00-05:00"}
+  ],
+  "alternatives": [
+    "Retain all nine current scoring starters (selected). Every starter's scheduled game has kicked off, so the individual lineup deadline has passed; ESPN also shows zero current and zero yet-to-play starters.",
+    "Move Malik Nabers from the bench into the flexible slot for Monday: not legal now because Tony Pollard occupies a locked slot and all other scoring slots are also locked. Nabers is forecast at 15.0, but that forecast cannot be used without a legal open slot.",
+    "Add a free-agent receiver or other player: rejected; no unlocked scoring slot remains, so adding and dropping would not improve this week's lineup and would unnecessarily alter roster depth.",
+    "Sunday-night Jaguars or Cowboys replacement: not relevant; the live roster contains no player from either team. No lineup change can target that game.",
+    "No ESPN change (selected). Do not chase score variance or edit a locked player. Recheck Monday under the scheduled preflight/final windows for fresh status and locks."
+  ],
+  "expected_benefit": {"points": null, "basis": "Retaining the verified lineup avoids an illegal or retroactive move. No open scoring slot exists; no numerical gain, scoring distribution or win probability is claimed.", "confidence": "high"},
+  "rationale": "At approximately 7:01 p.m. Eastern, authenticated ESPN showed Chet and the Jets ahead 146.6–95.14 in the live playoff matchup that spans Weeks 16–17. The final score is not settled. The official schedule places Jeanty and Pollard in the 4:05 p.m. game; all nine current starters have passed their scheduled kickoff locks, and ESPN shows zero current and zero yet-to-play starters. Malik Nabers is a bench receiver with a Monday 8:15 p.m. game and a 15.0 ESPN projection, but he cannot replace a locked starter. The 8:20 p.m. Jaguars–Cowboys game has no Chet roster exposure. Official Jacksonville inactives have no effect on this roster. The Giants' final report gives Nabers no game designation, but Monday inactives remain pending. No lineup, waiver, add/drop, IR or trade action was made.",
+  "missing_evidence": [
+    "ESPN's per-player opponent and lock fields display --; the live league setting confirms individual locks at scheduled kickoff, so official kickoff times are used.",
+    "The ESPN box-score counters show zero currently playing and zero yet to play for the scoring lineup; current individual player fantasy totals are not separately provided in that view.",
+    "No Pending Moves section was visible and Recent Activity showed no newer Chet transaction than Dec. 24; private or separately inaccessible pending items cannot be ruled out.",
+    "The NFL.com Sunday inactives article was updated before the Jaguars–Cowboys game-day window; Jacksonville's official report was checked, but a separate Dallas official inactives page was not located. No Chet rostered player is on either team, so this does not affect a legal lineup choice.",
+    "Monday's official Giants–Lions inactive list is not available yet. The Giants' Dec. 26 final report without a Nabers designation is not a guarantee of game-day active status.",
+    "Full fresh snap, route, target and carry comparisons are not needed for this locked lineup review; no unlocked scoring choice remains."
+  ],
+  "execution_conditions": [
+    "No ESPN mutation was justified or attempted; the score, roster, rules, activity and market were read from live authenticated ESPN pages.",
+    "Do not edit any starter after that player's scheduled kickoff lock. There is no lineup-protection exception.",
+    "The Sunday 8:20 p.m. Jaguars–Cowboys game has no player on Chet's roster.",
+    "Next scheduled review is Monday Dec. 28 at 5:00 p.m. Eastern read-only preflight, followed by the 7:00 p.m. action-capable check before Nabers' 8:15 p.m. kickoff. Refresh his health, official inactives, current lineup and ESPN locks; only act if a legal scoring slot is available."
+  ],
+  "fallback": "If all starting slots remain locked at Monday's check, make no lineup change. If ESPN exposes a genuinely unlocked, eligible slot before its scheduled deadline, reassess using live official status and legal alternatives; do not act on projection alone.",
+  "recheck_at": "2026-12-28T17:00:00-05:00",
+  "deadline_at": "2026-12-28T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-27T19:01:35-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Fresh authenticated ESPN verified team identity, Week 16, live matchup 146.6–95.14, current lineup and bench, status/projection for Nabers, market, recent activity, and individual scheduled-kickoff lock settings. ESPN showed zero currently playing and zero yet to play in the scoring lineup. Official schedule and Jacksonville's game-day inactive report confirmed no Chet roster exposure in Jaguars–Cowboys. No ESPN mutation occurred.",
+    "report": "../analysis/2026-week-16.md#sunday-7-pm-night-game-lineup-check--december-27",
+    "source_briefing": "../analysis/infographics/2026-week-16-sunday-1900-lineup-check.json",
+    "visual": "../analysis/infographics/2026-week-16-sunday-1900-lineup-check.png"
+  },
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "The Week 16–17 championship remains in progress. Review the settled result and only legal alternatives after both weeks conclude; do not treat the live score or projections as final."}
+}

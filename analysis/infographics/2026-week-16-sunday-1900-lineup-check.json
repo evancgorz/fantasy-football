@@ -1,0 +1,31 @@
+{
+  "title": "The Lineup Is Already in a Meeting",
+  "subtitle": "Satirical briefing | live scores and status factual",
+  "observed_at": "2026-12-27T19:01:35-05:00",
+  "metrics": [
+    {"label": "Chet and the Jets · live actual points", "value": 146.6, "kind": "actual", "observed_at": "2026-12-27T19:01:00-05:00"},
+    {"label": "PAYrents · live actual points", "value": 95.14, "kind": "actual", "observed_at": "2026-12-27T19:01:00-05:00"}
+  ],
+  "moves": [
+    {
+      "label": "Keep the locked scoring lineup; leave Malik Nabers on the bench",
+      "status": "retained",
+      "reason": "Malik Nabers catches passes for New York. He is on our bench for Monday's game; only players in the scoring lineup earn points, but every lineup slot has already locked. His 15.0 ESPN projection is a forecast, not actual points. The front office has filed a request to move a locked door."
+    }
+  ],
+  "notes": [
+    "Live score: Chet and the Jets 146.6, PAYrents 95.14; the two-week championship is not final.",
+    "The 8:20 p.m. Jaguars–Cowboys game has no player from our roster.",
+    "Next check: Monday 5 p.m. preflight and 7 p.m. lineup check, before Nabers' 8:15 p.m. kickoff."
+  ],
+  "disclaimer": "All active scoring slots are locked; ESPN says zero starters are currently playing or yet to play. The Week 16–17 matchup remains in progress.",
+  "sources": [
+    {"label": "ESPN live roster and matchup", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-27T19:01:00-05:00"},
+    {"label": "Official NFL Week 16 schedule", "url": "https://www.nfl.com/schedules/2026/by-week/week-16", "observed_at": "2026-12-27T19:01:00-05:00"},
+    {"label": "Jaguars official Week 16 inactives", "url": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys", "observed_at": "2026-12-27T18:50:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "The front office has submitted a request to move a locked door.", "fact": "All nine scoring starters have passed their scheduled kickoff locks, and ESPN shows zero current or yet-to-play starters.", "report": "../2026-week-16.md#sunday-7-pm-night-game-lineup-check--december-27"},
+    {"joke": "The Lineup Is Already in a Meeting.", "fact": "Malik Nabers is a bench receiver scheduled Monday; no legal scoring slot remains unlocked.", "report": "../2026-week-16.md#sunday-7-pm-night-game-lineup-check--december-27"}
+  ]
+}
