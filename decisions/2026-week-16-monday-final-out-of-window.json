@@ -4,9 +4,9 @@
   "season": 2026,
   "week": 16,
   "observed_at": "2026-12-23T16:46:32-05:00",
-  "status": "blocked",
+  "status": "expired",
   "category": "lineup",
-  "summary": "Monday 7 PM final invoked on Wednesday afternoon: authenticated ESPN access verified, but final game-day check cannot yet be performed. No ESPN change.",
+  "summary": "Expired: Monday 7 PM final was invoked on Wednesday; later timely Monday preflight/final checks completed the read-only review. No ESPN change.",
   "responsible_automation": "monday-night-lineup-check",
   "requires_owner_approval": false,
   "owner_approval": "October 11 hands-off delegation applies to timely authorized decisions; the current invocation is outside its Monday final window.",
@@ -28,5 +28,5 @@
   "recheck_at": "2026-12-24T17:00:00-05:00",
   "deadline_at": "2026-12-25T13:00:00-05:00",
   "verification": {"observed_at": "2026-12-23T16:46:32-05:00", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "result": "Authenticated team page reached in fresh Cron session; no ESPN transaction attempted; Monday final not completed.", "report": "../analysis/2026-week-16.md"},
-  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Wrong-day invocation; game-day final remains outstanding. Current access recovery does not retroactively complete the blocked Tuesday waiver pass."}
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "The Wednesday out-of-window invocation did not substitute for the actual Monday checks. The Monday 5 p.m. preflight and 7 p.m. final later ran, verified all scoring slots locked, and recorded no legal lineup move. No Week 16 opportunity was missed by relying on this record; the original out-of-window failure remains historical. The separate Tuesday waiver login blocker was not retroactively resolved."}
 }

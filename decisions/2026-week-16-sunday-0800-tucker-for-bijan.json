@@ -95,8 +95,8 @@
     "visual": "../analysis/infographics/2026-week-16-sunday-0800-tucker-for-bijan.png"
   },
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": "The Sunday games have not started at decision time. Compare actual scoring and legal alternatives after Week 16 settles, using information available before kickoff; do not rewrite the rationale with hindsight."
+    "actual_points": 21.9,
+    "alternative_actual_points": 0.0,
+    "process_review": "Week 16 settled: Tucker scored 21.9 actual points and officially inactive Robinson scored 0.0. The replacement call avoided an inactive zero; this outcome supports, but does not prove, the decision-time rationale. The two-week title remains open through Week 17."
   }
 }

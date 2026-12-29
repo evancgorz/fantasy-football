@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 16,
   "observed_at": "2026-12-25T19:16:45-05:00",
-  "status": "monitoring",
+  "status": "completed",
   "category": "lineup review",
   "summary": "Retained Jaxon Smith-Njigba in a starting receiver slot before Seattle's 8:15 p.m. Eastern kickoff; no ESPN change.",
   "responsible_automation": "2026-week-16-holiday-lineup-check",
@@ -79,9 +79,10 @@
     "result": "Fresh live authenticated ESPN page verified Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026, Week 16, current roster, ESPN statuses/projections and the 25.2–23.24 live matchup snapshot. League settings verified individual scheduled-game locks. The official Seahawks/Rams inactive list does not include Smith-Njigba. The existing starting receiver lineup was retained; no ESPN mutation occurred.",
     "report": "../analysis/2026-week-16.md#friday-715-pm-holiday-lineup-check--december-25"
   },
+  "status": "completed",
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": "Retained Smith-Njigba before his scheduled kickoff based on live roster, active status and legal alternatives. Review actual scoring and alternatives after the game settles; do not treat the forecast as actual points or use hindsight to rewrite the decision-time rationale."
+    "actual_points": 27.2,
+    "alternative_actual_points": 16.9,
+    "process_review": "Smith-Njigba scored 27.2 actual points; the legal rostered receiver comparison Olave scored 16.9. The selected starter outscored that alternative by 10.3, supporting the retain decision without turning projections into guarantees. The championship continues through Week 17."
   }
 }

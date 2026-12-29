@@ -33,5 +33,5 @@
   "recheck_at": "2026-12-24T19:05:00-05:00",
   "deadline_at": "2026-12-24T20:15:00-05:00",
   "verification": {"observed_at": "2026-12-24T19:03:09-05:00", "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "result": "ESPN shows the 7:02 p.m. free-agent addition and release to waivers; reloaded team page confirms Houston bench, Pittsburgh starting, Fannin absent and McBride starting.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24", "visual": "../analysis/infographics/2026-week-16-texans-add.png"},
-  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Acquisition verified; Houston was subsequently started in a separately verified action. Actual results remain pending."}
+  "outcome": {"actual_points": 10.0, "alternative_actual_points": 10.0, "process_review": "Houston was subsequently started in a separately verified action and scored 10.0 actual Week 16 points; retained Pittsburgh also scored 10.0. The acquisition provided a legal matchup option but no Week 16 scoring edge over Pittsburgh. Fannin's counterfactual was not verified as a legal rostered option at the scoring deadline."}
 }

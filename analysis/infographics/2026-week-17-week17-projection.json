@@ -1,0 +1,31 @@
+{
+  "title": "Week 17 Forecast: 140.6 vs 144.4",
+  "subtitle": "The matchup is not final; these are ESPN projections only.",
+  "observed_at": "2026-12-29T09:06:57-05:00",
+  "disclaimer": "ESPN shows 0.0 Week 17 actual points. Projection is not a final score or a win probability. NFL schedule data conflicts with ESPN's open Week 17 period.",
+  "sources": [
+    {
+      "label": "ESPN Week 17 playoff box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&seasonId=2026&teamId=4",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "label": "Official NFL Week 17 schedule conflict",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "observed_at": "2026-12-29T09:05:00-05:00"
+    }
+  ],
+  "metrics": [
+    {"label": "Chet and the Jets — projection", "value": 140.6, "kind": "projection", "observed_at": "2026-12-29T09:06:57-05:00"},
+    {"label": "PAYrents — projection", "value": 144.4, "kind": "projection", "observed_at": "2026-12-29T09:06:57-05:00"},
+    {"label": "Forecast gap — opponent ahead", "value": 3.8, "kind": "projection", "observed_at": "2026-12-29T09:06:57-05:00"}
+  ],
+  "moves": [],
+  "notes": [
+    "ESPN: Week 17 actuals 0.0–0.0; NFL schedule endpoint marks listed Week 17 games FINAL. Verify before any deadline action.",
+    "The front office asked the forecast to notarize itself; it remains a forecast."
+  ],
+  "comedic_anchors": [
+    {"joke": "The forecast was asked to notarize itself.", "literal_anchor": "The Week 17 values are ESPN projections; actual points are 0.0–0.0 and no win probability is available.", "report_reference": "analysis/2026-week-17.md#results-and-opponent"}
+  ]
+}

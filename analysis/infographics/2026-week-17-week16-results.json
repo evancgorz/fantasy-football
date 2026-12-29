@@ -1,0 +1,31 @@
+{
+  "title": "Week 16 Results: The First Half Went to PAYrents",
+  "subtitle": "PAYrents led the week; the two-week championship remains open.",
+  "observed_at": "2026-12-29T09:06:57-05:00",
+  "disclaimer": "Week 16 actual points only. ESPN confirms the championship continues through Week 17; this is not the final title result.",
+  "sources": [
+    {
+      "label": "ESPN Week 16 playoff box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&seasonId=2026&teamId=4",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "label": "ESPN playoff scoreboard",
+      "url": "https://fantasy.espn.com/football/league/scoreboard?leagueId=582597924&matchupPeriodId=16",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    }
+  ],
+  "metrics": [
+    {"label": "Chet and the Jets — actual", "value": 146.6, "kind": "actual", "observed_at": "2026-12-29T09:06:57-05:00"},
+    {"label": "PAYrents — actual", "value": 158.84, "kind": "actual", "observed_at": "2026-12-29T09:06:57-05:00"},
+    {"label": "Week 16 deficit — actual", "value": 12.24, "kind": "actual", "observed_at": "2026-12-29T09:06:57-05:00"}
+  ],
+  "moves": [],
+  "notes": [
+    "Only Week 16 is settled. Week 17 still decides the two-week championship.",
+    "The front office has sent the deficit to a committee for measurement with a twelve-point ruler."
+  ],
+  "comedic_anchors": [
+    {"joke": "A committee measures the deficit with a twelve-point ruler.", "literal_anchor": "PAYrents scored 158.84 actual points; Chet and the Jets scored 146.60, a 12.24-point Week 16 deficit.", "report_reference": "analysis/2026-week-17.md#results-and-opponent"}
+  ]
+}

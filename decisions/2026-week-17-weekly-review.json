@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-17-weekly-review",
+  "season": 2026,
+  "week": 17,
+  "observed_at": "2026-12-29T09:06:57-05:00",
+  "status": "completed",
+  "category": "weekly review",
+  "summary": "Read-only review verified Week 16 actuals and the still-open Week 17 two-week championship matchup; ESPN Week 17 projections and the NFL schedule endpoint conflict, so exact Week 17 locks remain unverified.",
+  "responsible_automation": "fantasy-weekly-review",
+  "requires_owner_approval": false,
+  "owner_approval": "No approval is needed for a read-only review; the run made no ESPN changes.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated ESPN verified Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026, current NFL Week 17 page, 10-4 regular-season record/first of four, current roster, and Week 17 forecasts.",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&seasonId=2026&teamId=4",
+      "fact": "ESPN playoff Round 2 spans Weeks 16-17. Week 16 actuals are PAYrents 158.84 and Chet and the Jets 146.6. Week 17 actuals are 0.0 and 0.0; forecasts are 144.4 and 140.6 respectively.",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live settings confirm nine starters, seven bench plus one IR slot, one point per reception, scheduled-kickoff individual locks, lineup protection off, one-day waivers, and waiver priority fourth of four.",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/statcorrections?leagueId=582597924&seasonId=2026",
+      "fact": "Week 16 Stat Corrections page displayed no correction rows at observation time.",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Latest visible Chet transactions are dated Dec. 23-24. No pending transaction is visible; separately inaccessible private claims/offers cannot be ruled out.",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "fact": "Official NFL Week 17 page labels its schedule section Dec. 31-Jan. 4 but lists games as FINAL, conflicting with ESPN's upcoming Week 17 page and zero actual points.",
+      "observed_at": "2026-12-29T09:05:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Treat Week 16's 146.6-158.84 score as the final championship result: rejected because ESPN confirms the championship spans Week 16-17 and Week 17 is still open in ESPN.",
+    "Use Week 17 projections 140.6 and 144.4 as actual results or a win probability: rejected; they are ESPN forecasts only, with Week 17 actuals currently zero.",
+    "Infer exact player deadlines from NFL.com: rejected because the current official schedule endpoint marks Week 17 games final while ESPN labels the Week 17 fantasy period upcoming.",
+    "Make a lineup, waiver, add/drop, IR, or trade change: prohibited in this read-only weekly review; none was attempted."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "The review updates verified results, decision outcomes, and a fresh-action handoff. No ESPN change or quantified future points benefit is claimed.",
+    "confidence": "unknown"
+  },
+  "rationale": "The final Week 16 points and player-level outcomes are available in ESPN's two-week championship box score. The matchup remains open through Week 17. The current Week 17 forecast is slightly lower for Chet and the Jets, but no probability is validated. ESPN player opponent/lock fields are blank, and the official NFL schedule page contradicts ESPN by showing Week 17 game rows as final. Preserve the roster and require the next action-capable run to reconcile live week and kickoff state before time-sensitive action.",
+  "missing_evidence": [
+    "A reconciled official Week 17 game schedule and player-by-player kickoff/lock map.",
+    "Current Week 17 official practice participation, injury designations, game-day inactive lists, and workloads for rostered players and waiver candidates.",
+    "Exact current waiver processing time and whether private claims/offers exist outside visible ESPN pages.",
+    "Fresh Week 17 snap, route, target, carry, and goal-line usage audit; ESPN projections and season averages do not supply those metrics."
+  ],
+  "execution_conditions": [
+    "This review was ESPN read-only; no lineup, waiver, add/drop, IR, or trade mutation was attempted.",
+    "Do not use the Week 16 score as the two-week playoff result.",
+    "Before a future Week 17 move, reconcile the ESPN period and official NFL schedule, then refresh player health, legality, and individual lock.",
+    "The Tuesday 7 p.m. waiver run must independently reread the live market and the separate waiver-market handoff record."
+  ],
+  "fallback": "Preserve the current lineup and roster until live Week 17 schedule/lock state and player status are verified in an authorized action-capable run. Report the schedule conflict; do not infer a deadline or submit a speculative move.",
+  "recheck_at": "2026-12-29T19:00:00-05:00",
+  "deadline_at": null,
+  "verification": {
+    "observed_at": "2026-12-29T09:06:57-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Authenticated ESPN verified identity, roster, Week 17 page, matchup period, current projections, Week 16 final actual score/player totals, league rules, waiver priority, stat-correction view, and visible recent activity. The NFL Week 17 schedule page showed games as final while ESPN still showed Week 17 actuals at 0.0; exact deadlines are not reconciled. No ESPN changes were made.",
+    "report": "../analysis/2026-week-17.md",
+    "visuals": [
+      "../analysis/infographics/2026-week-17-week16-results.png",
+      "../analysis/infographics/2026-week-17-week17-projection.png"
+    ]
+  },
+  "outcome": {
+    "actual_points": 146.6,
+    "alternative_actual_points": null,
+    "process_review": "Week 16 settled at 146.6-158.84. The two-week championship is not settled because Week 17 remains open in ESPN. Week 16 decision outcomes are recorded in the report and individual decision files; no Week 17 move was attempted."
+  }
+}

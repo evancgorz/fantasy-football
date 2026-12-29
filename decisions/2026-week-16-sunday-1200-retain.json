@@ -111,8 +111,8 @@
     "report": "../analysis/2026-week-16.md#sunday-noon-inactive-check--december-27"
   },
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": "The 1:00 p.m. games had not started at the decision time. Compare actual scoring and legal alternatives only after games settle; do not treat projections or the live matchup snapshot as final or rewrite the decision using hindsight."
+    "actual_points": 20.5,
+    "alternative_actual_points": 16.9,
+    "process_review": "Week 16 settled: Pollard scored 20.5 actual points versus Olave's 16.9 in the legal flexible-slot comparison. Tucker scored 21.9, McBride 4.2, and Sanders 10.0. These outcomes do not turn the forecasts into guarantees; the selected Pollard call was supported by the result, while McBride's low score alone does not prove a process error. The championship continues through Week 17."
   }
 }

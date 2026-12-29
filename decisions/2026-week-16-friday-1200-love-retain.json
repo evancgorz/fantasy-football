@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 16,
   "observed_at": "2026-12-25T12:02:38-05:00",
-  "status": "monitoring",
+  "status": "completed",
   "category": "lineup review",
   "summary": "Kept Jordan Love in the quarterback slot for the 1:00 p.m. Eastern Packers-Bears game; no ESPN move.",
   "responsible_automation": "2026-week-16-holiday-lineup-check",
@@ -84,9 +84,10 @@
     "source_briefing": "../analysis/infographics/2026-week-16-friday-1200-lineup-check.json",
     "visual": "../analysis/infographics/2026-week-16-friday-1200-lineup-check.png"
   },
+  "status": "completed",
   "outcome": {
-    "actual_points": null,
+    "actual_points": 15.2,
     "alternative_actual_points": null,
-    "process_review": "Retained Love before the individual kickoff deadline. No ESPN mutation occurred; compare actual results and legal alternatives after the game settles without assuming hindsight makes a different choice knowable."
+    "process_review": "Love scored 15.2 actual points after the timely retain decision. No specific alternative quarterback's actual Week 16 score was verified for this review, so no counterfactual is claimed. The two-week championship remains open through Week 17."
   }
 }

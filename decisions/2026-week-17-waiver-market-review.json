@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-17-waiver-market-review",
+  "season": 2026,
+  "week": 17,
+  "observed_at": "2026-12-29T09:06:57-05:00",
+  "status": "monitoring",
+  "category": "waiver",
+  "summary": "Read-only market review found no immediate free agents; the best sampled Week 17 running-back candidates are marked WA (Wed). No claim/drop recommendation is made until Week 17 schedule, status, workload, and drop value are freshly verified.",
+  "responsible_automation": "fantasy-weekly-review",
+  "requires_owner_approval": false,
+  "owner_approval": "Routine waiver decisions are delegated under the October 11 hands-off policy; this read-only handoff does not itself authorize or submit a claim.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Week 17 available RB market showed D'Andre Swift (19.5 projected, 16.9 season average, 22.0 last game), Rhamondre Stevenson (15.7, 13.7, 8.4), and Josh Jacobs (15.3, 13.7, 5.6); each displayed WA (Wed). Free Agents filter returned no results. Opponent fields displayed --.",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Current lineup forecasts include Jeanty 19.4, Tucker 17.0, Pollard 16.0, and Bijan Robinson 18.2 (ESPN questionable); bench includes Irving 0.0 (ESPN out). Current roster has seven bench positions and the team has waiver priority fourth of four.",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live settings show one-day waivers, individual scheduled-game locks, nine starters, seven bench positions plus one IR slot, and no remaining trade deadline.",
+      "observed_at": "2026-12-29T09:06:57-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "fact": "Official NFL Week 17 schedule endpoint currently displays games marked FINAL, conflicting with ESPN's upcoming Week 17 fantasy period and zero actual points.",
+      "observed_at": "2026-12-29T09:05:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "D'Andre Swift, Chicago RB (market candidate, not a recommendation to claim): highest sampled RB forecast at 19.5 versus Pollard 16.0, Tucker 17.0 and Jeanty 19.4. His 2026 ESPN season average is 16.9 and last-game score 22.0. Health, matchup, opponent, kickoff, exact role, and drop value are not verified; ESPN labels him WA (Wed).",
+    "Rhamondre Stevenson, New England RB: 15.7 forecast, 13.7 season average, 8.4 last game; below current starting RB forecasts. No current Week 17 health, workload, opponent, or lock verification; ESPN labels him WA (Wed).",
+    "Josh Jacobs, Green Bay RB: 15.3 forecast, 13.7 season average, 5.6 last game; below current starting RB forecasts. No current Week 17 health, workload, opponent, or lock verification; ESPN labels him WA (Wed).",
+    "No claim this review: selected because the run is read-only and the official NFL schedule page conflicts with ESPN's upcoming Week 17 period; projections alone do not establish expected benefit or a safe drop."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "A waiver addition might provide a flex or injury replacement, but the schedule, health, role, and legal drop are unresolved. No claim value or point gain is established from forecasts alone.",
+    "confidence": "unknown"
+  },
+  "rationale": "The ESPN available-player view lists all sampled candidates as WA (Wed), while the Free Agents filter returned no results. Swift has a forecast close to Jeanty and above Pollard/Tucker, but that numerical comparison is not a verified evidence-adjusted upgrade. No Week 17 opponent or player lock appears in ESPN, and the official NFL schedule endpoint currently reports games final while ESPN shows the period upcoming. The action-capable waiver run must refresh the exact current slate, health/practice, player market, processing status, waiver priority, and full-roster drop cost before claiming or dropping anyone.",
+  "missing_evidence": [
+    "Current Week 17 official NFL schedule with reliable team-by-team dates and kickoff times; the endpoint conflicts with ESPN.",
+    "Current Week 17 injury reports, practice participation, game status, and expected role for Swift, Stevenson, Jacobs, and Chet's rostered alternatives.",
+    "Exact waiver processing time, any existing private/pending claims, and whether a claim remains timely.",
+    "Fresh workload data (snaps, routes, targets, carries, goal-line work) and the best exact drop from Chet's bench."
+  ],
+  "execution_conditions": [
+    "No waiver claim, add, drop, lineup swap, IR move, or trade was made during this read-only weekly review.",
+    "At Tuesday 7 p.m. Eastern waiver execution, verify current ESPN team/week, current official schedule, legal deadlines, candidate status and current market status before acting.",
+    "Do not claim Swift or release Bucky Irving, a defense, or any other player solely from this stale projection snapshot; compare the exact drop and whole-roster benefit with fresh status and role evidence.",
+    "If schedule/period conflict or a legal processing deadline remains unresolved, preserve the roster and record the precise blocker rather than submit an expired or speculative claim."
+  ],
+  "fallback": "Keep the roster unchanged until a fresh action-capable run verifies the current Week 17 schedule, eligibility, candidate status, and drop value. No owner approval is required for a later evidence-backed action under delegated authority.",
+  "recheck_at": "2026-12-29T19:00:00-05:00",
+  "deadline_at": null,
+  "verification": {
+    "observed_at": "2026-12-29T09:06:57-05:00",
+    "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+    "result": "Market filter verified no immediate free agents and sampled three Week 17 RB candidates labeled WA (Wed). Current lineup and league rules were checked. No claim or other ESPN action was made. Recheck is assigned to the Tuesday 7 p.m. waiver run.",
+    "report": "../analysis/2026-week-17.md#waiver-and-replacement-value-review"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "Pending fresh market, status, schedule, and release-cost review during the authorized waiver run. This is a handoff, not a submitted claim or approval request."
+  }
+}

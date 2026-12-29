@@ -119,8 +119,8 @@
     "visual": "../analysis/infographics/2026-week-16-saturday-1530-jeanty-start.png"
   },
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": "The Week 16 games have not settled. Compare actual scoring and legal alternatives after the matchup finishes; do not treat projections or the current live score as final and do not rewrite the decision using hindsight."
+    "actual_points": 25.7,
+    "alternative_actual_points": 13.5,
+    "process_review": "Week 16 settled: Jeanty scored 25.7 actual points and Taylor 13.5, a 12.2-point difference. This supports the close decision but does not establish that the alternative was knowably worse. The two-week championship continues through Week 17."
   }
 }

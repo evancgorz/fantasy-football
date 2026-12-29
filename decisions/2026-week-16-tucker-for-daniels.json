@@ -39,5 +39,5 @@
   "recheck_at": "2026-12-24T17:00:00-05:00",
   "deadline_at": "2026-12-25T13:00:00-05:00",
   "verification": {"observed_at": "2026-12-23T19:04:35-05:00", "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924", "result": "Activity shows Tucker added from free agency and Daniels dropped to waivers at 7:04 p.m.; reloaded team page shows Tucker on bench, Daniels absent, Love still starting, and full bench; no separate lineup swap.", "report": "../analysis/2026-week-16.md#wednesday-waiver-outcome-and-free-agent-move--december-23", "source_briefing": "../analysis/infographics/2026-week-16-tucker-add.json"},
-  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Transaction verified; actual playing time and fantasy results remain pending."}
+  "outcome": {"actual_points": 21.9, "alternative_actual_points": null, "process_review": "Tucker was later placed in the Week 16 scoring lineup under the separately verified Sunday decision and scored 21.9 actual points. His acquisition enabled an available replacement for inactive Robinson; the Week 16 add itself did not score while he was on the bench. The Tuesday login blocker did not establish a specific missed claim."}
 }

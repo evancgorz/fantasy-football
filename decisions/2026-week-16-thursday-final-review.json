@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 16,
   "observed_at": "2026-12-24T19:08:26-05:00",
-  "status": "monitoring",
+  "status": "completed",
   "category": "lineup review",
   "summary": "Retained Jordan Love and Tony Pollard; monitor Bijan Robinson and holiday individual deadlines. ESPN opponent fields remain unavailable.",
   "responsible_automation": "thursday-lineup-check",
@@ -28,5 +28,5 @@
   "recheck_at": "2026-12-25T12:00:00-05:00",
   "deadline_at": "2026-12-25T13:00:00-05:00",
   "verification": {"observed_at": "2026-12-24T19:08:26-05:00", "result": "Fresh roster confirmed Houston starting and Pittsburgh benched; Love, Pollard and other listed starters retained. ESPN individual lock fields unavailable.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24"},
-  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Houston acquisition and lineup change archived separately; pending game results and future checks."}
+  "outcome": {"actual_points": 146.6, "alternative_actual_points": null, "process_review": "The Week 16 handoffs were resolved by later holiday and Sunday checks. Houston was separately started and scored 10.0, matching Pittsburgh's 10.0. Week 16 team actual was 146.6 against 158.84; Week 17 remains open. No unresolved Thursday lineup action remains."}
 }

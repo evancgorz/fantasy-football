@@ -4,7 +4,7 @@
   "season": 2026,
   "week": 16,
   "observed_at": "2026-12-26T19:01:47-05:00",
-  "status": "monitoring",
+  "status": "completed",
   "category": "lineup review",
   "summary": "Retained Justin Jefferson in a starting receiver slot before the Vikings-Commanders 8:00 p.m. Eastern kickoff; no ESPN change.",
   "responsible_automation": "2026-week-16-holiday-lineup-check",
@@ -91,9 +91,10 @@
     "result": "Fresh authenticated ESPN page verified Chet and the Jets, league 582597924, team 3, season 2026, Week 16, current roster and Jefferson in a starting WR slot with no injury marker. Live settings verified point-per-reception scoring and individual scheduled-game locks. Minnesota's official inactive notice and NFL.com's 6:44 p.m. updated inactives list do not include Jefferson. ESPN showed Olave and Nabers as receiver-eligible roster alternatives with lower forecasts and London out. No lineup or roster change was made.",
     "report": "../analysis/2026-week-16.md#saturday-7-pm-holiday-lineup-check--december-26"
   },
+  "status": "completed",
   "outcome": {
-    "actual_points": null,
-    "alternative_actual_points": null,
-    "process_review": "The Vikings-Commanders game has not settled at decision time. Review the actual score and legal alternatives after the matchup settles; do not treat the projection or the live championship snapshot as final or rewrite the decision with hindsight."
+    "actual_points": 11.9,
+    "alternative_actual_points": 16.9,
+    "process_review": "Jefferson scored 11.9 actual points and the rostered legal alternative Olave scored 16.9, a 5.0-point difference. Jefferson had no listed health issue at the decision time; the result is a counterfactual miss, not evidence alone of a process error. The two-week title remains open."
   }
 }

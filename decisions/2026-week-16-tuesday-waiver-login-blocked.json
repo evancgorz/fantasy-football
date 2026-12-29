@@ -41,5 +41,5 @@
     "result": "login-required; no ESPN transaction was attempted.",
     "report": "../analysis/2026-week-16.md"
   },
-  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "No review of live acquisition options was possible and no particular missed opportunity was established."}
+  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "The Tuesday pass remained login-blocked and could not be reconstructed. Wednesday's later authenticated move was independently evaluated and verified, but neither it nor the absence of visible pending claims establishes a specific missed Tuesday opportunity. This is a historical access failure, not a current pending claim or authorization."}
 }

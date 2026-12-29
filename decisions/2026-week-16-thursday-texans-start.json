@@ -26,5 +26,5 @@
   "recheck_at": "2026-12-25T12:00:00-05:00",
   "deadline_at": "2026-12-24T20:15:00-05:00",
   "verification": {"observed_at": "2026-12-24T19:06:43-05:00", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "result": "ESPN displayed Moves Saved; subsequent fresh team-page load confirms Houston starting at defense and Pittsburgh on bench. Team forecast 150.3, actual 0.0.", "report": "../analysis/2026-week-16.md#thursday-final-lineup--december-24", "visual": "../analysis/infographics/2026-week-16-texans-start.png"},
-  "outcome": {"actual_points": null, "alternative_actual_points": null, "process_review": "Lineup change verified before scheduled kickoff; compare actual results after games settle."}
+  "outcome": {"actual_points": 10.0, "alternative_actual_points": 10.0, "process_review": "Houston and the retained Pittsburgh defense each scored 10.0 actual Week 16 points; the switch produced no scoring difference. The decision was legal and evidence-backed at the time, but its forecast/ranking edge did not become an actual points gain. Pittsburgh remained rostered for Week 17."}
 }

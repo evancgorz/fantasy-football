@@ -2,18 +2,26 @@
 
 ## Scoreboard
 
-**Verified December 15: 10 wins, 4 losses · No. 1 seed.** The Jets beat PAYrents **149.26–96.94** in Week 14. Our first-round opponent is Oldies but Goodies. The actual score is **0.00–0.00**, with ESPN projecting **150.4–117.1**. [Week 14 final](https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=14&scoringPeriodId=14&seasonId=2026&teamId=3&view=scoringperiod) · [First round](https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=15&scoringPeriodId=15&seasonId=2026&teamId=2&view=scoringperiod) · [Standings](https://fantasy.espn.com/football/league/standings?leagueId=582597924)
+**Verified December 29, 9:06 a.m. Eastern:** 10 wins, 4 losses · No. 1 regular-season seed. The championship against PAYrents spans Weeks 16–17. Week 16 is settled: PAYrents scored **158.84 actual points** and Chet and the Jets scored **146.60**, a 12.24-point Week 16 deficit. Week 17 remains open in ESPN, which shows **0.0–0.0 actual** and currently projects **140.6 for Chet and the Jets and 144.4 for PAYrents**; those are forecasts, not points already earned. [Week 16 box score](https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&seasonId=2026&teamId=4) · [Week 17 review](analysis/2026-week-17.md) · [Standings](https://fantasy.espn.com/football/league/standings?leagueId=582597924)
+
+**Deadline alert:** ESPN shows Week 17 upcoming but does not display player opponents or lock times. The official NFL Week 17 schedule page currently labels its games final. The mismatch means the next exact kickoff deadline has not been verified; action-capable checks must reconcile it before any move.
 
 ## Did management help?
 
-| Call | What happened | Front office explanation |
-| --- | --- | --- |
-| Added and started tight end Harold Fannin Jr. | His **16.50** points filled in for Trey McBride, who had the week off. [Decision](decisions/2026-week-14-thursday-fannin-start.json) | Management successfully located a tight end who was scheduled to work. |
-| Stayed with receiver Jaxon Smith-Njigba | He scored **42.10**. Malik Nabers scored **13.60** on our bench. [Decision](decisions/2026-week-14-sunday-afternoon.json) | The front office’s most productive move was to stop touching the lineup. |
-| Started running back Jonathan Taylor over Tony Pollard | Taylor scored **23.50** and Pollard scored **24.80**. The **1.30-point** difference left the result unchanged. [Decision](decisions/2026-week-14-noon-taylor-start.json) | The 1.30-point discrepancy has been referred to a committee of both running backs. |
-| Started receiver Chris Olave over Drake London in Week 6 | Olave’s **14.3** beat London’s **12.2**. That **2.1-point** difference mattered in a **1.84-point** win. [Week 6 scorecard](analysis/2026-week-07.md#week6-decision-scorecard) | Accounting classifies a 1.84-point margin as a comfortable operating reserve. |
+A player earns fantasy points for our team only when placed in a scoring lineup; a bench player’s game score does not count for us. Week 16 is one half of the two-week championship, not the final result.
 
-The [Week 15 review](analysis/2026-week-15.md) covers the playoff matchup, lineup calls, Wednesday waivers, and Saturday and holiday deadlines.
+| Call | What actually scored | Front-office explanation |
+| --- | --- | --- |
+| Started running back Ashton Jeanty instead of Jonathan Taylor | Jeanty scored **25.7**; Taylor scored **13.5**. Jeanty’s **12.2-point** edge nearly matched the Week 16 deficit, but did not erase it. [Decision](decisions/2026-week-16-saturday-1530-jeanty-for-taylor.json) | Management has submitted the 0.04-point remainder to accounting, which is expected to form a committee. |
+| Put running back Sean Tucker in for inactive Bijan Robinson | Tucker scored **21.9**; Robinson scored **0.0**. [Decision](decisions/2026-week-16-sunday-0800-tucker-for-bijan.json) | The emergency plan correctly noticed the word “out.” A plaque is being considered. |
+| Kept running back Tony Pollard in the flexible slot instead of receiver Chris Olave | Pollard scored **20.5**; Olave scored **16.9**. [Decision](decisions/2026-week-16-sunday-1200-retain.json) | The front office will claim this was a highly sophisticated 3.6-point filing system. |
+| Kept receiver Jaxon Smith-Njigba in the lineup | He scored **27.2**; Olave scored **16.9**. [Decision](decisions/2026-week-16-friday-1915-jsn-retain.json) | Management has issued itself a certificate for not touching the strongest receiver call. |
+| Kept receiver Justin Jefferson in the lineup | He scored **11.9**; Olave scored **16.9**. There was no health/inactive warning at decision time; this five-point hindsight gap alone does not show a process error. [Decision](decisions/2026-week-16-saturday-1900-jefferson-retain.json) | The committee will not be allowed to review this one using a time machine. |
+| Started Houston’s team defense instead of Pittsburgh’s | Both scored **10.0**. [Decision](decisions/2026-week-16-thursday-texans-start.json) | The front office achieved exact equality and has classified it as a strategic tie. |
+
+[Week 16 actual-score briefing](analysis/infographics/2026-week-17-week16-results.png) · [Week 17 forecast briefing](analysis/infographics/2026-week-17-week17-projection.png)
+
+The [Week 17 weekly review](analysis/2026-week-17.md) covers the current roster, waiver market, previous-week scorecard, and unresolved schedule conflict. The title is still undecided.
 
 ## How we run the team
 
