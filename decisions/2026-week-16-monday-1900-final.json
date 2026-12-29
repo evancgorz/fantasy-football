@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-16-monday-1900-final",
+  "season": 2026,
+  "week": 16,
+  "observed_at": "2026-12-28T19:02:17-05:00",
+  "status": "completed",
+  "category": "lineup review",
+  "summary": "The live Week 16 score remains 146.6–130.44. ESPN shows zero starters playing or yet to play; all nine scoring slots have locked. Malik Nabers is not on the Giants' official inactive list, but no legal slot is available for him. Retained the lineup; no ESPN change.",
+  "responsible_automation": "monday-night-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off delegation authorizes timely, evidence-based lineup decisions without routine approval.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-28T19:02:17-05:00",
+      "fact": "Fresh authenticated ESPN page verified Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026 and Week 16. The nine starters are Jordan Love (QB), Ashton Jeanty and Sean Tucker (RB), Jaxon Smith-Njigba and Justin Jefferson (WR), Trey McBride (TE), Tony Pollard (FLEX), Texans D/ST and Jason Sanders (K). Malik Nabers is on the bench as a Giants WR with a 15.0 projection and no ESPN injury marker. ESPN's player-specific opponent/lock fields show --."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&scoringPeriodId=16&seasonId=2026&teamId=4&view=scoringperiod",
+      "observed_at": "2026-12-28T19:02:17-05:00",
+      "fact": "Playoff Round 2 spans NFL Weeks 16–17. Week 16 actual score is Chet and the Jets 146.6, PAYrents 130.44. ESPN shows zero starters currently playing, zero yet to play and zero minutes left for both teams; the matchup is not a final two-week result."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "observed_at": "2026-12-28T19:02:17-05:00",
+      "fact": "Live league settings confirm nine starters, seven bench positions plus one IR position, one point per reception, lineup changes locking individually at scheduled kickoff, and lineup protection off."
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "observed_at": "2026-12-28T19:02:17-05:00",
+      "fact": "Recent Activity lists the latest visible Chet transactions as the Dec. 24 Houston defense addition/Fannin release and Dec. 23 Tucker addition/Daniels release. No pending transaction is visible; separately inaccessible private offers or pending items cannot be ruled out."
+    },
+    {
+      "url": "https://giants.com/news/monday-night-football-injury-report-detroit-lions-amon-ra-st-brown-status-deonte-banks-paulson-adebo",
+      "observed_at": "2026-12-28T19:02:17-05:00",
+      "fact": "The Giants' official game-day inactive list, published at 6:45 p.m. Eastern, does not list Malik Nabers. This is not a guarantee of his workload or fantasy points."
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "observed_at": "2026-12-28T19:03:44-05:00",
+      "fact": "The official Week 16 schedule gives Giants at Lions on Monday, Dec. 28 at 8:15 p.m. Eastern. This is the conservative individual lock deadline for Nabers; ESPN does not display a player-specific countdown."
+    }
+  ],
+  "alternatives": [
+    "Retain the nine current starters (selected). ESPN reports zero starters yet to play and zero minutes left; the league has individual kickoff locks and lineup protection is off.",
+    "Move Nabers from the bench into WR or FLEX before his 8:15 p.m. game: not legal because every Week 16 scoring slot is already locked. The move control or his later kickoff does not reopen a locked slot.",
+    "Add or drop a player to change the Week 16 score: rejected because a roster transaction cannot reopen a locked scoring slot and no Week 16 scoring benefit is available. No Week 17 acquisition was attempted in this final-lock check."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "No Week 16 lineup change is legal. Retaining the verified lineup avoids an illegal or retroactive edit; no point gain is claimed.",
+    "confidence": "high"
+  },
+  "rationale": "The live ESPN box score shows all nine Week 16 scoring starters have finished, with zero currently playing, zero yet to play and zero minutes remaining. The league locks each player's lineup position at scheduled kickoff and lineup protection is off. Nabers is a bench receiver with a Monday 8:15 p.m. game; although the Giants' 6:45 p.m. official inactive list does not name him, no Week 16 scoring slot can legally accept him. The live score is 146.6–130.44 for Week 16 within a two-week playoff round and is not the final championship result. No ESPN lineup or roster mutation was made.",
+  "missing_evidence": [
+    "ESPN player-specific opponent and lock fields display --; exact NFL game time and the league's individual-lock setting establish the conservative 8:15 p.m. deadline.",
+    "No Pending Moves section or pending transaction is visible; separately inaccessible private or pending items cannot be ruled out.",
+    "ESPN's box score does not expose individual Week 16 player fantasy totals in the rendered view; the aggregate Week 16 actual score is visible."
+  ],
+  "execution_conditions": [
+    "Do not change any Week 16 starter after that player's scheduled kickoff; all nine scoring starters are already locked.",
+    "Do not move Nabers into a locked slot. No add/drop or other roster transaction can change the locked Week 16 scoring lineup.",
+    "No ESPN mutation was warranted or attempted. The Week 16 score and 8:15 p.m. official game deadline remain live facts, not a final two-week result."
+  ],
+  "fallback": "If ESPN data becomes unavailable, preserve the verified lineup and do not attempt a locked-player change. Do not infer that private pending transactions are absent.",
+  "recheck_at": null,
+  "deadline_at": "2026-12-28T20:15:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-28T19:02:17-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Fresh supported-browser views verified team identity, Week 16 roster, 146.6–130.44 actual score, zero Week 16 starters playing or yet to play, nine locked scoring slots, individual kickoff lock rules, lineup protection off and visible recent activity. Official Giants inactives published at 6:45 p.m. do not list Nabers; official kickoff is 8:15 p.m. Eastern. No ESPN mutation occurred.",
+    "report": "../analysis/2026-week-16.md#monday-7-pm-final-lineup-check--december-28"
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "No lineup action was legal at the 7 p.m. check. Week 16 player-level actual totals are not available in ESPN's rendered box score, and the Week 16–17 playoff result is not final."
+  }
+}

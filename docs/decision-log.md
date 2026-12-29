@@ -1,5 +1,18 @@
 # Fantasy Football Decision Log
 
+### 2026-12-28 — Week 16 — Monday 7 PM final lineup check
+
+- **Observed at:** Approximately 7:02 p.m. Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **Identity and rules:** Fresh supported-browser pages verified Chet and the Jets, league `582597924`, team `3`, season `2026`, Week 16, nine starters, one point per reception, individual scheduled-kickoff locks and lineup protection off.
+- **Matchup:** ESPN showed 146.6 actual Week 16 points for Chet and the Jets to 130.44 for PAYrents. The playoff round spans Weeks 16–17, so the matchup is not final.
+- **Remaining players and locks:** ESPN shows zero starters currently playing, zero yet to play and zero minutes left. All nine Week 16 starters have locked: Houston defense Thu Dec. 24 at 8:15 p.m.; Jordan Love Fri Dec. 25 at 1 p.m.; Jaxon Smith-Njigba Fri at 8:15 p.m.; Justin Jefferson Sat Dec. 26 at 8 p.m.; Sean Tucker, Trey McBride and Jason Sanders Sun Dec. 27 at 1 p.m.; Ashton Jeanty and Tony Pollard Sun at 4:05 p.m. ESPN's player-specific lock fields show `--`; league settings plus the official NFL schedule establish these deadlines. Malik Nabers is a bench receiver scheduled for Giants–Lions Mon Dec. 28 at 8:15 p.m. and is eligible at WR/FLEX, but cannot replace a locked starter.
+- **Official status:** The Giants' 6:45 p.m. official inactives list does not name Nabers. ESPN shows no injury marker. Absence from the inactive list is not a workload or fantasy-score guarantee.
+- **Pending moves:** ESPN Recent Activity lists Dec. 23–24 transactions; no pending transaction is visible. Separately inaccessible private items cannot be ruled out.
+- **Decision:** Retain all nine locked starters; no legal Week 16 lineup move or scoring benefit remains. No ESPN mutation was made; no add/drop can reopen a locked slot.
+- **Verification:** Fresh ESPN team, box score, settings and Recent Activity views plus the official Giants inactives page and NFL schedule. Score remained 146.6–130.44. [Decision](../decisions/2026-week-16-monday-1900-final.json) · [report](../analysis/2026-week-16.md#monday-7-pm-final-lineup-check--december-28).
+- **Next check:** No further Week 16 lineup check is scheduled; the 8:15 p.m. Nabers kickoff is after this final check, but no legal scoring slot is available. The two-week playoff result remains unsettled until Week 17.
+
 ### 2026-12-27 — Week 16 — Sunday 7 PM night-game lineup check
 
 - **Observed at:** Approximately 7:01 p.m. Eastern (UTC-05:00).
