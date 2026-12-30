@@ -4,9 +4,9 @@
   "season": 2026,
   "week": 17,
   "observed_at": "2026-12-29T09:06:57-05:00",
-  "status": "monitoring",
+  "status": "superseded",
   "category": "waiver",
-  "summary": "Read-only market review found no immediate free agents; the best sampled Week 17 running-back candidates are marked WA (Wed). No claim/drop recommendation is made until Week 17 schedule, status, workload, and drop value are freshly verified.",
+  "summary": "The morning read-only market handoff was superseded by the fresh Tuesday 7 p.m. review; a conditional D'Andre Swift-for-Bucky Irving claim was submitted and is pending Wednesday processing. The handoff's projection-only no-claim recommendation remains historically accurate for its observation time.",
   "responsible_automation": "fantasy-weekly-review",
   "requires_owner_approval": false,
   "owner_approval": "Routine waiver decisions are delegated under the October 11 hands-off policy; this read-only handoff does not itself authorize or submit a claim.",
@@ -68,6 +68,6 @@
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
-    "process_review": "Pending fresh market, status, schedule, and release-cost review during the authorized waiver run. This is a handoff, not a submitted claim or approval request."
+    "process_review": "Superseded by the authorized Tuesday 7 p.m. waiver execution record 2026-week-17-tuesday-swift-claim.json after live market, schedule and replacement-value refresh. A Swift claim with Bucky Irving as the conditional drop was submitted; the award outcome remains pending Dec. 30 morning processing."
   }
 }

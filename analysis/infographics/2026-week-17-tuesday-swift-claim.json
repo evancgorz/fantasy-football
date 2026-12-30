@@ -1,0 +1,27 @@
+{
+  "title": "The front office files a conditional running-back claim",
+  "subtitle": "Satirical briefing | claim status, forecasts and deadlines are literal",
+  "observed_at": "2026-12-29T19:06:21-05:00",
+  "metrics": [
+    {"label": "Swift — Week 17 projection", "value": 19.2, "kind": "projection", "observed_at": "2026-12-29T19:04:00-05:00"},
+    {"label": "Pollard — Week 17 projection", "value": 16.0, "kind": "projection", "observed_at": "2026-12-29T19:06:21-05:00"},
+    {"label": "Bucky — Week 17 projection", "value": 0.0, "kind": "projection", "observed_at": "2026-12-29T19:06:21-05:00"}
+  ],
+  "moves": [
+    {"status": "submitted", "label": "Claim Swift; conditionally release Bucky", "reason": "Swift has a higher Week 17 forecast than current flexible-slot options and had 19 carries last game. Bucky is out and not expected to return this season. ESPN has not awarded the claim; neither player has moved yet."}
+  ],
+  "notes": [
+    "Pending Moves 1: ESPN says processing is the morning of Dec. 30. Standard window is 3–5 a.m. Eastern; the exact minute varies.",
+    "Swift projects 3.2 above Pollard. This is a forecast difference, not earned points or a lineup decision.",
+    "No lineup change. If awarded, check Swift's health and legal kickoff before deciding whether to put him in the scoring lineup."
+  ],
+  "disclaimer": "The front office has opened a second filing cabinet for one backup. The claim remains pending; projections are not actual points.",
+  "sources": [
+    {"label": "ESPN team and pending claim", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-29T19:06:21-05:00"},
+    {"label": "ESPN waiver market", "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924", "observed_at": "2026-12-29T19:04:00-05:00"},
+    {"label": "ESPN Bucky Irving outlook", "url": "https://www.espn.com/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season", "observed_at": "2026-12-29T19:05:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "The front office opened a second filing cabinet for one backup.", "literal_anchor": "The conditional claim is queued, not awarded, and no player has changed teams yet.", "report_reference": "analysis/2026-week-17.md#tuesday-7-pm-waiver-execution--december-29"}
+  ]
+}

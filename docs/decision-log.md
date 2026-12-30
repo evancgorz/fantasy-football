@@ -1,5 +1,21 @@
 # Fantasy Football Decision Log
 
+### 2026-12-29 — Week 17 — D’Andre Swift conditional waiver claim
+
+- **Observed at:** 2026-12-29 19:06:21 Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **League/team/season:** `582597924` / `3` / `2026`; authenticated ESPN identified Chet and the Jets in Week 17.
+- **Matchup state:** The two-week championship remains live; Week 17 actual points are not represented by the 140.7 team projection.
+- **Relevant roster state:** Nine starters project 140.7. Current RB/flexible choices include Jeanty 19.4, Tucker 17.0 and Pollard 16.0, with Taylor 14.7 and Bijan 18.2 (ESPN questionable) on the bench. Bucky Irving is on the bench, ESPN-marked out/0.0. Week 17 lineup was unchanged.
+- **Decision:** Submit a conditional waiver claim for D’Andre Swift (CHI RB), with Bucky Irving (TB RB) as the conditional drop.
+- **Alternatives considered:** Swift 19.2 projection/16.9 season average/22.0 last game; Stevenson 15.7 and Jacobs 15.3 were lower running-back forecasts. Swift had 19 carries, 63 rushing yards, two rushing touchdowns, two receptions and 17 receiving yards in Week 16. Purdy 21.9 was considered as a QB alternative to Love 16.8, but Purdy’s 2.64 last game and missing Week 17 practice update leave the sharp projection gap uncertain. No other position showed a clear enough roster upgrade to justify a different release.
+- **Reasoning:** Swift offers a useful flexible-slot/running-back option above the current Pollard and Taylor forecasts, while Bucky is marked out and ESPN reported on Dec. 27 that league sources did not expect him to play again this season. This is a conditional, not completed, transaction; projection differences are not actual points. No premium budget or FAAB amount is shown; waiver order is fourth of four.
+- **Rule or timing constraint:** Market candidates show `WA (Wed)`. ESPN’s pending-claim dialog says the claim will process the morning of Dec. 30; ESPN Support gives a standard 3–5 a.m. Eastern processing window with a variable exact minute. NFL’s official schedule sets Swift’s game Sunday Jan. 3 at 4:25 p.m. Eastern; no rostered player is in the first Week 17 game Thursday Dec. 31.
+- **Action executed:** ESPN accepted and queued the exact conditional claim: add Swift to bench; drop Bucky Irving to waivers if successful.
+- **Verification:** Reopened the live Pending Moves dialog after submission. It shows one pending claim, Swift to bench, Bucky to waivers, processing the morning of Dec. 30, claim queue priority 1. No player has yet been added or dropped; no lineup swap occurred. [Decision](../decisions/2026-week-17-tuesday-swift-claim.json) · [report](../analysis/2026-week-17.md#tuesday-7-pm-waiver-execution--december-29) · [briefing input](../analysis/infographics/2026-week-17-tuesday-swift-claim.json). PNG not rendered: the approved Windows script is blocked by system execution policy and `pwsh` is unavailable; no policy was changed.
+- **Result:** Claim submitted, outcome pending the Dec. 30 processing window. Wednesday’s waiver run must verify award/failure and resulting roster before any further ESPN mutation.
+- **Git commit/push:** The verified commit hash and `origin/main` state are reported in the run completion message.
+
 ### 2026-12-28 — Week 16 — Monday 7 PM final lineup check
 
 - **Observed at:** Approximately 7:02 p.m. Eastern (UTC-05:00).

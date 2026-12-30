@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-17-tuesday-swift-claim",
+  "season": 2026,
+  "week": 17,
+  "observed_at": "2026-12-29T19:06:21-05:00",
+  "status": "submitted",
+  "category": "waiver",
+  "summary": "Submitted a conditional waiver claim to add D'Andre Swift to the bench and drop Bucky Irving if the claim is awarded; ESPN says processing is the morning of Dec. 30.",
+  "responsible_automation": "fantasy-waiver-execution",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off team-management delegation; ESPN's required final transaction confirmation was used.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Live authenticated Week 17 team page identifies Chet and the Jets, nine starters projected for 140.7, current bench/IR, and after submission one Pending Move. The pending dialog states: conditionally add D'Andre Swift, CHI RB, to BE; conditionally drop Bucky Irving, TB RB, to waivers; process morning Dec. 30; claim queue priority 1. Current roster remains unchanged until processing.",
+      "observed_at": "2026-12-29T19:06:21-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "No results appeared under Free Agents. Available-player market showed D'Andre Swift 19.2 projected, 16.9 season average and 22.0 last game; Rhamondre Stevenson 15.7/13.7/8.4 and Josh Jacobs 15.3/13.7/5.6. The sampled waiver candidates were marked WA (Wed). Other relevant options included Brock Purdy 21.9, Isaiah Likely 15.8, 49ers defense 7.8 and Cam Little 11.1.",
+      "observed_at": "2026-12-29T19:04:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "League uses one-day waivers, individual scheduled-kickoff locks, nine starters, seven bench positions plus one IR slot and weekly inverse-standings waiver reset. Team order is fourth of four; no FAAB/budget field was shown. Trade deadline was Dec. 2, 2026.",
+      "observed_at": "2026-12-29T19:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverorder?leagueId=582597924",
+      "fact": "Live league waiver order lists Chet and the Jets fourth of four; waiver order resets each week to inverse standings.",
+      "observed_at": "2026-12-29T19:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/recentactivity?leagueId=582597924",
+      "fact": "Latest visible completed team transactions were Dec. 23 and Dec. 24. No pending entry appeared on the Recent Activity page; Pending Moves was checked directly after claim submission and showed exactly one pending claim. Other private/inaccessible activity cannot be ruled out.",
+      "observed_at": "2026-12-29T19:00:00-05:00"
+    },
+    {
+      "url": "https://support.espn.com/hc/en-us/articles/360012531592-Waiver-Period",
+      "fact": "ESPN says standard waiver processing begins daily between 3 and 5 a.m. Eastern; exact time varies. The live pending claim separately specified morning of Dec. 30.",
+      "observed_at": "2026-12-29T19:02:00-05:00"
+    },
+    {
+      "url": "https://www.espn.com/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season",
+      "fact": "ESPN reported Dec. 27 that league sources did not expect Bucky Irving to play again in the 2026 season; the report also notes Tampa Bay ruled him out for the Week 16 game. The current fantasy team page marks him out and projects 0.0 for Week 17, while his 2026 season average is 18.3.",
+      "observed_at": "2026-12-29T19:05:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/players/d-andre-swift/stats/logs/2026/",
+      "fact": "Swift's Week 16 log: 19 carries for 63 yards and two touchdowns; two receptions for 17 yards. ESPN projects him 19.2 for Week 17, compared with current Pollard 16.0 and Taylor 14.7. This is a recent role signal, not a guaranteed repeat or actual Week 17 points.",
+      "observed_at": "2026-12-29T19:05:00-05:00"
+    },
+    {
+      "url": "https://amp.nfl.com/news/week-17-schedule-change",
+      "fact": "Official finalized Week 17 schedule places Chicago at Detroit Sunday Jan. 3 at 4:25 p.m. Eastern; no current rostered player is in the first Week 17 game Thursday Dec. 31 at 8:15 p.m. Eastern. Relevant current roster locks begin Sunday at 1 p.m.; Jeanty/McBride at 4:05 p.m.; Love/Houston at 8:15 p.m. Monday Jan. 4.",
+      "observed_at": "2026-12-29T19:05:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Retain Bucky Irving and do not claim: preserves a high season-average back, but ESPN marks him out/0.0 and its Dec. 27 report says league sources do not expect a return this season. One Week 17 game remains, making retained future value small.",
+    "Claim Rhamondre Stevenson (15.7 projection, 13.7 season average, 8.4 last game): lower than Swift and the current roster's Jeanty/Tucker/Pollard/Taylor forecasts; no stronger Week 17 role case was found.",
+    "Claim Josh Jacobs (15.3 projection, 13.7 season average, 5.6 last game): lower than Swift and the current roster's viable RB depth; no stronger reason to release Bucky.",
+    "Claim Brock Purdy (21.9) as a Love alternative (16.8): potentially interesting projection gap, but Purdy's latest ESPN fantasy score was 2.64 and his Week 17 practice/role status had not refreshed; season averages are 21.4 versus Love 20.0. Keep as an uncertain comparison for the later lineup task rather than add another claim.",
+    "Claim a receiver, tight end, defense or kicker: Higgins 14.3 and Golden 14.9 do not clearly improve the current receivers; Likely 15.8 is close to McBride 14.7 while McBride averages 15.7; 49ers D/ST 7.8 lacks matchup/role evidence against retained defenses; Little 11.1 is below Sanders 11.8. No drop justified.",
+    "Submit no claim: rejected after the schedule was reconciled and the Week 16 Swift workload plus ESPN's Bucky season-outlook report supported a conditional one-week upgrade with no budget cost. The claim remains an uncertain pending transaction, not an acquisition or scoring gain."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "If awarded, Swift becomes an additional legal running-back/flexible-slot option. ESPN's 19.2 projection is 3.2 above Pollard and 4.5 above Taylor, but no lineup change was made and the player may not be selected. No actual or guaranteed points are claimed.",
+    "confidence": "moderate"
+  },
+  "rationale": "A fresh ESPN market check found no immediate free agents and marked candidates WA (Wed). Swift is the strongest sampled RB candidate, and the official NFL game log confirms 19 carries and two receptions last week. Bucky has no current ESPN Week 17 projection and was reported by ESPN as not expected to play again this season, reducing his one-game replacement value despite an 18.3 season average. Releasing Bucky conditionally rather than a healthy core player preserves the rest of the roster. The claim is pending; if awarded, a later authorized lineup run must refresh Week 17 practice, inactives, health, opponent and legal locks before deciding whether Swift belongs in the scoring lineup.",
+  "missing_evidence": [
+    "Swift's Week 17 official practice report and game-day status were not yet available at Tuesday 7:06 p.m.; the ESPN player table showed no injury marker but its opponent field was blank.",
+    "Current Week 17 carry/route/target/goal-line workloads and late-week game status for Swift and rostered alternatives remain unverified; only the official Week 16 Swift game log was reviewed.",
+    "The exact Wednesday processing minute varies; ESPN states the standard window begins between 3 and 5 a.m. Eastern and the claim dialog says morning of Dec. 30.",
+    "The claim award is not known until processing. Separately inaccessible private offers/claims cannot be ruled out beyond the visible team/Pending Moves state.",
+    "Actual Week 17 player scores and any points difference remain unknown; no lineup move was made."
+  ],
+  "execution_conditions": [
+    "ESPN accepted the conditional claim: add Swift to the bench and drop Bucky Irving to waivers if awarded; Pending Moves shows one claim and morning Dec. 30 processing.",
+    "No lineup swap or other ESPN transaction was made during this Tuesday waiver run.",
+    "The Wednesday waiver run must verify the award/failure and resulting roster using Pending Moves, Waiver Report, Recent Activity and the team page before any further mutation.",
+    "If awarded, the next lineup task must freshly assess Swift and every relevant starter/fallback before an individual kickoff; do not assume that bench addition means he is started.",
+    "If rejected, Bucky remains rostered unless a later fresh review justifies a different legal action."
+  ],
+  "fallback": "Keep the current lineup unchanged while the claim is pending. If Swift is not awarded, preserve Bucky and review the fresh Week 17 market and roster during Wednesday's authorized waiver run. No other claim or lineup move is implied by this record.",
+  "recheck_at": "2026-12-30T19:00:00-05:00",
+  "deadline_at": null,
+  "deadline_window": "ESPN Pending Moves: morning of Wednesday Dec. 30, 2026; ESPN Support: standard daily processing between 3:00 and 5:00 a.m. Eastern, exact minute varies.",
+  "verification": {
+    "observed_at": "2026-12-29T19:06:21-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&seasonId=2026&teamId=3&fromTeamId=3&scoringPeriodId=17",
+    "result": "After submission, refreshed ESPN team page displayed Pending Moves 1. Opened the live pending dialog and verified exact incoming Swift-to-bench, conditional Bucky-to-waivers, morning Dec. 30 processing, and claim queue priority 1. The roster itself is unchanged while pending. No lineup swap occurred.",
+    "report": "../analysis/2026-week-17.md#tuesday-7-pm-waiver-execution--december-29",
+    "visual_briefing": "../analysis/infographics/2026-week-17-tuesday-swift-claim.json",
+    "visual_rendering": "PNG not produced: pwsh is unavailable; Windows PowerShell script launch is blocked by the system execution policy. No execution/security policy was changed."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "Pending ESPN's Wednesday Dec. 30 waiver processing. Submitted is not awarded; do not mark the add/drop complete until the result and roster are reread live."
+  }
+}
