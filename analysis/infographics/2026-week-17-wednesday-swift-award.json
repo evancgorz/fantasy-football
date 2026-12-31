@@ -1,0 +1,27 @@
+{
+  "title": "The waiver department completes one form",
+  "subtitle": "Satirical briefing | status, forecasts and deadline are literal",
+  "observed_at": "2026-12-30T19:00:00-05:00",
+  "metrics": [
+    {"label": "Swift — Week 17 projection", "value": 19.2, "kind": "projection", "observed_at": "2026-12-30T19:00:00-05:00"},
+    {"label": "Pollard — Week 17 projection", "value": 16.1, "kind": "projection", "observed_at": "2026-12-30T19:00:00-05:00"},
+    {"label": "Taylor — Week 17 projection", "value": 14.7, "kind": "projection", "observed_at": "2026-12-30T19:00:00-05:00"}
+  ],
+  "moves": [
+    {"status": "executed", "label": "Swift added; Bucky Irving dropped", "reason": "ESPN's Dec. 30 waiver report confirms both sides of the award. Swift is on the bench; no starter moved."}
+  ],
+  "notes": [
+    "Team: 140.7 projected, 0.0 actual so far.",
+    "Swift is a Chicago running back. Bench players score nothing unless a later lineup decision puts them in the scoring lineup.",
+    "Next rostered kickoff: Sun Jan. 3, 1:00 p.m. EST. Swift's game begins at 4:25 p.m."
+  ],
+  "disclaimer": "The front office has filed one player into the backup drawer. The drawer is not a scoring slot.",
+  "sources": [
+    {"label": "ESPN Dec. 30 Waiver Report", "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924", "observed_at": "2026-12-30T19:00:00-05:00"},
+    {"label": "ESPN live team roster", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-30T19:00:00-05:00"},
+    {"label": "Official NFL Week 17 schedule", "url": "https://www.nfl.com/schedules/2026/by-week/week-17", "observed_at": "2026-12-30T19:00:00-05:00"}
+  ],
+  "comedic_anchors": [
+    {"joke": "The front office has filed one player into the backup drawer.", "literal_anchor": "ESPN confirms Swift was added to the bench; the nine-starter lineup is unchanged.", "report_reference": "analysis/2026-week-17.md#wednesday-7-pm-waiver-outcome--december-30"}
+  ]
+}

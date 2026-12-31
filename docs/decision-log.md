@@ -16,6 +16,23 @@
 - **Result:** Claim submitted, outcome pending the Dec. 30 processing window. Wednesday’s waiver run must verify award/failure and resulting roster before any further ESPN mutation.
 - **Git commit/push:** The verified commit hash and `origin/main` state are reported in the run completion message.
 
+### 2026-12-30 — Week 17 — Wednesday 7 PM Swift waiver outcome
+
+- **Observed at:** 2026-12-30 19:00 Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924
+- **League/team/season:** `582597924` / `3` / `2026`; authenticated ESPN verified Chet and the Jets, Week 17.
+- **Matchup state:** Week 17 remains open; ESPN team page shows 0.0 actual and 140.7 projected team points. The projection is not earned points.
+- **Relevant roster state:** ESPN's Dec. 30 Waiver Report says Swift was added and Bucky Irving dropped to waivers. A refreshed team page shows Swift on the bench, Bucky absent, and all nine starters unchanged. McBride is ESPN-questionable; Arizona's Week 17 report shows limited Wednesday practice for a knee injury, with no game status.
+- **Decision:** Close the conditional Swift-for-Irving claim as awarded. Do not make a lineup swap in this waiver run.
+- **Alternatives considered:** Free-agent Purdy projects 21.9 (season average 21.4; last game 2.64) versus Love 16.8; Likely projects 15.8 (season average 15.3; last game 22.6) versus McBride 14.7; 49ers defense 7.8 versus Pittsburgh 6.8 and Houston 4.9; Stevenson 15.7 (ESPN-questionable), Jacobs 15.3, and Cam Little 11.1 versus Sanders 11.8. Their gaps or uncertain status/matchup did not justify dropping useful depth.
+- **Reasoning:** Swift now gives an extra running-back/flexible-slot option, with a later Sunday 4:25 p.m. kickoff. He remains on the bench; the Sunday lineup task must verify current health, role, legal alternatives, and kickoff before any start decision. No second acquisition/IR/trade action had enough evidence-adjusted benefit to warrant sacrificing the Steelers defensive backup or another retained player.
+- **Rule or timing constraint:** ESPN settings lock each player at scheduled kickoff. The official NFL schedule has no rostered player in Thursday or Saturday games; the first rostered kickoffs are Sunday, Jan. 3 at 1:00 p.m. Eastern (Tucker, Smith-Njigba, Jefferson, Pollard, Sanders, and bench Pittsburgh defense). Jeanty/McBride play at 4:05 p.m.; Swift at 4:25 p.m.; Love/Houston Monday Jan. 4 at 8:15 p.m. The trade deadline passed Dec. 2.
+- **Action executed:** No ESPN mutation in this Wednesday pass; ESPN's automated waiver result was verified read-only. No lineup change.
+- **Verification:** ESPN Waiver Report confirms award and drop; reloaded authenticated roster confirms both and unchanged starters. No Pending Moves notice appeared after processing; separately inaccessible private claims/offers cannot be ruled out. [Decision](../decisions/2026-week-17-tuesday-swift-claim.json) · [report](../analysis/2026-week-17.md#wednesday-7-pm-waiver-outcome--december-30) · [briefing input](../analysis/infographics/2026-week-17-wednesday-swift-award.json). PNG not produced: Windows PowerShell blocked the approved script under system execution policy and `pwsh` is unavailable; no policy was changed.
+- **Result:** Swift award and Bucky drop are complete and verified. No additional transaction met the due-diligence threshold; no owner action required.
+- **Follow-up:** Thursday 5 p.m. read-only preflight; Sunday 8 a.m. action-capable review before the 1 p.m. rostered kickoff.
+- **Git commit/push:** Hash and verified `origin/main` state are reported in the run completion message.
+
 ### 2026-12-28 — Week 16 — Monday 7 PM final lineup check
 
 - **Observed at:** Approximately 7:02 p.m. Eastern (UTC-05:00).
