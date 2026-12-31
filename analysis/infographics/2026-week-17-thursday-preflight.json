@@ -1,0 +1,33 @@
+{
+  "title": "Payroll approves a 3.3-point deficit",
+  "subtitle": "Satirical briefing | forecasts, actuals and deadlines stay literal",
+  "observed_at": "2026-12-31T17:00:00-05:00",
+  "disclaimer": "ESPN Week 17 actuals are 0.0 for both teams. These are forecasts, not earned points or a win probability.",
+  "sources": [
+    {
+      "label": "ESPN Week 17 playoff box score",
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&seasonId=2026&teamId=4",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    },
+    {
+      "label": "Official NFL Week 17 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    }
+  ],
+  "metrics": [
+    {"label": "Chet and the Jets — Week 17 forecast", "value": 140.7, "kind": "projection", "observed_at": "2026-12-31T17:00:00-05:00"},
+    {"label": "PAYrents — Week 17 forecast", "value": 144.0, "kind": "projection", "observed_at": "2026-12-31T17:00:00-05:00"},
+    {"label": "Forecast gap — PAYrents ahead", "value": 3.3, "kind": "projection", "observed_at": "2026-12-31T17:00:00-05:00"}
+  ],
+  "moves": [],
+  "notes": [
+    "The Week 17 game points have not started accumulating; ESPN shows 0.0 actual for both teams.",
+    "First rostered lineup deadline: Sunday Jan. 3, 1:00 p.m. Eastern. A lineup is the players allowed to score for our team.",
+    "Management asked the forecast to fill out its own performance review. It submitted a projection, not evidence."
+  ],
+  "comedic_anchors": [
+    {"joke": "Payroll approves a 3.3-point deficit.", "literal_anchor": "ESPN projects PAYrents 144.0 and Chet and the Jets 140.7; the 3.3-point gap is not actual scoring.", "report_reference": "analysis/2026-week-17.md#results-and-opponent"},
+    {"joke": "Management asked the forecast to fill out its own performance review.", "literal_anchor": "Week 17 actual scores are 0.0 for each team; displayed values are projections.", "report_reference": "analysis/2026-week-17.md#thursday-5-pm-read-only-preflight--december-31"}
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-17-thursday-1700-preflight",
+  "season": 2026,
+  "week": 17,
+  "observed_at": "2026-12-31T17:00:00-05:00",
+  "status": "completed",
+  "category": "lineup preflight",
+  "summary": "Read-only ESPN access verified for Week 17. No rostered player plays Thursday or Saturday; first individual lock is Sunday Jan. 3 at 1:00 p.m. ET. McBride remains ESPN-questionable; Sunday lineup run must refresh his status and Atlanta concussion/knee reports.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "This is a read-only preflight. The Sunday 8 a.m. lineup task is action-capable under the October 11 hands-off delegation and must independently verify current eligibility and player status.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Authenticated team page identifies Chet and the Jets, Gorczynski Family League, league 582597924, team 3, season 2026, NFL Week 17. Nine starters unchanged: Jordan Love, Ashton Jeanty, Sean Tucker, Jaxon Smith-Njigba, Justin Jefferson, Trey McBride, Tony Pollard, Houston defense, Jason Sanders. Bench: Bijan Robinson, Jonathan Taylor, Drake London, Chris Olave, Malik Nabers, Pittsburgh defense, D'Andre Swift; Jalen Hurts on IR. Team forecast 140.7, actual 0.0. ESPN shows McBride questionable; no other roster player has an injury marker. Player opponent/lock cells are --. No Pending Moves notice appears.",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/boxscore?leagueId=582597924&matchupPeriodId=16&seasonId=2026&teamId=4",
+      "fact": "Playoff Round 2 covers NFL Weeks 16-17. Week 17 actuals are 0.0 for both teams; current projections are Chet and the Jets 140.7 and PAYrents 144.0. These are forecasts, not actual points or a win probability.",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/settings?leagueId=582597924",
+      "fact": "Live league settings confirm nine starters, seven bench positions plus one IR slot, one point per reception, lineup spots lock individually at scheduled gametime, one-day waivers, fourth-of-four waiver priority, and trade deadline Dec. 2, 2026.",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/league/waiverreport?leagueId=582597924",
+      "fact": "Wednesday Dec. 30 report confirms D'Andre Swift was added and Bucky Irving dropped to waivers; this is completed, not pending.",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "fact": "Official schedule lists Ravens at Bengals Thursday Dec. 31 at 8:15 p.m.; Saturday Jan. 2 games at 4:30 and 8:00 p.m.; no rostered player is in those games. First rostered kickoffs are Sunday Jan. 3 at 1:00 p.m. (Tucker, Smith-Njigba, Jefferson, Pollard, Sanders, Robinson, Taylor, London, Olave, Nabers, Pittsburgh defense); Jeanty and McBride at 4:05 p.m.; Swift at 4:25 p.m.; Love and Houston at 8:15 p.m. Monday Jan. 4. All times Eastern.",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    },
+    {
+      "url": "https://www.atlantafalcons.com/team/injury-report/week/reg-17",
+      "fact": "Bijan Robinson has a knee injury, full Wednesday and Thursday practices, no game status. Drake London has a concussion, limited Wednesday and full Thursday practice, no game status. Full practice is not final concussion clearance.",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    },
+    {
+      "url": "https://www.azcardinals.com/team/injury-report/week/reg-17",
+      "fact": "Trey McBride has a knee injury and limited Wednesday practice. Thursday participation and game status are not yet listed; ESPN still marks him questionable.",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    },
+    {
+      "url": "https://www.chicagobears.com/team/injury-report/",
+      "fact": "D'Andre Swift does not appear in Chicago's current Week 17 injury-report table. This is not a game-day inactive confirmation.",
+      "observed_at": "2026-12-31T17:00:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Make a lineup or roster move now: prohibited by the Thursday 5 p.m. read-only scope; no ESPN mutation was made.",
+    "Treat ESPN's blank player lock cells as proof no deadline exists: rejected; the live league rule locks individually at scheduled kickoff, and the official NFL schedule supplies the calendar.",
+    "Assume McBride is cleared because no Thursday status is listed, or assume London is cleared because he practiced fully: rejected; final game status and, for London, concussion clearance remain unverified.",
+    "Treat Swift's absence from Chicago's injury list as a confirmed active designation: rejected; game-day status remains future."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "This read-only handoff protects the earliest lineup deadline and flags health items for the authorized Sunday check. No projected or actual points gain is claimed.",
+    "confidence": "moderate"
+  },
+  "rationale": "Live ESPN verifies the current team, season, week, roster, rules, and Week 17 projection. The latest waiver report closes the Swift claim. The official NFL schedule resolves kickoff planning despite ESPN's blank player-specific lock fields. McBride remains questionable with limited Wednesday practice and no later report yet; London has a listed concussion and no final game status despite full Thursday practice. The assigned Sunday 8 a.m. check precedes the first rostered 1 p.m. kickoff.",
+  "missing_evidence": [
+    "Arizona's later-week McBride practice participation, final designation and Sunday inactive status.",
+    "Atlanta's final Bijan Robinson availability and Drake London concussion clearance/game status.",
+    "Sunday game-day inactive announcements and current ESPN player lock controls.",
+    "Fresh Week 17 snap, route, target, carry and workload data; these were not reviewed in this access preflight.",
+    "Any private offers or claims outside the visible ESPN team page and waiver report."
+  ],
+  "execution_conditions": [
+    "The Sunday Jan. 3 8 a.m. action-capable run must independently verify team/week, legal slots, current ESPN roster and player status before making any lineup decision.",
+    "Check McBride's final status and evaluate a legal tight-end alternative if he is ruled out; do not infer that the prior bench contains a tight end.",
+    "Check London concussion clearance and Robinson's final availability before their Sunday 1 p.m. locks.",
+    "Refresh Swift and all other later-lock players before their own scheduled kickoff; a bench acquisition is not a starting-lineup assignment.",
+    "Make no ESPN changes during this Thursday preflight."
+  ],
+  "fallback": "Keep the live lineup unchanged during this preflight. If live ESPN access or a legal slot is unavailable on Sunday, record the precise blocker and do not claim an unverified swap. No owner action is requested for this routine handoff.",
+  "recheck_at": "2027-01-03T08:00:00-05:00",
+  "deadline_at": "2027-01-03T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-31T17:00:00-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Supported browser opened the authenticated ESPN team page and verified Chet and the Jets, league 582597924, team 3, season 2026, Week 17, current roster and no Pending Moves notice. ESPN settings and official NFL schedule establish the next rostered lock Sunday Jan. 3 at 1 p.m. Eastern. Current Falcons, Cardinals and Bears official injury reports were checked. No ESPN mutation occurred.",
+    "report": "../analysis/2026-week-17.md#thursday-5-pm-read-only-preflight--december-31",
+    "visual_briefing": "../analysis/infographics/2026-week-17-thursday-preflight.json",
+    "visual_rendering": "PNG not produced: Windows PowerShell blocked the approved renderer under system execution policy. No policy was changed."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "Read-only preflight completed. No lineup, waiver, add/drop, IR, trade, or league-setting change was made. Sunday 8 a.m. task owns the next action and must refresh current health, legal alternatives and lock status."
+  }
+}
