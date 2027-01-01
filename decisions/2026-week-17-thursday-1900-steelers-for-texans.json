@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-17-thursday-1900-steelers-for-texans",
+  "season": 2026,
+  "week": 17,
+  "observed_at": "2026-12-31T19:26:35-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Started Pittsburgh's defense, the group that tries to stop the other team, over Houston's defense. A fresh ESPN reload verified Steelers D/ST starting and Houston on the bench.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off lineup delegation; no routine owner approval is required.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Fresh ESPN player cards show Steelers D/ST Healthy at 6.81 projected / 8.7 season average / 10.0 last, with 39 sacks, 12 interceptions and 12 fumble recoveries. Texans D/ST Healthy at 4.89 projected / 5.8 average / 10.0 last, with 42 sacks, 8 interceptions and 5 fumble recoveries. Before the move Pittsburgh was on the bench and Houston started.",
+      "observed_at": "2026-12-31T19:25:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "fact": "Pittsburgh plays Tennessee Sunday, Jan. 3 at 1:00 p.m. Eastern; Houston visits Green Bay Monday, Jan. 4 at 8:15 p.m. Eastern. ESPN's current OPRK values are 17th for Pittsburgh and 12th for Houston; per the ESPN glossary, a higher rank is more favorable to the fantasy position.",
+      "observed_at": "2026-12-31T19:07:00-05:00"
+    },
+    {
+      "url": "https://digital-release.wdtn.com/sports/sports-illustrated/10b88784/week-17-start-em-sit-em-team-defenses-and-kickers",
+      "fact": "Week 17 defense commentary includes Pittsburgh vs. Tennessee among suggested starts and Houston at Green Bay among suggested sits. This is secondary expert opinion, not a guarantee or primary performance data.",
+      "observed_at": "2026-12-31T19:23:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "After the move, ESPN's fresh team reload shows Steelers D/ST in the starting defense slot, Texans on the bench, and 143.8 projected / 0.0 actual team points. No Pending Moves notice appears.",
+      "observed_at": "2026-12-31T19:26:35-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Houston starting: Houston has 42 sacks versus Pittsburgh's 39 and plays Monday, preserving a later decision point, but it has fewer season takeaways, a lower 5.8 season fantasy average versus Pittsburgh's 8.7, a lower 4.9 current forecast versus 6.8, and a less favorable current ESPN opponent rank. Expert Week 17 advice also favors Pittsburgh over Houston.",
+    "Acquire San Francisco D/ST from free agency: ESPN lists 7.8 projected, 8.5 season average and 5.0 last. Its one-point forecast edge over Pittsburgh is not enough evidence to justify a second defense transaction or sacrificing useful roster depth; the defense is retained as a market alternative only.",
+    "Keep both defenses without swapping: rejected because the starting slot has a stronger current forecast and season performance from Pittsburgh; the game-specific lock means the choice must be made before Sunday's 1 p.m. kickoff."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "ESPN's displayed starter forecast rose from 141.9 before the swap to 143.8 after it (+1.9 projected points). This is not an actual or guaranteed scoring gain.",
+    "confidence": "moderate"
+  },
+  "rationale": "Pittsburgh's defense has scored more fantasy points through the season (8.7 average vs. Houston 5.8), has produced 12 interceptions and 12 fumble recoveries versus Houston's 8 and 5, and ESPN's current Week 17 projection is 6.8 vs. 4.9. Pittsburgh faces Tennessee Sunday; Houston faces Green Bay Monday. Pittsburgh gives up the later decision point, but the stronger evidence-adjusted forecast and season production justify starting it. The 49ers are an available 7.8-projection alternative, but the one-point edge over Pittsburgh is less reliable than the existing defense's season performance; no acquisition is justified.",
+  "missing_evidence": [
+    "ESPN's player-specific defense lock fields are blank; the official schedule and live league setting establish the Sunday 1 p.m. Pittsburgh deadline.",
+    "No precise distribution, team defensive snap forecast or probability of turnovers/sacks was available; none is inferred.",
+    "Houston's Monday game is later, but after Pittsburgh's scheduled kickoff its roster slot cannot be changed; no promise of late flexibility is made."
+  ],
+  "execution_conditions": [
+    "The move was made while both defenses were unlocked.",
+    "ESPN displayed 'Moves Saved - Steelers D/ST to D/ST, Texans D/ST to Bench'.",
+    "A fresh authenticated reload verified Pittsburgh starting, Houston on the bench, nine starters, and 143.8 projected / 0.0 actual.",
+    "Sunday Jan. 3 8 a.m. must refresh the defense and all remaining statuses before Pittsburgh's 1 p.m. lock."
+  ],
+  "fallback": "Keep Pittsburgh in the defense slot through its Sunday 1 p.m. kickoff unless fresh pre-kickoff evidence changes the assessment. Houston is retained on the bench for now but cannot replace Pittsburgh after Pittsburgh locks.",
+  "recheck_at": "2027-01-03T08:00:00-05:00",
+  "deadline_at": "2027-01-03T13:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-31T19:26:35-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "ESPN displayed 'Moves Saved - Steelers D/ST to D/ST, Texans D/ST to Bench'. A fresh authenticated reload verified Steelers D/ST starting, Texans on the bench, 143.8 projected and 0.0 actual. No Pending Moves notice appeared; separately inaccessible private activity cannot be ruled out.",
+    "report": "../analysis/2026-week-17.md#thursday-7-pm-final-lineup-check--december-31",
+    "visual_briefing": "../analysis/infographics/2026-week-17-thursday-1900-steelers-for-texans.json",
+    "visual_rendering": "PNG not produced: the approved PowerShell renderer was blocked by system execution policy; no execution policy was changed."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "The lineup change and resulting projection were verified. Actual defensive points and any matchup result remain unknown."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Houston is on a late shift; Pittsburgh gets the clipboard",
+  "subtitle": "Satirical briefing | projections and deadlines remain literal",
+  "observed_at": "2026-12-31T19:26:35-05:00",
+  "disclaimer": "Week 17 actual points remain 0.0. Forecasts are not earned points or a win probability.",
+  "sources": [
+    {"label": "ESPN defense cards and live lineup", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-31T19:26:35-05:00"},
+    {"label": "Official NFL Week 17 schedule", "url": "https://www.nfl.com/schedules/2026/by-week/week-17", "observed_at": "2026-12-31T19:07:00-05:00"},
+    {"label": "Week 17 defense start/sit commentary", "url": "https://digital-release.wdtn.com/sports/sports-illustrated/10b88784/week-17-start-em-sit-em-team-defenses-and-kickers", "observed_at": "2026-12-31T19:23:00-05:00"}
+  ],
+  "metrics": [
+    {"label": "Pittsburgh defense forecast", "value": 6.8, "kind": "projection", "observed_at": "2026-12-31T19:25:00-05:00"},
+    {"label": "Houston defense forecast", "value": 4.9, "kind": "projection", "observed_at": "2026-12-31T19:25:00-05:00"},
+    {"label": "Team forecast after the move", "value": 143.8, "kind": "projection", "observed_at": "2026-12-31T19:26:35-05:00"}
+  ],
+  "moves": [
+    {"status": "executed", "label": "Pittsburgh defense starts; Houston defense moves to the bench", "reason": "Pittsburgh has the higher ESPN forecast and season average; its Sunday game is against Tennessee. Houston's Monday game is at Green Bay."}
+  ],
+  "notes": [
+    "A defense is the group trying to stop the other team's offense; only the selected one scores for our fantasy team.",
+    "Pittsburgh locks Sunday Jan. 3 at 1:00 p.m. Eastern; Houston's later Monday kickoff cannot replace a Pittsburgh defense after that lock.",
+    "The projected increase is 1.9 points, not a guaranteed score."
+  ],
+  "comedic_anchors": [
+    {"joke": "Houston is on a late shift; Pittsburgh gets the clipboard.", "literal_anchor": "Houston's game is Monday while Pittsburgh's is Sunday; Pittsburgh is the selected starter based on the better current forecast and season average.", "report_reference": "analysis/2026-week-17.md#thursday-7-pm-final-lineup-check--december-31"}
+  ]
+}

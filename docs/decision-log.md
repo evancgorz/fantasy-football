@@ -1,5 +1,16 @@
 # Fantasy Football Decision Log
 
+### 2026-12-31 — Week 17 — Pittsburgh defense for Houston defense
+
+- **Observed at:** 2026-12-31 19:26:35 Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **League/team/season:** `582597924` / `3` / `2026`; fresh authenticated ESPN verified Chet and the Jets, Gorczynski Family League, Week 17.
+- **Before the move:** Pittsburgh D/ST was on the bench (6.8 Week 17 projection, 8.7 season average, 10.0 last); Houston D/ST started (4.9, 5.8, 10.0). Pittsburgh's season line showed 12 interceptions and 12 recovered fumbles/39 sacks; Houston 8 interceptions, 5 recoveries/42 sacks.
+- **Decision/action:** Start Pittsburgh's defensive unit—the group trying to stop the other team's offense—over Houston. Pittsburgh faces Tennessee Sunday at 1 p.m.; Houston plays at Green Bay Monday at 8:15 p.m. ESPN opponent ranks were 17th for Pittsburgh and 12th for Houston; its glossary treats a higher rank as more favorable. External Week 17 defense advice also favors Pittsburgh vs. Tennessee and lists Houston at Green Bay as a sit. The defense slot loses the Monday decision window after Pittsburgh locks, but the current forecast and season performance favor Pittsburgh.
+- **Alternatives considered:** Retain Houston (42 sacks and later kickoff, but lower season average/forecast and fewer takeaways); acquire free-agent 49ers D/ST (7.8 projection, 8.5 average, 5.0 last; the one-point forecast edge over Pittsburgh did not justify dropping another player); use a different free-agent defense (Seahawks 6.1 projection, below Pittsburgh).
+- **Verification:** ESPN displayed “Moves Saved - Steelers D/ST to D/ST, Texans D/ST to Bench.” A fresh reload verified Pittsburgh starting, Houston on the bench, nine starters, 143.8 projected and 0.0 actual. No Pending Moves notice appeared; inaccessible private activity cannot be ruled out. [Decision](../decisions/2026-week-17-thursday-1900-steelers-for-texans.json) · [report](../analysis/2026-week-17.md#thursday-7-pm-final-lineup-check--december-31) · [briefing input](../analysis/infographics/2026-week-17-thursday-1900-steelers-for-texans.json). The approved renderer was blocked by system execution policy, so no PNG was produced; no policy was changed.
+- **Follow-up:** Sunday Jan. 3 at 8 a.m. refresh the defense before Pittsburgh's 1 p.m. lock. Do not expect Houston to replace Pittsburgh after that kickoff.
+
 ### 2026-12-31 — Week 17 — Bijan Robinson for Sean Tucker
 
 - **Observed at:** 2026-12-31 19:08:57 Eastern (UTC-05:00).
