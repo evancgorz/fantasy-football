@@ -1,0 +1,27 @@
+{
+  "title": "The front office trades a spare helmet for a quarterback",
+  "subtitle": "Satirical briefing | roster status and forecasts stay literal",
+  "observed_at": "2026-12-31T19:29:40-05:00",
+  "disclaimer": "The trade here is a fantasy roster add/drop, not a real-world trade or money transaction. ESPN's projected points are not earned points.",
+  "sources": [
+    {"label": "ESPN free-agent market and Purdy card", "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924", "observed_at": "2026-12-31T19:28:00-05:00"},
+    {"label": "ESPN Love card and current roster", "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026", "observed_at": "2026-12-31T19:28:30-05:00"},
+    {"label": "Official NFL Week 17 schedule", "url": "https://www.nfl.com/schedules/2026/by-week/week-17", "observed_at": "2026-12-31T19:07:00-05:00"}
+  ],
+  "metrics": [
+    {"label": "Purdy — Week 17 projection", "value": 22.2, "kind": "projection", "observed_at": "2026-12-31T19:28:00-05:00"},
+    {"label": "Love — Week 17 projection", "value": 16.8, "kind": "projection", "observed_at": "2026-12-31T19:28:30-05:00"},
+    {"label": "Team forecast after add/drop", "value": 143.8, "kind": "projection", "observed_at": "2026-12-31T19:29:40-05:00"}
+  ],
+  "moves": [
+    {"status": "executed", "label": "Purdy added; Houston defense dropped", "reason": "Purdy is a healthy free agent with the best reviewed QB forecast and a favorable opponent rank. Houston was the benched, lower-forecast defense behind Pittsburgh. Purdy is on the bench; Love remains the current QB starter until any separate lineup save."}
+  ],
+  "notes": [
+    "Purdy is a San Francisco quarterback; Love is Green Bay's quarterback. ESPN still has Love in the scoring lineup and Purdy on the bench.",
+    "Purdy's three-turnover, 2.64-point previous game is a serious downside signal, not erased by a 22.2 forecast.",
+    "Purdy locks Sunday Jan. 3 at 4:25 p.m. Eastern; Sunday's 8 a.m. check must refresh him before that deadline."
+  ],
+  "comedic_anchors": [
+    {"joke": "The front office trades a spare helmet for a quarterback.", "literal_anchor": "Brock Purdy was added from free agency and Houston's benched defense was dropped; this is a fantasy roster move, not a real-world transaction.", "report_reference": "analysis/2026-week-17.md#thursday-7-pm-final-lineup-check--december-31"}
+  ]
+}

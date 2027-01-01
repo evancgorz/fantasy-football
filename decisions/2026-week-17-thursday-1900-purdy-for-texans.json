@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-17-thursday-1900-purdy-for-texans",
+  "season": 2026,
+  "week": 17,
+  "observed_at": "2026-12-31T19:29:40-05:00",
+  "status": "completed",
+  "category": "acquisition",
+  "summary": "Added free-agent Brock Purdy, SF QB, and dropped the benched Houston D/ST. ESPN confirmed the exact add/drop and a fresh reload verified Purdy on the bench, Houston absent, starters unchanged, and no pending-move notice. This add does not by itself assign Purdy to the starting lineup.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off team-management delegation; ESPN's final add/drop confirmation was used.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Fresh ESPN market lists Brock Purdy as FA (available free agent), Healthy, 22.2 Week 17 projection, 21.4 season average and 2.64 last game. Caleb Williams is 18.3 / 19.0 / 7.4; C.J. Stroud 16.4 / 18.5 / 14.06; Trevor Lawrence 16.0 / 16.8 / 13.64; Bo Nix 17.0 / 14.9 / 18.44. These quarterbacks are also listed FA. Purdy's position rank is 5th and his opponent rank is 27th.",
+      "observed_at": "2026-12-31T19:27:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/players/add?leagueId=582597924",
+      "fact": "Purdy's ESPN card says Healthy and provides a 22/31, 271-yard, two-touchdown, one-interception Week 17 projection. His season line is 295/418, 3,682 passing yards, 32 TD, 8 INT, 279 rushing yards and 21.4 fantasy points per game. His Week 16 score was 2.64 after two interceptions, a fumble and no touchdown. ESPN says Philadelphia ranks 24th in fantasy points allowed to quarterbacks (22.2 per game). This is a high-upside rebound case with a material recent downside signal, not a guarantee.",
+      "observed_at": "2026-12-31T19:28:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Jordan Love's fresh card says Healthy, 16.8 Week 17 projection, 20.0 season average and 15.2 last game. His season line is 4,147 passing yards, 31 TD, 12 INT and 81 rushing yards. ESPN's outlook says Love has thrown at least two touchdowns in each of his last four games but Houston has been the third-toughest QB fantasy matchup over the past four weeks. The current free-agent market has no other quarterback projection above Purdy's 22.2; the listed comparisons above are materially lower.",
+      "observed_at": "2026-12-31T19:28:30-05:00"
+    },
+    {
+      "url": "https://www.49ers.com/team/injury-report/week/reg-17",
+      "fact": "The official 49ers Week 17 report does not list Purdy among the reported injured/practice-limited players. ESPN marks him Healthy; neither source is a Sunday inactive confirmation.",
+      "observed_at": "2026-12-31T19:05:00-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "fact": "Philadelphia at San Francisco is scheduled Sunday, Jan. 3 at 4:25 p.m. Eastern; Green Bay hosts Houston Monday, Jan. 4 at 8:15 p.m. Eastern. Purdy's individual lock is Sunday at 4:25; Love's is Monday at 8:15. League rules lock each player's slot at scheduled kickoff.",
+      "observed_at": "2026-12-31T19:07:00-05:00"
+    },
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "ESPN's exact transaction confirmation read ADD Brock Purdy, SF QB; DROP Texans D/ST, HOU D/ST. ESPN then displayed 'Move saved - Texans D/ST dropped to Waivers, Brock Purdy added'. A fresh authenticated reload verified Purdy on the bench, Houston absent, Steelers D/ST still starting, all nine starters unchanged, 143.8 projected / 0.0 actual, and no Pending Moves notice.",
+      "observed_at": "2026-12-31T19:29:40-05:00"
+    }
+  ],
+  "alternatives": [
+    "Keep Love as the only rostered QB: he remains a viable healthy option with a 20.0 season average and 15.2 last game, but ESPN's current Week 17 forecast is 16.8 versus Purdy's 22.2; Houston is a tougher recent fantasy matchup for QBs than Philadelphia.",
+    "Add Caleb Williams: FA, 18.3 projection / 19.0 season average / 7.4 last; lower forecast than Purdy and similar season average, so not the best available QB comparison.",
+    "Add C.J. Stroud: FA, 16.4 / 18.5 / 14.06; lower forecast than both Love and Purdy.",
+    "Add Trevor Lawrence: FA, 16.0 / 16.8 / 13.64; no projection advantage over Love.",
+    "Add Bo Nix: FA, 17.0 / 14.9 / 18.44; only a 0.2 projection edge over Love with lower season average, so not the best choice.",
+    "Drop Drake London instead: London is ESPN-questionable with a concussion but practiced fully Thursday; retaining him preserves receiver depth. Olave (14.7 projection / 16.8 season average) and Nabers (15.9 / 14.2) remain two other bench receivers behind JSN and Jefferson.",
+    "Drop Houston D/ST: selected because it was already benched behind Pittsburgh, projects 4.9 versus Pittsburgh's 6.8, averages 5.8 versus Pittsburgh's 8.7, and is a redundant position with only one fantasy game remaining. This keeps all three backup receivers and the running-back depth while adding QB upside.",
+    "Do not add a quarterback and keep Houston: rejected because ESPN requires a drop to clear the active roster, and the starting Pittsburgh defense is the stronger current option. No FAAB or waiver-priority bid was used; Purdy was listed as a free agent, not on waivers."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "This roster add alone did not change the starting lineup or team forecast (143.8 remains). ESPN projects Purdy 22.2 versus Love 16.8, a 5.4-point candidate gap; starting Purdy is a separate lineup decision and no actual gain is claimed.",
+    "confidence": "moderate"
+  },
+  "rationale": "Purdy is a healthy, available free agent with the strongest current ESPN projection among the reviewed quarterbacks (22.2), a 21.4 season average, 32 passing touchdowns against 8 interceptions, a favorable opponent rank, and Philadelphia allowed 22.2 QB fantasy points per game by ESPN's card. His 2.64 Week 16 result was poor because of three turnovers and no touchdown; this is explicitly retained as a downside, not ignored. Love is healthy and offers continuity with a 20.0 season average and 15.2 last score, but his current forecast is 16.8 and ESPN labels Houston a tough recent QB matchup. Drop the benched Houston defense rather than London: Pittsburgh is already the selected starter and has the better current forecast/season average, while London remains a concussion-questionable receiver and depth behind the healthy Olave and Nabers. This is a no-budget, no-waiver-priority free-agent transaction. Purdy was added to the bench only; a separate action must set the quarterback lineup and verify it.",
+  "missing_evidence": [
+    "Purdy's final Sunday inactive status, Friday/Sunday practice details and any late role limitation remain future evidence; the 49ers report and ESPN Healthy card do not establish game-day activation.",
+    "No weather forecast was reviewed for Philadelphia at San Francisco.",
+    "No fresh snap/route/target/carry data were needed for this QB comparison; passing volume and season/weekly game logs were used instead.",
+    "ESPN's player-specific opponent/lock cells are blank; the official schedule and live league rules establish the Sunday 4:25 and Monday 8:15 locks.",
+    "No Pending Moves notice appeared, but separately inaccessible private activity cannot be ruled out."
+  ],
+  "execution_conditions": [
+    "ESPN market listed Purdy as FA and required a roster drop; the exact final dialog read ADD Brock Purdy, SF QB / DROP Texans D/ST, HOU D/ST.",
+    "The transaction was confirmed under the owner's delegated management authority; it involved no real-money spend or FAAB bid.",
+    "ESPN displayed 'Move saved - Texans D/ST dropped to Waivers, Brock Purdy added'.",
+    "A fresh authenticated reload verified Purdy on the bench, Houston absent, Steelers D/ST starting, all other starters unchanged, 143.8 projected / 0.0 actual, and no Pending Moves notice.",
+    "Do not claim Purdy is starting until a separate lineup mutation is made and verified."
+  ],
+  "fallback": "The transaction is complete. Until a separately verified QB lineup action, the live ESPN lineup remains Jordan Love at QB and Brock Purdy on the bench. Sunday Jan. 3 at 8 a.m. must refresh Purdy's and Love's health/news before Purdy's 4:25 p.m. lock; after that, do not assume the locked player can be moved.",
+  "recheck_at": "2027-01-03T08:00:00-05:00",
+  "deadline_at": "2027-01-03T16:25:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-31T19:29:40-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "Fresh ESPN reload verified Brock Purdy on the bench, Houston D/ST absent, Steelers D/ST still starting, the same nine starters including Jordan Love at QB, 143.8 projected / 0.0 actual, and no Pending Moves notice. The transaction toast confirmed Texans D/ST dropped to waivers and Brock Purdy added.",
+    "report": "../analysis/2026-week-17.md#thursday-7-pm-final-lineup-check--december-31",
+    "visual_briefing": "../analysis/infographics/2026-week-17-thursday-1900-purdy-for-texans.json",
+    "visual_rendering": "PNG not produced: the approved PowerShell renderer was blocked by system execution policy; no execution policy was changed."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "The immediate free-agent add/drop is complete and verified; Purdy remains a bench player until a separate lineup change. No actual Week 17 points or gain are known."
+  }
+}

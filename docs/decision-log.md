@@ -1,5 +1,16 @@
 # Fantasy Football Decision Log
 
+### 2026-12-31 — Week 17 — Brock Purdy added for Houston defense
+
+- **Observed at:** 2026-12-31 19:29:40 Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **League/team/season:** `582597924` / `3` / `2026`; authenticated ESPN verified Chet and the Jets, Gorczynski Family League, Week 17.
+- **Decision/action:** Add free-agent Brock Purdy (SF QB) and drop Houston D/ST from the bench. This is a completed immediate free-agent add/drop, not a pending waiver claim or a lineup assignment. No real money, FAAB or waiver priority was used.
+- **Due diligence:** Purdy's ESPN card says Healthy; 22.2 Week 17 forecast, 21.4 season average, 2.64 last game, 32 passing touchdowns/8 interceptions on the season; Philadelphia is ranked 24th by ESPN in quarterback fantasy points allowed. His last game had three turnovers and no TD and remains a serious downside. Jordan Love is Healthy, at 16.8 forecast / 20.0 season average / 15.2 last; Houston is a recent tough QB matchup. Other free-agent QBs were Caleb Williams 18.3, C.J. Stroud 16.4, Trevor Lawrence 16.0 and Bo Nix 17.0. The four alternatives did not exceed Purdy's current forecast. Houston was already on the bench behind Pittsburgh (6.8 forecast / 8.7 average vs. Houston 4.9 / 5.8); using that redundant backup defense as the drop preserves London, Olave and Nabers as receiver depth.
+- **Rule/roster constraint:** The roster was full. League settings show no season acquisition limit and no visible FAAB budget; Purdy was listed `FA`, and ESPN required a bench drop. The active Pittsburgh defense remains; no slot became empty.
+- **Verification:** ESPN's exact final dialog read ADD Brock Purdy, SF QB / DROP Texans D/ST, HOU D/ST. The platform displayed “Move saved - Texans D/ST dropped to Waivers, Brock Purdy added.” A fresh reload verified Purdy on the bench, Houston absent, Love still starting, Steelers D/ST starting, all other starters unchanged, 143.8 projected / 0.0 actual, and no Pending Moves notice; inaccessible private activity cannot be ruled out. [Decision](../decisions/2026-week-17-thursday-1900-purdy-for-texans.json) · [report](../analysis/2026-week-17.md#thursday-7-pm-final-lineup-check--december-31) · [briefing input](../analysis/infographics/2026-week-17-thursday-1900-purdy-for-texans.json). The renderer was blocked by system execution policy; no PNG was produced and no policy was changed.
+- **Follow-up:** Love remained the live QB starter at verification. A separate lineup mutation and verification is required before saying Purdy starts; Sunday Jan. 3 at 8 a.m. must refresh Purdy's health/status before his 4:25 p.m. lock.
+
 ### 2026-12-31 — Week 17 — Pittsburgh defense for Houston defense
 
 - **Observed at:** 2026-12-31 19:26:35 Eastern (UTC-05:00).
