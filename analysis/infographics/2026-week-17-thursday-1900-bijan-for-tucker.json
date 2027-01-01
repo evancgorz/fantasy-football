@@ -1,0 +1,39 @@
+{
+  "title": "The calendar department has discovered Saturday",
+  "subtitle": "Satirical briefing | status, forecasts and deadlines are literal",
+  "observed_at": "2026-12-31T19:08:57-05:00",
+  "disclaimer": "ESPN still shows 0.0 actual Week 17 points. Forecasts are not earned points or a win probability.",
+  "sources": [
+    {
+      "label": "ESPN live lineup and player cards",
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "observed_at": "2026-12-31T19:08:57-05:00"
+    },
+    {
+      "label": "Official Falcons Week 17 injury report",
+      "url": "https://www.atlantafalcons.com/team/injury-report/week/reg-17",
+      "observed_at": "2026-12-31T19:06:00-05:00"
+    },
+    {
+      "label": "Official NFL Week 17 schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "observed_at": "2026-12-31T19:07:00-05:00"
+    }
+  ],
+  "metrics": [
+    {"label": "Bijan Robinson — running back forecast", "value": 18.2, "kind": "projection", "observed_at": "2026-12-31T19:08:57-05:00"},
+    {"label": "Sean Tucker — running back forecast", "value": 17.0, "kind": "projection", "observed_at": "2026-12-31T19:08:57-05:00"},
+    {"label": "Team forecast after the swap", "value": 141.9, "kind": "projection", "observed_at": "2026-12-31T19:08:57-05:00"}
+  ],
+  "moves": [
+    {"status": "executed", "label": "Bijan into the scoring lineup; Tucker to the bench", "reason": "Bijan practiced fully Wednesday and Thursday and carries the stronger season workload. Tucker's Tampa Bay game starts Saturday at 8:00 p.m., before the next scheduled check."}
+  ],
+  "notes": [
+    "Bijan is Atlanta's running back; Tucker is Tampa Bay's running back. Only players in the scoring lineup earn team points.",
+    "The next scheduled check is Sunday at 8:00 a.m.; Tucker locks Saturday at 8:00 p.m. and cannot serve as a Sunday fallback after his game starts.",
+    "The prior 5:00 p.m. report missed Tampa Bay's Saturday game. The lineup was corrected before that kickoff."
+  ],
+  "comedic_anchors": [
+    {"joke": "The calendar department has discovered Saturday.", "literal_anchor": "The official NFL schedule places Tampa Bay's game Saturday Jan. 2 at 8:00 p.m.; the 5 p.m. handoff incorrectly said no rostered player played Saturday.", "report_reference": "analysis/2026-week-17.md#thursday-7-pm-final-lineup-check--december-31"}
+  ]
+}

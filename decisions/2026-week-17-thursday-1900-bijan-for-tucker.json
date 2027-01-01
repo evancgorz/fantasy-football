@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "2026-week-17-thursday-1900-bijan-for-tucker",
+  "season": 2026,
+  "week": 17,
+  "observed_at": "2026-12-31T19:08:57-05:00",
+  "status": "completed",
+  "category": "lineup",
+  "summary": "Moved Bijan Robinson into a starting running-back slot and Sean Tucker to the bench before Tucker's Saturday Jan. 2, 8:00 p.m. kickoff. A fresh ESPN reload verified the swap. This corrects the 5 p.m. preflight's missed Saturday rostered game.",
+  "responsible_automation": "thursday-lineup-check",
+  "requires_owner_approval": false,
+  "owner_approval": "October 11 hands-off lineup delegation; no routine owner approval is required.",
+  "sources": [
+    {
+      "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+      "fact": "Fresh authenticated team page verified Chet and the Jets, league 582597924, team 3, season 2026, Week 17. After the move, Jeanty and Bijan occupy the two RB slots; Pollard remains FLEX; Tucker is on the bench. Team projection is 141.9, actual is 0.0. No Pending Moves notice appears. ESPN lists Bijan Healthy at 18.2 projected, 18.9 season average; Tucker Healthy at 17.0 projected, 5.2 season average, 21.9 last game. Bijan's player outlook reports 21.9 touches and 117.2 scrimmage yards per game with nine total touchdowns; Tucker's outlook describes a two-game lead role with 54 touches, 222 scrimmage yards and three touchdowns.",
+      "observed_at": "2026-12-31T19:08:57-05:00"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "fact": "The current official Week 17 schedule lists Rams at Buccaneers on Saturday, Jan. 2 at 8:00 p.m. Eastern. Sean Tucker is a Tampa Bay running back and his individual lineup spot locks at kickoff under this league's ESPN setting. This is before the next scheduled Sunday 8 a.m. check. The prior preflight statement that no rostered player is scheduled Saturday was incorrect.",
+      "observed_at": "2026-12-31T19:07:00-05:00"
+    },
+    {
+      "url": "https://www.atlantafalcons.com/team/injury-report/week/reg-17",
+      "fact": "Atlanta's Week 17 report lists Bijan Robinson with a knee injury and full participation Wednesday and Thursday; no game status is posted. Full practices improve the availability outlook but do not prove final Sunday active status.",
+      "observed_at": "2026-12-31T19:06:00-05:00"
+    },
+    {
+      "url": "https://www.buccaneers.com/team/injury-report/week/reg-17",
+      "fact": "Tampa Bay's Week 17 report lists Bucky Irving DNP Wednesday and Thursday; Tucker is not listed on the injury table. Neither fact is a game-day inactive confirmation for Tucker.",
+      "observed_at": "2026-12-31T19:06:00-05:00"
+    }
+  ],
+  "alternatives": [
+    "Retain Tucker at RB: his Week 15 and Week 16 workload was strong, with 54 touches, 222 scrimmage yards and three touchdowns across two starts. However, ESPN projects Bijan 18.2 versus Tucker 17.0; Bijan's season role and average are substantially stronger, Atlanta lists two full practices, and the Saints matchup is more favorable than Tucker's Rams matchup. Tucker locks Saturday before Sunday's scheduled check, so he cannot be used as a Sunday fallback once his game begins.",
+    "Use Jonathan Taylor instead: Taylor is healthy with a 14.7 projection and 16.8 season average, both below Bijan's current 18.2 projection and 18.9 season average.",
+    "Keep the stale 5 p.m. lineup until Sunday morning: rejected because Tampa Bay plays Saturday at 8 p.m.; the next scheduled run is too late to move Tucker from the bench into an unlocked lineup slot after kickoff."
+  ],
+  "expected_benefit": {
+    "points": null,
+    "basis": "ESPN's displayed starter forecast rose from 140.7 before the change to 141.9 after it (+1.2 projected points). The projection difference is not an actual or guaranteed scoring gain.",
+    "confidence": "moderate"
+  },
+  "rationale": "Bijan is ESPN-Healthy, has two full practices after missing Week 16 with a knee injury, and retains the season-long high-volume role (21.9 touches and 117.2 scrimmage yards per game in ESPN's outlook). ESPN's current forecast is 18.2 versus Tucker's 17.0. Tucker has a credible short-term role after two productive starts while Bucky Irving remains DNP, but his 5.2 season average reflects that this is a limited sample. The official schedule shows Tucker locks Saturday night, before any scheduled Sunday recheck; leaving him in a starting slot would prevent a later Sunday health-based correction. Bijan is the best evidence-adjusted choice now, subject to the Sunday inactive check before his own 1 p.m. kickoff.",
+  "missing_evidence": [
+    "Atlanta's Friday practice and game designation, plus Bijan's Sunday inactive status, are not yet available.",
+    "Tampa Bay's final status report and Saturday game-day inactives for Tucker are not yet available; no scheduled coaching run occurs before his Saturday kickoff.",
+    "No fresh snap, route, target, carry or goal-line dataset beyond ESPN's player-card box-score histories was reviewed.",
+    "ESPN's player-specific kickoff cells are blank; the league's live individual-kickoff rule and official NFL schedule establish the deadlines."
+  ],
+  "execution_conditions": [
+    "The swap was made before Tucker's Saturday Jan. 2, 8:00 p.m. Eastern kickoff.",
+    "A fresh authenticated ESPN reload verified Bijan at RB, Tucker on the bench, and the unchanged legal starter count.",
+    "The Sunday Jan. 3 8 a.m. action-capable check must refresh Bijan's official status and legal alternatives before the Sunday 1 p.m. locks; Tucker is not a post-Saturday fallback.",
+    "The 5 p.m. Thursday preflight's claim that no rostered player played Saturday is superseded by this correction."
+  ],
+  "fallback": "If Bijan is ruled inactive before Sunday kickoff, select the best then-legal running back who has not locked; do not assume Tucker can be moved back after his Saturday game. Taylor and Pollard remain Sunday 1 p.m. options subject to fresh status. No owner action is requested for routine lineup management.",
+  "recheck_at": "2027-01-03T08:00:00-05:00",
+  "deadline_at": "2027-01-02T20:00:00-05:00",
+  "verification": {
+    "observed_at": "2026-12-31T19:08:57-05:00",
+    "url": "https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026",
+    "result": "ESPN displayed 'Moves Saved - Bijan Robinson to RB, Sean Tucker to Bench'. A fresh authenticated reload verified Chet and the Jets, Week 17, Bijan in an RB slot, Tucker on the bench, nine starters, 141.9 projected and 0.0 actual. No Pending Moves notice appeared; separately inaccessible private activity cannot be ruled out.",
+    "report": "../analysis/2026-week-17.md#thursday-7-pm-final-lineup-check--december-31",
+    "visual_briefing": "../analysis/infographics/2026-week-17-thursday-1900-bijan-for-tucker.json",
+    "visual_rendering": "PNG not produced: the approved PowerShell renderer was blocked by system execution policy; no execution policy was changed."
+  },
+  "outcome": {
+    "actual_points": null,
+    "alternative_actual_points": null,
+    "process_review": "Lineup swap was completed and verified. No player outcome or actual point gain is yet known. A schedule-reading error in the 5 p.m. preflight was corrected before Tucker's Saturday lock."
+  }
+}

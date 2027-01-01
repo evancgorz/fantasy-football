@@ -1,5 +1,18 @@
 # Fantasy Football Decision Log
 
+### 2026-12-31 — Week 17 — Bijan Robinson for Sean Tucker
+
+- **Observed at:** 2026-12-31 19:08:57 Eastern (UTC-05:00).
+- **ESPN URL:** https://fantasy.espn.com/football/team?leagueId=582597924&teamId=3&seasonId=2026
+- **League/team/season:** `582597924` / `3` / `2026`; fresh authenticated ESPN verified Chet and the Jets, Gorczynski Family League, Week 17.
+- **Matchup:** Week 17 actuals remain 0.0 for both teams; ESPN projected Chet and the Jets at 140.7 and PAYrents at 144.0 before the move. After the move, our forecast is 141.9. Projections are not actual points.
+- **Schedule correction:** The official NFL schedule lists Tampa Bay at the Rams Saturday, Jan. 2 at 8:00 p.m. Eastern. Sean Tucker is a Tampa Bay running back, so the 5 p.m. preflight's statement that no rostered player had a Saturday game was a schedule-reading error. Tucker locks before Sunday's scheduled 8 a.m. run.
+- **Relevant roster/evidence:** ESPN showed Bijan (Healthy, 18.2 forecast, 18.9 season average) on the bench and Tucker (Healthy, 17.0 forecast, 5.2 season average, 21.9 last) starting at RB. Atlanta's official report lists Bijan with a knee issue but full Wednesday/Thursday practice and no game status. ESPN's outlook reports 21.9 touches and 117.2 scrimmage yards per game for Bijan and 54 touches / 222 scrimmage yards / three touchdowns for Tucker across his two latest starts. Tucker's Saturday opponent is the Rams; Bijan plays New Orleans Sunday.
+- **Decision/action:** Start Bijan in the RB scoring slot and move Tucker to the bench before the Saturday lock. This is a close choice: the ESPN forecast edge is 1.2 points, but Bijan's stronger season-long role, two full practices, healthier ESPN tag, and later game favor him. Tucker's recent two-game workload is a credible countercase, not a guarantee.
+- **Alternatives considered:** Keep Tucker (rejected because the Saturday lock would prevent later Sunday re-evaluation and the established-role evidence favors Bijan); start Taylor (14.7 forecast/16.8 season average, below Bijan); use Pollard (16.1 forecast, currently FLEX).
+- **Verification:** ESPN displayed “Moves Saved - Bijan Robinson to RB, Sean Tucker to Bench.” A fresh reload verified Bijan at RB, Jeanty at RB, Tucker on the bench, Pollard at FLEX, nine starters, 141.9 projected and 0.0 actual. No Pending Moves notice appeared; inaccessible private activity cannot be ruled out. [Decision](../decisions/2026-week-17-thursday-1900-bijan-for-tucker.json) · [report](../analysis/2026-week-17.md#thursday-7-pm-final-lineup-check--december-31) · [briefing input](../analysis/infographics/2026-week-17-thursday-1900-bijan-for-tucker.json). The approved renderer was blocked by system execution policy, so no PNG was produced; no policy was changed.
+- **Follow-up:** Sunday Jan. 3 at 8 a.m. must refresh Bijan and all remaining 1 p.m. players. Tucker locks Saturday and cannot be used as a Sunday fallback after kickoff. The unexplored coverage gap is recorded; no recurring schedule was changed.
+
 ### 2026-12-29 — Week 17 — D’Andre Swift conditional waiver claim
 
 - **Observed at:** 2026-12-29 19:06:21 Eastern (UTC-05:00).

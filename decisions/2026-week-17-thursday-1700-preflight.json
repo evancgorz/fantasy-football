@@ -89,6 +89,13 @@
     "visual_briefing": "../analysis/infographics/2026-week-17-thursday-preflight.json",
     "visual_rendering": "PNG not produced: Windows PowerShell blocked the approved renderer under system execution policy. No policy was changed."
   },
+  "postcheck_correction": {
+    "observed_at": "2026-12-31T19:08:57-05:00",
+    "prior_statement": "The 17:00 report said no rostered player played Thursday or Saturday and named Sunday Jan. 3 at 1:00 p.m. as the first rostered lock.",
+    "corrected_fact": "The current official NFL Week 17 schedule lists Rams at Buccaneers on Saturday Jan. 2 at 8:00 p.m. Eastern. Sean Tucker is a Tampa Bay rostered player, so his individual lock precedes the Sunday 8:00 a.m. task.",
+    "source_url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+    "impact": "The schedule was misread in the read-only preflight. The action-capable 19:08 check moved Bijan Robinson into RB and Sean Tucker to the bench before the Saturday lock. See decisions/2026-week-17-thursday-1900-bijan-for-tucker.json and the latest section of analysis/2026-week-17.md."
+  },
   "outcome": {
     "actual_points": null,
     "alternative_actual_points": null,
